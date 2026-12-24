@@ -1,0 +1,11 @@
+partdown 2
+part "Dải xốp cửa pin" {
+  material "Silicone rubber" (density: 0.0012 g/mm3, modulus: 2.5 MPa, yield: 5 MPa)
+  color "#2f3236"
+  bought
+  designation "Xốp EVA dán, dày 3 mm"
+  mass 1 g
+  sketch s on xy { r = rect(84, 14, center: [0, -20], corner: 2) + rect(12, 44, center: [-38, 4], corner: 2) + rect(12, 44, center: [38, 4], corner: 2) }
+  than = extrude(s, 3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

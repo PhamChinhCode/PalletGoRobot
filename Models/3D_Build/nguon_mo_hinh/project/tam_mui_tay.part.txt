@@ -1,0 +1,18 @@
+partdown 2
+part "Tấm mũi tay" {
+  material "6061-T6"
+  color "#c4c8cc"
+  made by laser then drill
+  or made by waterjet then drill
+  or made by machine
+  param day: length = 6 in 5..8 "Bề dày"
+  // Gốc ở trục quay, y dương về đuôi xe. Bắt dưới hai nhôm 2020, đỡ ổ xoay RU42. Không còn gì treo dưới tấm này
+  sketch v on xy { r = rect(107, 142, center: [0, 24], corner: 4) - rect(48, 18, center: [0, 73], corner: 4) }
+  tam = extrude(v, day)
+  lo_giua = hole(tam.top, at: [0, 0], d: 22)
+  lo_nhom = hole(tam.bottom, at: [[-46, 34], [-46, 10], [-46, -14], [-46, -40], [-46, -64], [-46, -86], [46, 34], [46, 10], [46, -14], [46, -40], [46, -64], [46, -86]], d: 5.4, countersink_d: 10.4)
+  lo_o_xoay = hole(tam.bottom, at: ring(center: [0, 0], d: 57, count: 6), d: 3.4, countersink_d: 6.5)
+  lo_cong_tac = hole(tam.bottom, at: [[-15, -42], [-15, -54]], d: 3.4, countersink_d: 6.5)
+  lo_kep = hole(tam.bottom, at: [[-21, -89.5], [-3, -89.5]], d: 3.4, countersink_d: 6.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

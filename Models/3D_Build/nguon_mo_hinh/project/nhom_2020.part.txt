@@ -1,0 +1,19 @@
+partdown 2
+part "Nhôm định hình 2020" {
+  material "6063-T5" (density: 0.0027 g/mm3, modulus: 69000 MPa, yield: 145 MPa)
+  color "#c4c8cc"
+  made by saw then drill
+  or made by "cut to length"
+  designation "Nhôm định hình 2020 x {dai}"
+  param dai: length = 340 in 20..600 "Chiều dài"
+  // Biên dạng 20 x 20, rãnh 6 cho đai ốc chữ T M5, lỗ giữa 4.2 để taro M5
+  // rough: góc lượn nhỏ trong rãnh được bỏ qua
+  sketch bien_dang on xy {
+    ngoai = rect(20, 20, corner: 1)
+    ranh = spin(polygon([[-3.1, 10.5], [-3.1, 8.2], [-5.5, 8.2], [-5.5, 6.6], [-2.9, 4], [2.9, 4], [5.5, 6.6], [5.5, 8.2], [3.1, 8.2], [3.1, 10.5]]), count: 4)
+    loi = circle(d: 4.2)
+    mat_cat = ngoai - ranh - loi
+  }
+  than = extrude(bien_dang, dai)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

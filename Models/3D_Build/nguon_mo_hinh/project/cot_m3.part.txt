@@ -1,0 +1,11 @@
+partdown 2
+part "Cột lục giác M3" {
+  material "360 brass"
+  color "#c9a24a"
+  bought
+  designation "Cột đồng lục giác M3 x {dai}, một đầu ren ngoài"
+  param dai: length = 16 in 5..60 "Chiều dài"
+  sketch v on xy { r = ngon(6, across: 5.5) }
+  than = extrude(v, dai)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,17 @@
+partdown 2
+part "Kẹp đai tay, đầu trước" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 4, infill: 40)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+  // Gốc ở trục quay, z = 0 là mặt trên tấm mũi. Khe răng giữ đai ở x = -12
+  sketch v on xy { r = rect(24, 10, center: [-12, 89.5], corner: 1) }
+  khoi = extrude(v, 9)
+  sketch k on xz { r = rect(1.4, 8.2, center: [-12, 3]) }
+  khe = cut(k)
+  lo = hole(khoi.bottom, at: [[-21, -89.5], [-3, -89.5]], d: 4, depth: 7)
+  // Mặt đặt xuống bàn in
+  frame print_bed = place(khoi.back, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

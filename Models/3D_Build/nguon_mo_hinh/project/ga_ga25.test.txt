@@ -1,0 +1,56 @@
+{
+ "title": "Tấm treo GA25, kẹt 1 Nm",
+ "format": "2.126",
+ "target": 2,
+ "maxDeflection_mm": 0.5,
+ "body": "tang_2.ga_dc",
+ "dependsOn": [
+  "tang_2.dc[0]"
+ ],
+ "partMaterial": "6061-T6",
+ "partMade": {
+  "formedBy": "",
+  "mark": 3637985209,
+  "others": "d1anxz6h2166136261:01e7y,021mu,0438j,0lk1z,0lx4i,0x1xg,17as2,1ba7m,28ipb,298fn,2goxd,32t38,3f5yt,4236z,45rx1,4jkxg,4mgcx,5nh61,7c1d4,7c97l,7iwz0,85t90,9dly4,9dr1v,9n9i4,9tu6z,a7llz,a9fwt,aux6b,axrmv,b1fog,bf10c,bmazg,bw8w9,c0nza,cek0e,cm0gs,d032v,dhgfk,dvidh,dz7d6,ebd0z,eber0,fbdts,fdta9,fdu5c,ff9km,fmn5t,g6p13,gbpj6,hh42l,hjqh3,hs2ug,i26s2,iveck,iw3o2,j5vm2,jgm2l ibsy1 98qqv 0.4 175000 156.5 0 -70 -116,jy82d,kp5mt,kv6ys,kvf50,lc8ja,lcdej,m7l5v,mfwqf,n536x,n5l9z,nayfb,o6xdn,oly6a,oozbh,os578,p6wkx,pa5w5,qgw7x,r8zyv,s1owl,sghoq,sk27b,spq63,szc9e,td667,txxp5,u9jyu,uq4ci,w9ddu,ww0yh,xlvf9,xpmtq,yjceu,yzn02,zhnak,zt1d8,zt7eo,zzwhl",
+  "touchedWhenRun": [0.34,0.36,0.89],
+  "ranOn": "d1anxz6h2166136261z 3422029992 3673184331 [0,1,0] 69408169 8"
+ },
+ "partBox": [
+  [-16.5,-16.5,0],
+  [16.5,16.5,3]
+ ],
+ "partUp": [0,1,0],
+ "down": [0,0,-1],
+ "clamps": [
+  {
+   "name": "Tai dưới",
+   "faces": [
+    "tam flat [0,0,-1] from [-16.5,-16.5,0] to [16.5,16.5,0] 0t7z-lpm3-48-@u67r"
+   ],
+   "between": {
+    "x": [-16.5,-8.5],
+    "y": [-16.5,-8.5]
+   }
+  },
+  {
+   "name": "Tai trên",
+   "faces": [
+    "tam flat [0,0,-1] from [-16.5,-16.5,0] to [16.5,16.5,0] 0t7z-lpm3-48-@u67r"
+   ],
+   "between": {
+    "x": [8.5,16.5],
+    "y": [8.5,16.5]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Động cơ kẹt, 1 Nm",
+   "faces": [
+    "tam flat [0,0,1] from [-16.5,-16.5,3] to [16.5,16.5,3] 0t7z-lpm3-52-@o76a"
+   ],
+   "torque_Nmm": [0,0,1000],
+   "supports": false
+  }
+ ]
+}

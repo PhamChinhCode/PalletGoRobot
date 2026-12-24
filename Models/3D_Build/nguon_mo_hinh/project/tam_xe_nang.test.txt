@@ -1,0 +1,71 @@
+{
+ "title": "Tấm xe nâng",
+ "format": "2.126",
+ "target": 2,
+ "maxDeflection_mm": 0.5,
+ "body": "nang.tam",
+ "dependsOn": [
+  "nang.la",
+  "nang.truot_z"
+ ],
+ "partMaterial": "6061-T6",
+ "partMade": {
+  "formedBy": "",
+  "mark": 3637985209,
+  "others": "d1anxz6h2166136261:01e7y,021mu 0w5um n709t 0.5 86200 105.9 0 45.6 -29.9,0438j,0lk1z,0lx4i,0x1xg,17as2,1ba7m,28ipb,298fn,2goxd,32t38,3f5yt,4236z,45rx1,4jkxg,4mgcx,5nh61,7c1d4,7c97l,7iwz0,85t90,9dly4,9dr1v,9n9i4,9tu6z,a7llz,a9fwt,aux6b,axrmv,b1fog,bf10c,bmazg,bw8w9,c0nza,cek0e,cm0gs,d032v,dhgfk,dvidh,dz7d6,ebd0z,eber0,fbdts,fdta9,fdu5c,ff9km,fmn5t,g6p13,gbpj6,hh42l,hjqh3,hs2ug,i26s2,iveck,iw3o2,j5vm2,jgm2l,jy82d,kp5mt,kv6ys,kvf50,lc8ja,lcdej wgvlv pzalw 0.208 245000 19.5 0 -113 32.8,m7l5v,mfwqf,n536x,n5l9z,nayfb,o6xdn,oly6a,oozbh,os578,p6wkx,pa5w5,qgw7x,r8zyv,s1owl,sghoq,sk27b,spq63,szc9e,txxp5,u9jyu,uq4ci,w9ddu,ww0yh,xlvf9,xpmtq,yjceu,yzn02,zhnak,zt1d8,zt7eo,zzwhl",
+  "touchedWhenRun": [1,0.26,0.26,0.26,0.26],
+  "ranOn": "d1anxz6h2166136261z 3641022114 3673184331 [0,0,1] 2294453282 7"
+ },
+ "partBox": [
+  [-40,-55,28],
+  [40,-49,134]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "clamps": [
+  {
+   "name": "Con trượt",
+   "faces": [
+    "tam flat [0,1,0] from [-40,-49,28] to [40,-49,134] 0t7z-lpm3-84-@u67r"
+   ],
+   "between": {
+    "x": [-13.5,13.5],
+    "z": [92,133]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Vít trái dưới",
+   "faces": [
+    "lo_cang hole [0,1,0] from [-21.7,-55,42.8] to [-17.3,-51.1,47.2] 0t7z-lbb2-278-z1kb-xfea-@k6mw"
+   ],
+   "newtons": [0,66.8,-4.9],
+   "supports": false
+  },
+  {
+   "name": "Vít trái trên",
+   "faces": [
+    "lo_cang hole [0,1,0] from [-21.7,-55,58.8] to [-17.3,-51.1,63.2] 0t7z-c520-278-0prt-s6ya-@0pfz"
+   ],
+   "newtons": [0,-66.8,-4.9],
+   "supports": false
+  },
+  {
+   "name": "Vít phải dưới",
+   "faces": [
+    "lo_cang hole [0,1,0] from [17.3,-55,42.8] to [21.7,-51.1,47.2] 0t7z-em1k-278-s6ya-0prt-@0bcm"
+   ],
+   "newtons": [0,66.8,-4.9],
+   "supports": false
+  },
+  {
+   "name": "Vít phải trên",
+   "faces": [
+    "lo_cang hole [0,1,0] from [17.3,-55,58.8] to [21.7,-51.1,63.2] 0t7z-nsam-278-xfea-z1kb-@3x7x"
+   ],
+   "newtons": [0,-66.8,-4.9],
+   "supports": false
+  }
+ ]
+}

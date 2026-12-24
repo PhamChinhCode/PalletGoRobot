@@ -1,0 +1,13 @@
+partdown 2
+part "Ke bấm công tắc nâng" {
+  material "5052-H32" (density: 0.00268 g/mm3, modulus: 70000 MPa, yield: 193 MPa)
+  color "#c4c8cc"
+  made by laser then bend then drill
+
+  // Gốc ở trục quay, z = 0 là tâm lá càng
+  sketch v on yz(-38) { r = polygon([[-49, 105], [-18, 105], [-18, 108], [-46, 108], [-46, 131], [-49, 131]]) }
+  than = extrude(v, 9.5)
+  sketch l on xz(49) { r = repeat(circle(d: 3.4), at: [[-33.2, 114], [-33.2, 125]]) }
+  lo_tam = cut(l, depth: 8, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

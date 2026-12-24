@@ -1,0 +1,20 @@
+partdown 2
+part "Nẹp nóc trái" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 6, infill: 100)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+  // Gốc ở tâm cột (x), y theo robot, z = 0 là đỉnh cột. Gân dưới chui xuống giữa hai cột, mép ngoài phủ trên tấm hông nhưng không giữ tấm
+  // Mối ghép chồng trên cột giữa (dưới 11, trên 7 mm), vít M5 xuyên cả hai miếng
+  sketch v1 on xy { r = rect(27, 311, center: [1.5, 114.5]) }
+  nua_duoi = extrude(v1, 11)
+  sketch v2 on xy(11) { r = rect(27, 311, center: [1.5, 114.5]) }
+  nua_tren = extrude(v2, 7)
+  sketch g on xy(-20) { r = rect(14, 260, center: [0, 116]) }
+  gan = extrude(g, 20)
+  lo_vit = hole(nua_tren.top, at: [[0, -30], [0, 260]], d: 5.4)
+  // Mặt đặt xuống bàn in
+  frame print_bed = place(nua_tren.top, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

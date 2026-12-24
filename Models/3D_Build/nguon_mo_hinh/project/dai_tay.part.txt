@@ -1,0 +1,11 @@
+partdown 2
+part "Đai GT2 trục tay, nhánh thẳng" {
+  material "Neoprene" (density: 0.0012 g/mm3)
+  color "#5d6166"
+  bought
+  designation "Đai GT2 hở, bản 6 mm, cắt khoảng 320 mm"
+  // Hai đầu kẹp trên tay. rough: vẽ liền qua chỗ đai vòng lên puly
+  sketch v on xy { d = rect(0.9, 249.5, center: [-12, 209.25]) }
+  than = extrude(v, 6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

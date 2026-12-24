@@ -1,0 +1,25 @@
+partdown 2
+part "Khay mạch phải" {
+  material "5052-H32" (density: 0.00268 g/mm3, modulus: 70000 MPa, yield: 193 MPa)
+  color "#c4c8cc"
+  made by laser then bend
+
+  // Gốc giữa hai cột, z = 0 là mặt quay vào khoang, y là cao độ tính từ sàn; hai cánh bẻ ra ngoài, bắt vào cột. Tấm hông là nắp
+  // Khoét góc trước cho ke tầng 2; hai góc phía đuôi cho động cơ GA25 hai tầng thò qua và cho tua vít tới
+  sketch v on xy { r = rect(270, 193, center: [0, 214.5]) - rect(24.8, 33, center: [-123.6, 243]) - rect(38, 42.5, center: [117, 247.75]) - rect(38, 12, center: [117, 123]) }
+  tam = extrude(v, 2)
+  sketch c1 on yz(-135) { r = polygon([[118, 0], [226.5, 0], [226.5, 14], [259.5, 14], [259.5, 0], [311, 0], [311, 67], [118, 67]]) }
+  canh_1 = extrude(c1, 2)
+  sketch c2 on yz(133) { r = polygon([[129, 0], [226.5, 0], [226.5, 14], [269, 14], [269, 0], [311, 0], [311, 67], [118, 67], [118, 45], [129, 45]]) }
+  canh_2 = extrude(c2, 2)
+  // Khoan suốt cả hai cánh
+  lo_cot = hole(canh_1.left, at: [[-140, 58], [-210, 58], [-290, 58]], d: 5.4)
+  // Lỗ 3.4 bắt cột đệm đỡ mạch và đế cầu chì
+  lo_mach = hole(tam.top, at: [[-24, 122.5], [-24, 197.5], [76, 122.5], [76, 197.5], [-107, 230.5], [-107, 305.5], [-7, 230.5], [-7, 305.5], [86, 136], [86, 184], [119, 136], [119, 184], [2, 208.5], [2, 241.5], [50, 208.5], [50, 241.5], [2, 251], [2, 284], [50, 251], [50, 284], [58.5, 208], [58.5, 256], [91.5, 208], [91.5, 256], [-118, 214.5], [-88, 214.5], [-70, 214.5], [-40, 214.5]], d: 3.4)
+  // Bốn lỗ M4 bắt hộc pin
+  lo_hoc = hole(tam.top, at: [[-116, 136], [-116, 184], [-44, 136], [-44, 184]], d: 4.5)
+  // Nút ở cánh phía đuôi xe
+  sketch ln on yz(134) { c = circle(d: 19.2, center: [215, 24]) }
+  lo_nut = cut(ln, depth: 4, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

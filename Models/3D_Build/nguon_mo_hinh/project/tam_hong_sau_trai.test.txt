@@ -1,0 +1,79 @@
+{
+ "title": "Tấm hông trái, xô dọc 100 N",
+ "format": "2.126",
+ "target": 2,
+ "maxDeflection_mm": 1,
+ "body": "vo.hong_sau_trai",
+ "dependsOn": [
+  "khung.cot[2]",
+  "hop_trai.pin"
+ ],
+ "partMaterial": "5052-H32",
+ "partMade": {
+  "formedBy": "",
+  "mark": 3637985209,
+  "figuresMark": 933731968,
+  "yieldWhenRun": 193,
+  "others": "d1anxz6h2166136261:01e7y,021mu,0438j,0lk1z,0lx4i,0x1xg,17as2,1ba7m,28ipb,298fn,2goxd,32t38,3f5yt,4236z,45rx1,4jkxg,4mgcx,5nh61,7c1d4,7c97l,7iwz0,85t90,9dly4,9dr1v,9n9i4,9tu6z,a7llz,a9fwt,aux6b,axrmv,b1fog,bmazg,bw8w9,c0nza,cek0e,cm0gs,d032v,dhgfk,dvidh,dz7d6,ebd0z,eber0,fbdts,fdta9,fdu5c,ff9km,fmn5t,g6p13,gbpj6,hh42l 3zo4f 7sonu 1.3 883000 166.7 -115.3 70 -190,hjqh3,hs2ug,i26s2,iveck,iw3o2,j5vm2,jgm2l,jy82d,kp5mt,kv6ys,kvf50,lc8ja,lcdej,m7l5v,mfwqf z2iwp p193t 2.65 2140000 184.4 -102.3 50.6 -190,n536x,n5l9z,nayfb,o6xdn,oly6a,oozbh,os578,p6wkx,pa5w5,qgw7x,r8zyv,s1owl,sghoq,sk27b,spq63,szc9e,td667,txxp5,u9jyu,uq4ci,w9ddu,ww0yh,xlvf9,xpmtq,yjceu,yzn02,zhnak,zt1d8,zt7eo,zzwhl",
+  "touchedWhenRun": [1,1,1,1,0.98],
+  "ranOn": "d1anxz6h2166136261z 3073369273 724905594 [0,1,0] 1548501518 3"
+ },
+ "partBox": [
+  [-297,0,0],
+  [11,241,2]
+ ],
+ "partUp": [0,1,0],
+ "down": [0,-1,0],
+ "clamps": [
+  {
+   "name": "Vít cột 1",
+   "faces": [
+    "tam flat [0,0,-1] from [-297,0,0] to [11,241,0] 9jei-lpm3-85-@u67r"
+   ],
+   "between": {
+    "x": [-6,8],
+    "y": [7,21]
+   }
+  },
+  {
+   "name": "Vít cột 2",
+   "faces": [
+    "tam flat [0,0,-1] from [-297,0,0] to [11,241,0] 9jei-lpm3-85-@u67r"
+   ],
+   "between": {
+    "x": [-6,8],
+    "y": [79,93]
+   }
+  },
+  {
+   "name": "Vít cột 3",
+   "faces": [
+    "tam flat [0,0,-1] from [-297,0,0] to [11,241,0] 9jei-lpm3-85-@u67r"
+   ],
+   "between": {
+    "x": [-296,-282],
+    "y": [7,21]
+   }
+  },
+  {
+   "name": "Vít cột 4",
+   "faces": [
+    "tam flat [0,0,-1] from [-297,0,0] to [11,241,0] 9jei-lpm3-85-@u67r"
+   ],
+   "between": {
+    "x": [-296,-282],
+    "y": [79,93]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Khoang hàng xô dọc",
+   "faces": [
+    "lo_vit hole [0,0,-1] from [-1.7,227.3,0] to [3.7,232.7,2] 9jei-ukzo-116-izbn-3lbz-@temt",
+    "lo_vit hole [0,0,-1] from [-291.7,227.3,0] to [-286.3,232.7,2] 9jei-zgqg-116-qq5m-8xnu-@9r0p"
+   ],
+   "newtons": [100,0,0]
+  }
+ ]
+}

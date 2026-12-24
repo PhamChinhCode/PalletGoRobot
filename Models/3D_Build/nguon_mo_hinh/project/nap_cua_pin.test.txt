@@ -1,0 +1,55 @@
+{
+ "title": "Nắp cửa pin, hất 3 g",
+ "format": "2.126",
+ "target": 3,
+ "maxDeflection_mm": 2,
+ "body": "vo.nap_pin_phai",
+ "dependsOn": [
+  "hop_phai.pin"
+ ],
+ "partMaterial": "PETG-CF",
+ "partMade": {
+  "formedBy": "",
+  "others": "d1anxz6h2166136261:01e7y,021mu,0438j,0lk1z,0lx4i,0x1xg,17as2,1ba7m,28ipb,298fn,2goxd,32t38,3f5yt,4236z,45rx1,4jkxg,4mgcx,5nh61,7c1d4,7c97l,7iwz0,85t90,9dly4,9dr1v,9n9i4,9tu6z,a7llz,a9fwt,aux6b,axrmv,b1fog,bf10c,bmazg,bw8w9,c0nza,cek0e,cm0gs,d032v,dhgfk,dvidh,dz7d6,ebd0z,eber0,fbdts,fdta9,fdu5c,ff9km,fmn5t,g6p13,gbpj6,hh42l tihwi 41jqf 1.3 883000 166.7 51.3 -0.3 -192,hjqh3,hs2ug,i26s2,iveck,iw3o2,j5vm2,jgm2l,jy82d,kp5mt,kv6ys,kvf50,lc8ja,lcdej,m7l5v,mfwqf,n536x,n5l9z,nayfb,o6xdn,oly6a,oozbh,os578,p6wkx,pa5w5,qgw7x,r8zyv,s1owl,sghoq,sk27b,spq63,szc9e,td667,txxp5,u9jyu,uq4ci,w9ddu,ww0yh,xlvf9,xpmtq,yjceu,yzn02,zhnak,zt1d8,zt7eo,zzwhl",
+  "touchedWhenRun": [0,0,1],
+  "ranOn": "d1anxz6h2166136261z 2838107875 4140227647 [0,1,0] 3133879979 3"
+ },
+ "partBox": [
+  [-52,-54.5,-8.5],
+  [52,54.5,3]
+ ],
+ "partUp": [0,1,0],
+ "down": [0,-1,0],
+ "seconds": 0,
+ "clamps": [
+  {
+   "name": "Vít trên",
+   "faces": [
+    "tam flat [0,0,-1] from [-52,-54.5,0] to [52,54.5,0] 0t7z-8hy7-31-j0bz-7qqs-@u67r"
+   ],
+   "between": {
+    "x": [-6,6],
+    "y": [42,54]
+   }
+  },
+  {
+   "name": "Vít dưới",
+   "faces": [
+    "tam flat [0,0,-1] from [-52,-54.5,0] to [52,54.5,0] 0t7z-8hy7-31-j0bz-7qqs-@u67r"
+   ],
+   "between": {
+    "x": [-6,6],
+    "y": [-54,-42]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Pin ép ra, 3 g",
+   "faces": [
+    "gan flat [0,0,-1] from [-44,-27,-8.5] to [44,26,-8.5] 0t7z-lpm3-22-@th1u"
+   ],
+   "newtons": [0,0,19.1]
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+partdown 2
+part "Ke bắt má khoang" {
+  material "5052-H32" (density: 0.00268 g/mm3, modulus: 70000 MPa, yield: 193 MPa)
+  color "#c4c8cc"
+  made by laser then bend
+
+  // Gốc ở góc má - thanh ngang, z = 0 là mặt đai. Lỗ cánh thanh ngang trúng tâm rãnh 2020
+  sketch a on xz { r = rect(22, 27, center: [11, -16.5], corner: 1) }
+  canh_ngang = extrude(a, 3, down: true)
+  sketch b on yz { r = rect(22, 15.5, center: [11, -22.25], corner: 1) }
+  canh_ma = extrude(b, 3)
+  lo_ngang = hole(canh_ngang.front, at: [12, -12], d: 5.4)
+  lo_ma = hole(canh_ma.right, at: [12, -23], d: 5.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

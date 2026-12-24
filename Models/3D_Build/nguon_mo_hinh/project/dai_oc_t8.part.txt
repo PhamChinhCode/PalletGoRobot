@@ -1,0 +1,15 @@
+partdown 2
+part "Đai ốc đồng T8" {
+  material "360 brass"
+  color "#c9a24a"
+  bought
+  designation "Đai ốc đồng T8x2 (1 đầu mối) mặt bích 22 mm"
+  // Mặt bích úp dưới tấm: z = 0 là mặt tì
+  sketch bich_v on xy { v = circle(d: 22) - circle(d: 8.1) }
+  bich = extrude(bich_v, 3.5, down: true)
+  sketch co_v on xy { v = circle(d: 10.2) - circle(d: 8.1) }
+  co = extrude(co_v, 1.5)
+  co_duoi = extrude(co_v, 13.5, down: true)
+  lo_vit = hole(bich.top, at: ring(center: [0, 0], d: 16, count: 4, start: 45 deg), d: 3.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

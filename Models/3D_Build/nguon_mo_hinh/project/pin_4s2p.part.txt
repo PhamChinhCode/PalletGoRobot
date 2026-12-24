@@ -1,0 +1,19 @@
+partdown 2
+part "Pin 4S2P 21700" {
+  material "LiPo" (density: 0.0019 g/mm3)
+  color "#4f79b8"
+  bought
+  designation "Pin tự đóng 4S2P, 8 cell BAK INR21700-45D, tối đa 94x52x78"
+  mass 650 g
+  // Khối bao lớn nhất: 2 hàng x 4 cell đứng, kèm giá cell, mạch BMS, giấy cách điện và màng co. x+ là mặt quay ra cửa hông
+  sketch v on xy { r = rect(52, 94, corner: 6) }
+  than = extrude(v, 78)
+  // Nửa đầu nối XT60 nằm sát mặt ngoài, dưới cửa hông
+  sketch x on yz(26) { r = rect(18, 16, center: [-11, 64], corner: 2) }
+  xt60 = extrude(x, 8.2)
+  color xt60 "#e0a800"
+  sketch n on yz(26) { r = rect(60, 16, center: [0, 44], corner: 2) }
+  nhan = extrude(n, 0.2)
+  color nhan "#f0701e"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

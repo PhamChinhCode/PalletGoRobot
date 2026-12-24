@@ -1,0 +1,46 @@
+partdown 2
+assembly "Khay phải: pin động lực, nguồn, bo F4, MiniPID" {
+  frame goc = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+
+  // Khay nhôm bắt vào hai cột bằng sáu vít M5, tấm hông là nắp
+  use de = part("khay_mach_phai.part")
+  frame cho_de = place(origin: [122, 115, 0], z: [1, 0, 0], x: [0, 1, 0])
+  joint bat_de = fixed(cho_de, de.o, same_way: true)
+  use mach_nguon = part("mach_108x83.part")
+  frame cho_mach_nguon = place(origin: [124, 141, 160], z: [1, 0, 0], x: [0, 1, 0])
+  joint bat_mach_nguon = fixed(cho_mach_nguon, mach_nguon.o, same_way: true)
+  use mach_f4 = part("mach_108x83.part")
+  frame cho_mach_f4 = place(origin: [124, 58, 268], z: [1, 0, 0], x: [0, 1, 0])
+  joint bat_mach_f4 = fixed(cho_mach_f4, mach_f4.o, same_way: true)
+  use minipid = part("mach_minipid.part", copies: 4)
+  frame cho_minipid_0 = place(origin: [124, 217.5, 160], z: [1, 0, 0], x: [0, 0, 1])
+  joint bat_minipid_0 = fixed(cho_minipid_0, minipid[0].o, same_way: true)
+  frame cho_minipid_1 = place(origin: [124, 141, 225], z: [1, 0, 0], x: [0, 1, 0])
+  joint bat_minipid_1 = fixed(cho_minipid_1, minipid[1].o, same_way: true)
+  frame cho_minipid_2 = place(origin: [124, 141, 267.5], z: [1, 0, 0], x: [0, 1, 0])
+  joint bat_minipid_2 = fixed(cho_minipid_2, minipid[2].o, same_way: true)
+  frame cho_minipid_3 = place(origin: [124, 190, 232], z: [1, 0, 0], x: [0, 0, 1])
+  joint bat_minipid_3 = fixed(cho_minipid_3, minipid[3].o, same_way: true)
+  use cau_chi_tong = part("de_cau_chi.part")
+  frame cho_cau_chi_tong = place(origin: [124, 12, 214.5], z: [1, 0, 0], x: [0, 1, 0])
+  joint bat_cau_chi_tong = fixed(cho_cau_chi_tong, cau_chi_tong.o, same_way: true)
+  use cau_chi_buoc = part("de_cau_chi.part", tri_so: 5)
+  frame cho_cau_chi_buoc = place(origin: [124, 60, 214.5], z: [1, 0, 0], x: [0, 1, 0])
+  joint bat_cau_chi_buoc = fixed(cho_cau_chi_buoc, cau_chi_buoc.o, same_way: true)
+
+  // Pin 4S2P trong hộc nhựa, rút ngang ra ngoài qua cửa ở tấm hông
+  use hoc = part("hoc_pin.part")
+  frame cho_hoc = place(origin: [124, 35, 118], z: [0, 0, 1], x: [1, 0, 0])
+  joint bat_hoc = fixed(cho_hoc, hoc.o, same_way: true)
+  use pin = part("pin_4s2p.part")
+  frame cho_pin = place(origin: [154.5, 35, 121], z: [0, 0, 1], x: [1, 0, 0])
+  joint bat_pin = fixed(cho_pin, pin.o, same_way: true)
+  use xt60 = part("giac_xt60.part")
+  frame cho_xt60 = place(origin: [184.6, 33, 185], z: [0, 1, 0], x: [1, 0, 0])
+  joint bat_xt60 = fixed(cho_xt60, xt60.o, same_way: true)
+
+  // Nút ở cánh phía đuôi xe, với tới từ phía sau giữa hai thanh ngang
+  use nut = part("nut_nguon.part")
+  frame cho_nut = place(origin: [146, 250, 215], z: [0, 1, 0], x: [0, 0, 1])
+  joint bat_nut = fixed(cho_nut, nut.o, same_way: true)
+}

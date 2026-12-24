@@ -1,0 +1,55 @@
+{
+ "title": "Cữ chặn, đẩy 4 kg",
+ "format": "2.126",
+ "target": 3,
+ "maxDeflection_mm": 1,
+ "body": "nang.cu_chan",
+ "dependsOn": [
+  "nang.tam",
+  "ngang.dc_tay"
+ ],
+ "partMaterial": "PETG-CF",
+ "partMade": {
+  "formedBy": "",
+  "others": "d1anxz6h2166136261:01e7y,021mu,0438j,0lk1z,0lx4i,0x1xg,17as2,1ba7m,28ipb,298fn,2goxd,32t38,3f5yt,4236z,45rx1,4jkxg,4mgcx,5nh61,7c1d4,7c97l,7iwz0,85t90,9dr1v,9n9i4,9tu6z,a7llz,a9fwt methv yrg60 0.913 386000 104.6 -53.9 55.6 -27.8,aux6b,axrmv,b1fog,bf10c,bmazg,bw8w9,c0nza,cek0e,cm0gs,d032v,dhgfk,dvidh,dz7d6,ebd0z,eber0,fbdts,fdta9,fdu5c,ff9km,fmn5t,g6p13,gbpj6,hh42l,hjqh3,hs2ug,i26s2,iveck,iw3o2,j5vm2,jgm2l,jy82d,kp5mt,kv6ys,kvf50,lc8ja,lcdej,m7l5v,mfwqf,n536x,n5l9z,nayfb,o6xdn,oly6a,oozbh,os578,p6wkx,pa5w5,qgw7x,r8zyv,s1owl,sghoq,sk27b,spq63,szc9e,td667 k36jp jghjn 0.121 50900 0 0 -52 81,txxp5,u9jyu,uq4ci,w9ddu,ww0yh,xlvf9,xpmtq,yjceu,yzn02,zhnak,zt1d8,zt7eo,zzwhl",
+  "touchedWhenRun": [1,1,1,0],
+  "ranOn": "d1anxz6h2166136261z 3419467020 2604646443 [0,0,1] 3709736420 5"
+ },
+ "partBox": [
+  [-40,-85,30],
+  [40,-55,50]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "seconds": 0,
+ "clamps": [
+  {
+   "name": "Chân giữa",
+   "faces": [
+    "chan flat [0,1,0] from [-6,-55,30] to [6,-55,50] 0t7z-rmna-90-ds2m-g043-@55gf"
+   ]
+  },
+  {
+   "name": "Chân trái",
+   "faces": [
+    "chan flat [0,1,0] from [-39,-55,30] to [-28,-55,50] 0t7z-kx01-89-h9d2-g043-@55gf"
+   ]
+  },
+  {
+   "name": "Chân phải",
+   "faces": [
+    "chan flat [0,1,0] from [28,-55,30] to [39,-55,50] 0t7z-e7qj-89-h9d2-ds2m-@55gf"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Pallet bị kẹt",
+   "faces": [
+    "mat flat [0,-1,0] from [-40,-85,30] to [40,-85,50] 0t7z-lpm3-100-@58by"
+   ],
+   "spot": [25,-85,40],
+   "newtons": [0,40,0]
+  }
+ ]
+}

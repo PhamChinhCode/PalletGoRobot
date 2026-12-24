@@ -1,0 +1,20 @@
+partdown 2
+part "Đai GT2 vòng" {
+  material "Neoprene" (density: 0.0012 g/mm3)
+  color "#5d6166"
+  bought
+  designation "Đai GT2 vòng kín, bản {ban}, tâm {tam}"
+  param rang_1: count = 20 in 14..80 "Số răng puly 1"
+  param rang_2: count = 20 in 14..80 "Số răng puly 2"
+  param tam: length = 100 in 10..500 "Khoảng cách tâm"
+  param ban: length = 6 in 5..12 "Bản đai"
+  let a = rang_1 / pi - 0.25
+  let b = rang_2 / pi - 0.25
+  let s = (b - a) / tam
+  let c = sqrt(1 - s * s)
+  // Bao tiếp tuyến ngoài của hai puly, dày 0.9
+  let bao = formula(t, is: path([-(a + t) * s, (a + t) * c], line([tam - (b + t) * s, (b + t) * c]), arc([tam - (b + t) * s, -(b + t) * c], through: [tam + b + t, 0]), line([-(a + t) * s, -(a + t) * c]), arc([-(a + t) * s, (a + t) * c], through: [-(a + t), 0])))
+  sketch v on xy { vong = bao(0.9) - bao(0) }
+  than = extrude(v, ban)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,19 @@
+partdown 2
+part "MiniPID 2 động cơ" {
+  material "FR4" (density: 0.00185 g/mm3)
+  color "#2f6fae"
+  bought
+  designation "MiniPID 55x40"
+  mass 25 g
+  sketch chan_v on xy { c = repeat(circle(d: 4.5), at: grid(center: [0, 0], count: [2, 2], step: [48, 33])) }
+  chan = extrude(chan_v, 6.5)
+  sketch v on xy(6) { r = rect(55, 40, corner: 3) }
+  bo = extrude(v, 1.6)
+  sketch dn on bo.top { r = rect(10, 24, center: [-21, 0]) + rect(8, 12, center: [22, -8]) + rect(8, 12, center: [22, 8]) }
+  dau_noi = extrude(dn, 10)
+  sketch ic on bo.top { r = rect(12, 12, center: [2, 0]) }
+  chip = extrude(ic, 4)
+  color dau_noi "#58a06a"
+  color chip "#5a5d62"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

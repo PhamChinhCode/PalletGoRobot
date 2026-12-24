@@ -1,0 +1,14 @@
+partdown 2
+part "Giá vòm bánh trước" {
+  material "5052-H32" (density: 0.00268 g/mm3, modulus: 70000 MPa, yield: 193 MPa)
+  color "#c4c8cc"
+  made by laser then bend then drill
+
+  // Gốc ở tâm bánh theo y; x, z theo robot (bên phải). Bắt trên mặt thanh dọc đáy
+  sketch v on xz(-28) { r = polygon([[171, 85], [188.5, 85], [192, 88.5], [192, 128], [190, 128], [190, 89.3], [187.7, 87], [171, 87]]) }
+  than = extrude(v, 56)
+  lo_doc = hole(than.top.near([178, 0, 87]), at: [[180, -18], [180, 18]], d: 5.4)
+  sketch lv on yz(190) { r = repeat(circle(d: 5.4), at: [[-16, 117.5], [16, 117.5]]) }
+  lo_vom = cut(lv, depth: 6, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

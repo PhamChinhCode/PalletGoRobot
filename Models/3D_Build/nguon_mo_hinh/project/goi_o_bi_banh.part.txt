@@ -1,0 +1,23 @@
+partdown 2
+part "Gối đỡ ổ bi bánh" {
+  material "6061-T6"
+  color "#c4c8cc"
+  made by machine
+
+  param d_o: length = 26 "Lỗ lắp ổ 6803, dung sai H7"
+  // Gốc ở trục bánh, cùng gốc với tấm gá. Mặt z = 4 tì vào tấm gá. Hai lỗ 26 H7 đồng tâm trong 0.03 mm
+  sketch de on xy(4) { r = rect(58, 24, center: [0, 1.5], corner: 4) - circle(d: d_o) }
+  mat_bich = extrude(de, 4)
+  sketch ong_1 on xy(4) { c = circle(d: 31) - circle(d: d_o) }
+  o_trong = extrude(ong_1, 7.8)
+  // Gờ giữa 6.1 mm chặn vòng ngoài của hai ổ bi
+  sketch ong_2 on xy(11.8) { c = circle(d: 31) - circle(d: 23) }
+  go_giua = extrude(ong_2, 6.1)
+  sketch ong_3 on xy(17.9) { c = circle(d: 31) - circle(d: d_o) }
+  o_ngoai = extrude(ong_3, 5)
+  // Lỗ luồn lục giác 2 mm để siết vít hãm M4 trên trục
+  sketch lo_4 on yz(17) { c = circle(d: 5, center: [0, 14.85]) }
+  lo_luc_giac = cut(lo_4, depth: 7)
+  lo_vit = hole(mat_bich.top, at: [[-24, -5.5], [24, -5.5], [-24, 7.5], [24, 7.5]], d: 4.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

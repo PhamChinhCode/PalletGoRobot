@@ -1,0 +1,37 @@
+partdown 2
+assembly "Khay trái: pin Jetson, Jetson, driver bước" {
+  frame goc = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+
+  // Khay nhôm bắt vào hai cột bằng sáu vít M5, tấm hông là nắp
+  use de = part("khay_mach_trai.part")
+  frame cho_de = place(origin: [-122, 115, 0], z: [-1, 0, 0], x: [0, -1, 0])
+  joint bat_de = fixed(cho_de, de.o, same_way: true)
+  use jetson = part("jetson_orin_nano.part")
+  frame cho_jetson = place(origin: [-124, 34.5, 175.5], z: [-1, 0, 0], x: [0, -1, 0])
+  joint bat_jetson = fixed(cho_jetson, jetson.o, same_way: true)
+  use driver_buoc = part("cum_tmc2209.part")
+  frame cho_driver_buoc = place(origin: [-124, 68, 281], z: [-1, 0, 0], x: [0, -1, 0])
+  joint bat_driver_buoc = fixed(cho_driver_buoc, driver_buoc.o, same_way: true)
+  use nguon_jetson = part("nguon_jetson.part")
+  frame cho_nguon_jetson = place(origin: [-124, 165, 264], z: [-1, 0, 0], x: [0, -1, 0])
+  joint bat_nguon_jetson = fixed(cho_nguon_jetson, nguon_jetson.o, same_way: true)
+  use cau_chi_jetson = part("de_cau_chi.part", tri_so: 5)
+  frame cho_cau_chi_jetson = place(origin: [-124, 137.5, 214.5], z: [-1, 0, 0], x: [0, -1, 0])
+  joint bat_cau_chi_jetson = fixed(cho_cau_chi_jetson, cau_chi_jetson.o, same_way: true)
+
+  // Pin 4S2P trong hộc nhựa, rút ngang ra ngoài qua cửa ở tấm hông
+  use hoc = part("hoc_pin.part")
+  frame cho_hoc = place(origin: [-124, 137.5, 118], z: [0, 0, 1], x: [-1, 0, 0])
+  joint bat_hoc = fixed(cho_hoc, hoc.o, same_way: true)
+  use pin = part("pin_4s2p.part")
+  frame cho_pin = place(origin: [-154.5, 137.5, 121], z: [0, 0, 1], x: [-1, 0, 0])
+  joint bat_pin = fixed(cho_pin, pin.o, same_way: true)
+  use xt60 = part("giac_xt60.part")
+  frame cho_xt60 = place(origin: [-184.6, 139.5, 185], z: [0, -1, 0], x: [-1, 0, 0])
+  joint bat_xt60 = fixed(cho_xt60, xt60.o, same_way: true)
+
+  // Nút ở cánh phía đuôi xe, với tới từ phía sau giữa hai thanh ngang
+  use nut = part("cong_tac_jetson.part")
+  frame cho_nut = place(origin: [-146, 250, 215], z: [0, 1, 0], x: [0, 0, 1])
+  joint bat_nut = fixed(cho_nut, nut.o, same_way: true)
+}

@@ -1,0 +1,24 @@
+partdown 2
+part "Nắp cửa pin" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 4, infill: 40)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+  // x dọc xe, y lên trên, z = 0 áp mặt ngoài tấm hông; gốc ở giữa cửa 97 x 81.5
+  sketch v on xy { r = rect(104, 109, corner: 5) }
+  tam = extrude(v, 3)
+  // Gờ định vị lọt trong cửa
+  sketch g on xy { r = rect(96, 80.5, corner: 3.5) - rect(91, 75.5, corner: 2) }
+  go = extrude(g, 2, down: true)
+  // Gân đỡ hai dải xốp 3 mm tì vào pin
+  sketch s on xy { r = rect(84, 14, center: [0, -20], corner: 2) + rect(12, 44, center: [-38, 4], corner: 2) + rect(12, 44, center: [38, 4], corner: 2) - rect(78, 8, center: [0, -20], corner: 1) - rect(6, 38, center: [-38, 4], corner: 1) - rect(6, 38, center: [38, 4], corner: 1) }
+  gan = extrude(s, 8.5, down: true)
+  sketch k on tam.top { r = repeat(slot(from: [-5, -11], to: [5, 11], width: 5), at: [[-20, 6], [-4, 6], [12, 6]]) }
+  khe_gio = cut(k)
+  // Hai vít tai M4 có long đen giữ, vặn tay vào đai ốc tán M4 trên tấm hông
+  lo_vit = hole(tam.top, at: [[0, 48], [0, -48]], d: 4.5)
+  // Mặt đặt xuống bàn in
+  frame print_bed = place(tam.top, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

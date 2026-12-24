@@ -1,0 +1,21 @@
+partdown 2
+part "Mạch 108 x 83 (RobotControl)" {
+  material "FR4" (density: 0.00185 g/mm3)
+  color "#2f6fae"
+  bought
+  designation "Mạch RobotControl 108x83"
+  mass 75 g
+  sketch chan_v on xy { c = repeat(circle(d: 5), at: grid(center: [0, 0], count: [2, 2], step: [100, 75])) }
+  chan = extrude(chan_v, 6.5)
+  // Kích thước đo từ file PCB
+  sketch v on xy(6) { r = rect(108, 83, corner: 3) }
+  bo = extrude(v, 1.6)
+  // rough: linh kiện chỉ là khối đại diện
+  sketch dn on bo.top { r = repeat(rect(9, 10), at: row(from: [-44, -34], to: [30, -34], count: 7)) + repeat(rect(9, 10), at: row(from: [-44, 34], to: [30, 34], count: 7)) + rect(12, 22, center: [46, 0]) }
+  dau_noi = extrude(dn, 10)
+  sketch ic on bo.top { r = rect(16, 16, center: [-6, 0]) + rect(12, 12, center: [22, 6]) + rect(12, 12, center: [22, -10]) + rect(9, 9, center: [-32, 4]) }
+  chip = extrude(ic, 4)
+  color dau_noi "#e4e2d8"
+  color chip "#5a5d62"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

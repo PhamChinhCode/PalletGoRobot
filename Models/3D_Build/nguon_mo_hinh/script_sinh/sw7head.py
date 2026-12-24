@@ -1,0 +1,75 @@
+import trimesh,numpy as np,re,fcl,sys,collections
+LT,LX,PART=int(sys.argv[1]),int(sys.argv[2]),sys.argv[3]
+def names(f):
+    L=[]
+    for l in open(f"sw7/{f}.txt",encoding="utf8"):
+        m=re.match(r'"([^"]+)".*?x (-?[\d.]+)\.\.(-?[\d.]+), y (-?[\d.]+)\.\.(-?[\d.]+), z (-?[\d.]+)\.\.(-?[\d.]+) mm',l)
+        if m: g=[float(v) for v in m.groups()[1:]]; L.append((m[1],np.array([g[0],g[2],g[4]]),np.array([g[1],g[3],g[5]])))
+    return L
+def load(f,pre):
+    m=trimesh.load(f"sw7/{f}.stl"); m.merge_vertices(); N=names(f); out=collections.defaultdict(list)
+    for c in m.split(only_watertight=False):
+        lo,hi=c.bounds; best=None
+        for n,a,b in N:
+            if (lo>=a-.3).all() and (hi<=b+.3).all():
+                v=np.prod(b-a+.1)
+                if best is None or v<best[0]: best=(v,n)
+        out[pre+(best[1] if best else "?")].append(c)
+    return {k:trimesh.util.concatenate(v) for k,v in out.items()}
+P=trimesh.load("sw7/pallet.stl")
+def T(x=0,y=0,z=0,r=0):
+    M=trimesh.transformations.rotation_matrix(np.radians(r),[0,0,1]); M[:3,3]=[x,y,z]; return M
+S={}
+for f,p in(("khung","khung."),("gam_xe","gam."),("vo_xe","vo."),("dan_dong_ngang","ngang_tinh."),("hop_dien_phai","hop_phai."),("hop_dien_trai","hop_trai.")): S.update(load(f,p))
+tk=load("tang_khoang","")
+for t,z in((1,119),(2,259)):
+    for k,m in tk.items(): c=m.copy(); c.apply_translation([0,0,z]); S[f"tang_{t}.{k}"]=c
+for sx in(1,-1):
+    for y in(215,-152):
+        c=trimesh.creation.cylinder(50.5,49,sections=64); c.apply_transform(trimesh.transformations.rotation_matrix(np.pi/2,[0,1,0])); c.apply_translation([sx*228.5,y,50.5]); S[f"banh_{sx}_{y}"]=c
+G=dict(ngang=load("xe_ngang","ngang."),tay=load("tay_l","tay."),tru=load("tru_quay","tru."),nang=load("xe_nang","nang."))
+for sg in(1,-1):
+    c=trimesh.creation.box([20,158,14]); c.apply_translation([sg*83,149,79]); G["ngang"][f"ngang.VONG_DAY{sg}"]=c
+print("bodies",len(S),{k:len(v) for k,v in G.items()},[k for k in list(S)+sum((list(v) for v in G.values()),[]) if '?' in k],"pallet",P.bounds.round(1).tolist())
+def obj(m):
+    b=fcl.BVHModel(); b.beginModel(len(m.vertices),len(m.faces)); b.addSubModel(m.vertices,m.faces); b.endModel(); return fcl.CollisionObject(b)
+O={g:{k:obj(m) for k,m in d.items()} for g,d in G.items()}
+OS={k:obj(m) for k,m in S.items()}; po=obj(P)
+def tf(x,e,q,z):
+    A=T(x); B=T(x,-96-e); C=B@T(r=q); D=C@T(z=z); return dict(ngang=A,tay=B,tru=C,nang=D)
+def setT(o,M): o.setTransform(fcl.Transform(M[:3,:3],M[:3,3]))
+BOLT={("ngang.VONG_DAY1","tay.ga_day"),("ngang.VONG_DAY-1","tay.ga_day_trai"),("ngang.VONG_DAY1","tay.duoi"),("ngang.VONG_DAY-1","tay.duoi"),("tay.o_xoay","tru.moay_o"),("tay.mam","tru.dai_quay"),("tay.kep_quay","tru.dai_quay")}
+FLEX=("tay.dai","ngang.dai_omega")
+creq=fcl.CollisionRequest(num_max_contacts=1); hits={}; near={}; MG=6.0
+CB={(g,k):trimesh.bounds.corners(m.bounds) for g in G for k,m in G[g].items()}; CP=trimesh.bounds.corners(P.bounds)
+SB={k:(m.bounds[0],m.bounds[1]) for k,m in S.items()}
+def test(tag,cfg,carry,stat):
+    M=tf(*cfg); mv=[]
+    for g in O:
+        for k,o in O[g].items():
+            if k in FLEX: continue
+            setT(o,M[g]); c=CB[g,k]@M[g][:3,:3].T+M[g][:3,3]; mv.append((k,o,g,(c.min(0),c.max(0))))
+    if carry:
+        X=M["nang"]@T(y=-131,z=-19.4)
+        if cfg[2]==180 and cfg[1]<28: # belts hold it once it is down
+            rest=119.4 if cfg[3]<211 else 259.4; X[2,3]=max(X[2,3],rest)
+        setT(po,X); c=CP@X[:3,:3].T+X[:3,3]; mv.append(("PALLET",po,"nang",(c.min(0),c.max(0))))
+    st=[(k,o,SB[k]) for k,o in OS.items() if k not in FLEX]+stat
+    def chk(k1,o1,b1,k2,o2,b2):
+        if (b1[0]>b2[1]+MG).any() or (b2[0]>b1[1]+MG).any() or (k1,k2) in BOLT: return
+        d=fcl.distance(o1,o2,fcl.DistanceRequest(),fcl.DistanceResult()); K=(k1,k2); r=tuple(round(float(v),1) for v in cfg)
+        if d<=0: hits.setdefault(K,[]).append((tag,r))
+        elif K not in near or d<near[K][0]: near[K]=(d,tag,r)
+    for k,o,g,b in mv:
+        for k2,o2,b2 in st: chk(k,o,b,k2,o2,b2)
+    for i in range(len(mv)):
+        for j in range(i+1,len(mv)):
+            if mv[i][2]!=mv[j][2]: chk(mv[i][0],mv[i][1],mv[i][3],mv[j][0],mv[j][1],mv[j][3])
+def mkstat(skip):
+    r=[]
+    for t,z in((1,119.4),(2,259.4)):
+        for x in(-55,55):
+            for y in(8,102,196):
+                if (t,x) in skip and y==8: continue
+                o=obj(P); M=T(x,y,z); setT(o,M); r.append((f"hang_t{t}_x{x}_y{y}",o,(P.bounds[0]+[x,y,z],P.bounds[1]+[x,y,z])))
+    return r

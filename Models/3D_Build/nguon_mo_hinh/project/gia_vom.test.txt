@@ -1,0 +1,59 @@
+{
+ "title": "Giá vòm, tay kéo 5 kg",
+ "format": "2.126",
+ "target": 1.5,
+ "maxDeflection_mm": 3,
+ "body": "vo.gia_vom",
+ "dependsOn": [
+  "khung.doc_day",
+  "vo.vom"
+ ],
+ "partMaterial": "5052-H32",
+ "partMade": {
+  "formedBy": "bend",
+  "mark": 3637985209,
+  "figuresMark": 933731968,
+  "yieldWhenRun": 193,
+  "others": "d1anxz6h2166136261:01e7y,021mu,0438j,0lk1z,0lx4i,0x1xg,17as2,1ba7m,28ipb,298fn,2goxd,32t38,3f5yt,4236z,45rx1,4jkxg,4mgcx,5nh61,7c1d4,7c97l,7iwz0,85t90,9dly4,9dr1v,9n9i4,9tu6z,a7llz,a9fwt,aux6b,axrmv,b1fog,bf10c,bmazg,bw8w9,c0nza,cek0e,cm0gs,d032v,dhgfk,dvidh,dz7d6,ebd0z,eber0,fbdts,fdta9,fdu5c,ff9km,fmn5t,g6p13,gbpj6,hh42l,hjqh3,hs2ug,i26s2,iveck bl7zw lwm7c 0.138 1360000 288.8 0 183.5 99.8,iw3o2,j5vm2,jgm2l,jy82d,kp5mt,kv6ys,kvf50,lc8ja,lcdej,m7l5v,mfwqf pyow0 8kddh 2.65 2140000 184.4 0 225.3 140.6,n536x,n5l9z,nayfb,o6xdn,oly6a,oozbh,os578,p6wkx,pa5w5,qgw7x,r8zyv,s1owl,sghoq,sk27b,spq63,szc9e,td667,txxp5,u9jyu,uq4ci,w9ddu,ww0yh,xlvf9,xpmtq,yjceu,yzn02,zhnak,zt1d8,zt7eo,zzwhl",
+  "touchedWhenRun": [1,1,0.52],
+  "ranOn": "d1anxz6h2166136261z 3772588389 724905594 [0,0,1] 1115153973 8"
+ },
+ "partBox": [
+  [171,-28,85],
+  [192,28,128]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "clamps": [
+  {
+   "name": "Vít trước",
+   "faces": [
+    "than flat [0,0,-1] from [171,-28,85] to [188.5,28,85] 0t7z-lpm3-95-@n8k9"
+   ],
+   "between": {
+    "x": [174,186],
+    "y": [-24,-12]
+   }
+  },
+  {
+   "name": "Vít sau",
+   "faces": [
+    "than flat [0,0,-1] from [171,-28,85] to [188.5,28,85] 0t7z-lpm3-95-@n8k9"
+   ],
+   "between": {
+    "x": [174,186],
+    "y": [12,24]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Tay kéo vòm",
+   "faces": [
+    "lo_vom hole [-1,0,0] from [190,-18.7,114.8] to [192,-13.3,120.2] 0t7z-m3x4-116-q0ee-@x2jg",
+    "lo_vom hole [-1,0,0] from [190,13.3,114.8] to [192,18.7,120.2] 0t7z-o4ff-116-6en3-@bakz"
+   ],
+   "newtons": [50,0,0]
+  }
+ ]
+}

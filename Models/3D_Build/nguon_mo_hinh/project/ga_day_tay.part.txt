@@ -1,0 +1,17 @@
+partdown 2
+part "Gá dây ở đuôi tay" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 4, infill: 40)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+  // Gốc ở trục quay, z = 0 là đáy nhôm. Đỡ đầu động của dây dẹt, dây rút luồn qua hai khe
+  sketch v on yz(73) { r = polygon([[308, 4], [334, 4], [334, 19], [326, 19], [326, 6.5], [308, 6.5]]) }
+  than = extrude(v, 11)
+  lo = hole(than.back.near([78, 334, 14]), at: [-78.5, 14], d: 4, depth: 6)
+  sketch k on xy(4) { r = repeat(rect(2, 4), at: [[75.2, 314], [81.8, 314]]) }
+  khe = cut(k, depth: 10, both: true)
+  // Mặt đặt xuống bàn in
+  frame print_bed = place(than.left, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

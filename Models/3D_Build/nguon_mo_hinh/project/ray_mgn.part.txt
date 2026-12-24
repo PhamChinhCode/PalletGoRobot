@@ -1,0 +1,17 @@
+partdown 2
+part "Ray trượt bi MGN" {
+  material "1018 steel"
+  color "#b4bac0"
+  bought
+  designation "Ray MGN{rong} x {dai}"
+  param rong: length = 12 in 9..15 "Bề rộng ray"
+  param cao: length = 8 in 5..10 "Chiều cao ray"
+  param dai: length = 370 in 60..500 "Chiều dài"
+  param buoc: length = 25 in 15..40 "Bước lỗ"
+  param so_lo: count = 15 in 2..30 "Số lỗ"
+  // Rãnh bi hai bên
+  sketch tiet_dien on yz { v = rect(rong, cao, center: [0, cao / 2]) - circle(d: 2, center: [rong / 2, cao * 0.62]) - circle(d: 2, center: [-rong / 2, cao * 0.62]) }
+  than = extrude(tiet_dien, dai, both: true)
+  lo_vit = hole(than.top, at: row(from: [-(so_lo - 1) * buoc / 2, 0], to: [(so_lo - 1) * buoc / 2, 0], count: so_lo), d: 3.5, counterbore_d: 6, counterbore_depth: 3.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,30 @@
+partdown 2
+part "Thanh dò line 9 mắt" {
+  material "FR4" (density: 0.00185 g/mm3)
+  color "#2f6fae"
+  bought
+  designation "Thanh dò line tự làm 9 mắt, mạch 144 x 30 mm"
+  mass 22 g
+  // Gốc giữa mép phía mắt dò, z = 0 là mặt dưới mạch quay xuống sàn
+  sketch v on xy { r = rect(144, 30, center: [0, 15], corner: 2) }
+  bo = extrude(v, 1.6)
+  lo = hole(bo.top, at: [[-67, 5], [67, 5], [-67, 25], [67, 25]], d: 3.2)
+  // Chín quang trở và chín LED trắng ở mặt dưới
+  sketch m on xy { r = repeat(rect(5.1, 4.3), at: row(from: [-60, 6], to: [60, 6], count: 9)) }
+  mat_do = extrude(m, 3, down: true)
+  sketch l on xy { r = repeat(rect(3.5, 2.8), at: row(from: [-60, 13], to: [60, 13], count: 9)) }
+  led = extrude(l, 2, down: true)
+  // rough: chân xuyên lỗ và giắc theo kích thước ước lượng
+  sketch h on xy { r = rect(7.5, 1.2, center: [-56.25, 20.7]) + rect(7.5, 1.2, center: [56.25, 20.7]) + rect(1.2, 10.2, center: [-11.5, 22.1]) }
+  chan_han = extrude(h, 3, down: true)
+  sketch g on bo.top { r = rect(12.5, 11.5, center: [-56.25, 24.25]) + rect(12.5, 11.5, center: [56.25, 24.25]) }
+  giac = extrude(g, 7)
+  sketch n on bo.top { r = rect(2.5, 10.2, center: [-11.5, 22.1]) }
+  chan_nap = extrude(n, 9)
+  sketch b on bo.top { r = repeat(rect(6, 6), at: [[36, 25.5], [44.9, 25.5]]) }
+  nut = extrude(b, 4)
+  color mat_do "#5a5d62"
+  color led "#f4f4ee"
+  color giac "#e4e2d8"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,13 @@
+partdown 2
+part "Đai GT2 trục tay, vòng qua puly" {
+  material "Neoprene" (density: 0.0012 g/mm3)
+  color "#5d6166"
+  bought
+  designation "Cùng sợi với đai trục tay, không mua thêm"
+  // Phần đai vắt chữ omega, đi theo xe ngang
+  sketch v on xy {
+    d = stroke([-10.88, 9.16], arc([-6.4, 11.4], center: [-6.4, 5.8], way: cw), line([6, 11.4]), arc([6, 24.6], center: [6, 18], way: ccw), line([-6.4, 24.6]), arc([-10.88, 26.84], center: [-6.4, 30.2], way: cw), width: 0.9)
+  }
+  than = extrude(v, 6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

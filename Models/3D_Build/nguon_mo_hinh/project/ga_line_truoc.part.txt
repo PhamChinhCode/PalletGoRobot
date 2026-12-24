@@ -1,0 +1,18 @@
+partdown 2
+part "Gá thanh dò line trước" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 4, infill: 40)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+  // Bắt vào rãnh dưới của dầm ray trước; z tính từ sàn, y = 0 là mép phía mắt dò
+  sketch c on xy(15) { r = rect(144, 22, center: [0, 11], corner: 1) + rect(8.5, 30, center: [-67.75, 15], corner: 1) + rect(8.5, 30, center: [67.75, 15], corner: 1) - rect(16, 16, center: [-56.25, 24]) - rect(16, 16, center: [56.25, 24]) - rect(6, 14, center: [-11.5, 22]) }
+  chan = extrude(c, 5)
+  sketch d on xy(15) { r = repeat(circle(d: 7), at: [[-67, 5], [67, 5], [-67, 25], [67, 25]]) }
+  tru = extrude(d, 4.4, down: true)
+  lo_mach = hole(chan.top, at: [[-67, 5], [67, 5], [-67, 25], [67, 25]], d: 3.4)
+  lo_dam = hole(chan.top, at: [[-30, 15], [30, 15]], d: 5.4)
+  // Mặt đặt xuống bàn in
+  frame print_bed = place(chan.top, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

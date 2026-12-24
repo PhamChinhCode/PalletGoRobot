@@ -1,0 +1,19 @@
+partdown 2
+part "Động cơ JGB37-520 (dùng lại)" {
+  material "1018 steel"
+  color "#9ba1a7"
+  bought
+  designation "JGB37-520 có encoder (robot cũ)"
+  mass 160 g
+  // Đo từ file STEP cũ: mặt bích z = 0, trục lệch 7 mm so với thân
+  sketch hop_so on xy { v = circle(d: 37, center: [0, -7]) }
+  hop = extrude(hop_so, 29, down: true)
+  sketch than_dc on xy(-29) { v = circle(d: 35.8, center: [0, -7]) }
+  than = extrude(than_dc, 28, down: true)
+  sketch vai on xy { v = circle(d: 12) }
+  vai_truc = extrude(vai, 6)
+  sketch truc_ra on xy { v = circle(d: 6) - rect(6, 2, center: [0, 3.5]) }
+  truc = extrude(truc_ra, 21.5)
+  color than "#5d6166"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

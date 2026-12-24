@@ -1,0 +1,13 @@
+partdown 2
+part "Ke thấp chân trụ" {
+  material "5052-H32" (density: 0.00268 g/mm3, modulus: 70000 MPa, yield: 193 MPa)
+  color "#c4c8cc"
+  made by laser then bend
+
+  // Cao 22 mm để nằm lọt dưới xe nâng ở vị trí thấp nhất
+  sketch v on xz(-10) { r = polygon([[0, 0], [17, 0], [17, 3], [3, 3], [3, 22], [0, 22]]) }
+  than = extrude(v, 20)
+  lo_chan = hole(than.top.near([12, 0, 3]), at: [10, 0], d: 4.4)
+  lo_tru = hole(than.right.near([3, 0, 14]), at: [0, 13], d: 5.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

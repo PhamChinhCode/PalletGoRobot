@@ -1,0 +1,32 @@
+partdown 2
+part "Bánh mecanum 101 mm (dùng lại)" {
+  material "PA6" (density: 0.00115 g/mm3)
+  color "#8d9298"
+  bought
+  designation "Bánh mecanum 101 mm, hốc lục giác 12 mm (robot cũ)"
+  mass 190 g
+  param d_banh: length = 101 "Đường kính lăn"
+  // Hai má bánh
+  sketch ma_ngoai on xy(21) { v = circle(d: 93) - circle(d: 7.9) - spin(circle(d: 13, center: [24, 0]), count: 6) }
+  ma_1 = extrude(ma_ngoai, 3.1)
+  sketch ma_trong on xy(-24.1) { v = circle(d: 93) - circle(d: 58) }
+  ma_2 = extrude(ma_trong, 3.1)
+  // Moay-ơ: mặt tựa ở z = -12.4, hốc lục giác 12 mm sâu 4.9, vít M3 từ phía ngoài
+  sketch moay_a on xy(-12.4) { v = circle(d: 20) - polygon([[7.044, 0], [3.522, 6.1], [-3.522, 6.1], [-7.044, 0], [-3.522, -6.1], [3.522, -6.1]]) }
+  moay_1 = extrude(moay_a, 4.9)
+  sketch moay_b on xy(-7.5) { v = circle(d: 20) - circle(d: 4.5) }
+  moay_2 = extrude(moay_b, 16.4)
+  sketch moay_c on xy(8.9) { v = circle(d: 20) - circle(d: 7.9) }
+  moay_3 = extrude(moay_c, 13.7)
+  // Con lăn cao su nghiêng 45 độ, đo theo file cũ: 9 con lăn
+  frame truc_lan = place(origin: [0, 39.5, 0], z: [0, 1, 0], x: [0.70710678, 0, 0.70710678])
+  sketch bien_lan on truc_lan { b = path([-21, 0], line([-21, 7]), arc([21, 7], through: [0, 11]), line([21, 0])) }
+  con_lan = revolve(bien_lan, axis: x)
+  cac_con_lan = spin(con_lan, count: 9, about: z)
+  sketch chot_lan on truc_lan { c = rect(64, 2, center: [0, 1]) }
+  chot = revolve(chot_lan, axis: x)
+  cac_chot = spin(chot, count: 9, about: z)
+  color con_lan "#5d6166"
+  color cac_con_lan "#5d6166"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

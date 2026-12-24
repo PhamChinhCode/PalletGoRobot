@@ -1,0 +1,16 @@
+partdown 2
+part "Má hông đỡ tay" {
+  material "6061-T6"
+  color "#c4c8cc"
+  made by laser then drill
+  or made by waterjet then drill
+  or made by machine
+  // Bắt mặt trong thanh dọc đáy, mang hai dầm ray ngang. Mép trước dừng ngay sau động cơ bánh trước. y theo robot, z từ sàn
+  // Cửa nhỏ giữa: bên trái cho đai trục ngang chui ra ngoài; bên phải hai lỗ cạnh cửa giữ gá puly
+  sketch v on yz { r = polygon([[-130, 20], [68, 20], [68, 85], [-130, 85]], corner: 4) - rect(20, 22, center: [-59.5, 42], corner: 4) - rect(46, 26, center: [7, 43], corner: 6) }
+  tam = extrude(v, 5)
+  lo_doc = hole(tam.right, at: [[-120, 75], [-90, 75], [-55, 75], [0, 75], [55, 75]], d: 5.4)
+  lo_dam = hole(tam.right, at: [[-115, 30], [54, 30]], d: 5.4)
+  lo_puly = hole(tam.right, at: [[-77.5, 42], [-41.5, 42]], d: 5.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,13 @@
+partdown 2
+part "Bộ nguồn 12 V cho Jetson" {
+  material "6061-T6"
+  color "#8d9298"
+  bought
+  designation "Tăng giảm áp DC-DC 8-36 V ra 12 V 6 A, vỏ nhôm 74x74x32"
+  mass 280 g
+  sketch v on xy { r = rect(74, 74, corner: 3) }
+  vo = extrude(v, 32)
+  sketch k on vo.top { r = repeat(rect(70, 3), at: row(from: [0, -28], to: [0, 28], count: 8)) }
+  khe = cut(k, depth: 6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

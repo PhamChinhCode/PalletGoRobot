@@ -1,0 +1,10 @@
+partdown 2
+part "Đệm cao su M3" {
+  material "Silicone rubber" (density: 0.0012 g/mm3, modulus: 2.5 MPa, yield: 5 MPa)
+  color "#2f3236"
+  bought
+  designation "Vòng đệm silicone 3x7x1.5, độ cứng 60A"
+  sketch v on xy { c = circle(d: 7) - circle(d: 3.2) }
+  than = extrude(v, 1.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

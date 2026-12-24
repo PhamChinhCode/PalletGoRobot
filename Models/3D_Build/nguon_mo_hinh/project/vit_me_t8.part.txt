@@ -1,0 +1,14 @@
+partdown 2
+part "Vít me T8 bước 2" {
+  material "304 stainless"
+  color "#b4bac0"
+  bought
+  designation "Vít me T8x2 (1 đầu mối, tự hãm) x {dai}"
+  param dai: length = 363 in 50..500 "Chiều dài"
+  // why: bước 2 mm để xe nâng không tự tụt khi mất điện hoặc dừng khẩn
+  // rough: ren vẽ trơn, đường kính ngoài 8
+  sketch v on xy { c = circle(d: 8) }
+  than = extrude(v, dai)
+  vat = chamfer(edges(than.top, than.sides), 0.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

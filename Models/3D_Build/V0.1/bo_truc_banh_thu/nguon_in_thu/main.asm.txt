@@ -1,0 +1,22 @@
+partdown 2
+assembly "Bộ trục bánh in thử" {
+  frame goc = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  use ga = part("ga_in.part")
+  joint j1 = fixed(goc, ga.o, same_way: true)
+  use goi = part("goi_in.part")
+  joint j2 = fixed(goc, goi.o, same_way: true)
+  use truc = part("truc_in.part")
+  joint j3 = fixed(goc, truc.o, same_way: true)
+  use dc = part("dong_co_jgb37.part")
+  frame cho_dc = place(origin: [0, 0, -1.5], z: [0, 0, 1], x: [1, 0, 0])
+  joint j4 = fixed(cho_dc, dc.o, same_way: true)
+  use bi = part("vong_bi.part", d_trong: 17, d_ngoai: 26, day: 5, copies: 2)
+  frame cho_bi_0 = place(origin: [0, 0, 6.8], z: [0, 0, 1], x: [1, 0, 0])
+  joint j5 = fixed(cho_bi_0, bi[0].o, same_way: true)
+  frame cho_bi_1 = place(origin: [0, 0, 17.9], z: [0, 0, 1], x: [1, 0, 0])
+  joint j6 = fixed(cho_bi_1, bi[1].o, same_way: true)
+  use banh = part("banh_mecanum.part")
+  joint j7 = fixed(truc.banh, banh.o, same_way: true)
+  use phe = part("phe_17.part")
+  joint j8 = fixed(truc.phe, phe.o, same_way: true)
+}

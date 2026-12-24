@@ -1,0 +1,15 @@
+partdown 2
+part "Moay ơ trụ quay" {
+  material "6061-T6"
+  color "#c4c8cc"
+  made by machine
+
+  // Bắt vào vành trong ổ xoay, đội tấm đế trụ lên trên puly vành. Vấu nhỏ ở chân chạy trong hốc của puly vành
+  sketch v on xy { c = circle(r: 21.5) - circle(d: 16) }
+  than = extrude(v, 17)
+  sketch u on xy(0.6) { r = rect(10, 8, center: [20.2, 0]) }
+  vau = extrude(u, 4)
+  lo_o_xoay = hole(than.top, at: ring(center: [0, 0], d: 28, count: 6, start: 30 deg), d: 3.4, counterbore_d: 6.2, counterbore_depth: 12)
+  lo_de = hole(than.top, at: [[15.000, 0.000], [7.500, 12.990], [-7.500, 12.990], [-15.000, 0.000]], thread: "M4", depth: 9)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

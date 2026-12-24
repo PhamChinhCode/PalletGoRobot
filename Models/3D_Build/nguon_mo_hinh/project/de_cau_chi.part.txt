@@ -1,0 +1,17 @@
+partdown 2
+part "Đế cầu chì dẹt ATO" {
+  material "ABS"
+  color "#5a5d62"
+  bought
+  designation "Đế cầu chì dẹt ATO có nắp, bắt vít, cầu chì {tri_so} A"
+  mass 18 g
+  param tri_so: count = 25 "Trị số cầu chì"
+  // Kích thước đại diện, đo lại hàng mua trước khi khoan
+  sketch v on xy { r = rect(40, 22, corner: 3) }
+  de = extrude(v, 12)
+  sketch n on de.top { r = rect(20, 16, corner: 2) }
+  nap = extrude(n, 7)
+  lo = hole(de.top, at: [[-15, 0], [15, 0]], d: 3.4)
+  color nap "#f0701e"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

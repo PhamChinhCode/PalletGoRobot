@@ -1,0 +1,16 @@
+partdown 2
+part "Nút nguồn chính, nối dài SW1" {
+  material "304 stainless"
+  color "#b4bac0"
+  bought
+  designation "Nút nhấn giữ (có chốt) kim loại 19 mm"
+  mass 20 g
+  // z = 0 là mặt ngoài của vách; thân thò vào trong
+  sketch t on xy { c = circle(d: 18.8) }
+  than = extrude(t, 24, down: true)
+  sketch v on xy { c = circle(d: 23) }
+  vanh = extrude(v, 2)
+  sketch n on vanh.top { c = circle(d: 14) }
+  nut = extrude(n, 1.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

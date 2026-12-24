@@ -1,0 +1,52 @@
+{
+ "title": "Đế trụ, đai quay 80 N",
+ "format": "2.126",
+ "target": 2,
+ "maxDeflection_mm": 0.3,
+ "body": "tru.de",
+ "dependsOn": [
+  "tru.dc_quay",
+  "tru.dai_quay",
+  "tru.moay_o"
+ ],
+ "partMaterial": "6061-T6",
+ "partMade": {
+  "formedBy": "",
+  "mark": 3637985209,
+  "others": "d1anxz6h2166136261:01e7y,021mu,0438j,0lk1z,0lx4i,0x1xg,17as2,1ba7m,28ipb,298fn,2goxd,32t38,3f5yt,4236z,45rx1,4jkxg,4mgcx,5nh61,7c1d4,7c97l,7iwz0,85t90,9dly4,9dr1v,9n9i4,9tu6z,a7llz,a9fwt f0zy0 e4c3s 0.913 386000 104.6 -53.9 55.6 -13.8,aux6b,axrmv,b1fog,bf10c,bmazg,bw8w9,c0nza,cek0e,cm0gs,d032v,dhgfk,dvidh,dz7d6,ebd0z,eber0,fbdts z1u6k q7inf 0.0506 34100 0 1.9 0 -8.5,fdta9,fdu5c,ff9km,fmn5t,g6p13,gbpj6,hh42l,hjqh3,hs2ug,i26s2,iveck,iw3o2,j5vm2,jgm2l,jy82d,kp5mt,kv6ys,kvf50,lc8ja,lcdej,m7l5v,mfwqf,n536x,n5l9z,nayfb,o6xdn,oly6a,oozbh,os578,p6wkx,pa5w5,qgw7x,r8zyv,s1owl,sghoq,sk27b,spq63,szc9e,td667,txxp5,u9jyu,uq4ci,ww0yh,xlvf9 3bx2z 7u3vv 0.0017 78700 0 -14.2 7.1 -3.9,xpmtq,yjceu,yzn02,zhnak,zt1d8,zt7eo,zzwhl",
+  "touchedWhenRun": [1,1],
+  "ranOn": "d1anxz6h2166136261z 1814450482 3673184331 [0,0,1] 770502869 13"
+ },
+ "partBox": [
+  [-75.5,-40.47,0],
+  [72,49,6]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "clamps": [
+  {
+   "name": "Mặt moay ơ",
+   "faces": [
+    "tam flat [0,0,-1] from [-75.5,-40.47,0] to [72,49,0] 0t7z-lpm3-66-@u67r"
+   ],
+   "between": {
+    "x": [-20,20],
+    "y": [-20,20]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Đai kéo động cơ quay",
+   "faces": [
+    "lo_cot flat [-0.44,-0.9,0] from [-69.95,11.68,0] to [-66.55,13.36,6] 0t7z-lbb2-112-t1cp-fxl2-@efmz",
+    "lo_cot flat [-0.44,-0.9,0] from [-69.95,42.68,0] to [-66.55,44.36,6] 0t7z-bkrc-112-t5wl-pzjq-@ppit",
+    "lo_cot flat [-0.44,-0.9,0] from [-38.95,11.68,0] to [-35.55,13.36,6] 0t7z-em1k-112-pzjq-t5wl-@lw80",
+    "lo_cot flat [-0.44,-0.9,0] from [-38.95,42.68,0] to [-35.55,44.36,6] 0t7z-seke-112-fxl2-t1cp-@r65z"
+   ],
+   "through": [-53.5,26.5,-4],
+   "newtons": [71.7,-35.5,0],
+   "supports": false
+  }
+ ]
+}

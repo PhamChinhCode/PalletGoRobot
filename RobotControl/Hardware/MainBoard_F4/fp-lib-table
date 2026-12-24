@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "RobotController")(type "KiCad")(uri "${KIPRJMOD}/RobotController.pretty")(options "")(descr "Project footprints (AONR21357 DFN-8 from MiniPID_Manual)"))
+)

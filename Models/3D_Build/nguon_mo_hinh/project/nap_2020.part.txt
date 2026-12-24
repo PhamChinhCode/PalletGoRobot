@@ -1,0 +1,15 @@
+partdown 2
+part "Nắp đầu nhôm 2020" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 4, infill: 40)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+  // Bịt hai đầu trước của thanh dọc đáy, không để cạnh sắc
+  sketch v on xz { r = rect(20, 20, corner: 3) }
+  nap = extrude(v, 4)
+  lo = hole(nap.front, at: [0, 0], d: 5.4, countersink_d: 10.5)
+  // Mặt đặt xuống bàn in
+  frame print_bed = place(nap.front, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,18 @@
+partdown 2
+part "Gối trục sau giữa hai làn" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 4, infill: 40)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+  // Theo trục robot; áp vào mặt má giữa ở x = 1.5. Mỗi làn có vòng bi riêng nên hai làn quay độc lập
+  sketch v on yz(1.5) { r = polygon([[204, -14], [237, -14], [237, -0.8], [222.8, -0.8], [222.8, -4.6], [204, -4.6]], corner: 1) }
+  than = extrude(v, 6.5)
+  // Ổ vòng bi mở về phía má, gờ ngoài giữ vòng bi không trôi
+  o_bi = hole(than.left, at: [-230, -7], d: 10.1, depth: 5)
+  lo_truc = hole(than.right, at: [230, -7], d: 7.5)
+  lo_vit = hole(than.right, at: [[209, -9.5], [219.5, -11.5]], d: 3.4, counterbore_d: 6.2, counterbore_depth: 3.2)
+  // Mặt đặt xuống bàn in
+  frame print_bed = place(than.right, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

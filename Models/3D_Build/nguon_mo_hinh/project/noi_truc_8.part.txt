@@ -1,0 +1,14 @@
+partdown 2
+part "Khớp nối trục 5 và 4 mm" {
+  material "1018 steel"
+  color "#9ba1a7"
+  made by machine
+  // Ngoài 8 h6 chạy trong ổ MR128. Lỗ 5 H7 dán trục sau bằng keo Loctite 638, lỗ 4 H7 nhận trục động cơ, vít hãm M3x3 tì vào mặt vát
+  sketch v on xy { c = circle(d: 8) }
+  than = extrude(v, 14.5)
+  lo_5 = hole(than.bottom, at: [0, 0], d: 5, depth: 6.35)
+  lo_4 = hole(than.top, at: [0, 0], d: 4, depth: 8.15)
+  sketch h on xz { c = circle(d: 2.5, center: [0, 8.4]) }
+  lo_ham = cut(h, depth: 6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

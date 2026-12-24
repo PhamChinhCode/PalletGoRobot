@@ -1,0 +1,15 @@
+partdown 2
+part "Công tắc hành trình" {
+  material "ABS"
+  color "#5d6166"
+  bought
+  designation "Công tắc hành trình KW12"
+  mass 3 g
+  sketch v on xy { r = rect(20, 6) }
+  than = extrude(v, 10)
+  lo = hole(than.front, at: [[-4.75, 3], [4.75, 3]], d: 2.4)
+  sketch c on xz(3) { r = polygon([[-8, 9.5], [-7, 9.5], [-7, 10.4], [10, 13], [10, 13.4], [-8, 10.8]]) }
+  can = extrude(c, 6, down: true)
+  color can "#c4c8cc"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,47 @@
+{
+ "title": "Đế nút dừng, ấn 100 N",
+ "format": "2.126",
+ "target": 3,
+ "maxDeflection_mm": 1,
+ "body": "khung.nep_sau",
+ "dependsOn": [
+  "khung.cot[1]",
+  "gam.dung_khan"
+ ],
+ "partMaterial": "PETG-CF",
+ "partMade": {
+  "formedBy": "",
+  "others": "d1anxz6h2166136261:01e7y,021mu,0438j,0lk1z,0lx4i,0x1xg,17as2,1ba7m,28ipb,298fn,2goxd,32t38,3f5yt,4236z,45rx1,4jkxg,4mgcx,5nh61,7c1d4,7c97l,7iwz0,85t90,9dly4,9dr1v,9n9i4,9tu6z,a7llz,a9fwt,aux6b,axrmv,b1fog,bf10c,bmazg,bw8w9,c0nza,cek0e,cm0gs,d032v,dhgfk,dvidh,dz7d6,ebd0z,eber0,fbdts,fdta9,fdu5c,ff9km,fmn5t 64vsz fd53a 0.06 77400 0 -10 248 40,g6p13,gbpj6,hh42l,hjqh3,hs2ug,i26s2,iveck,iw3o2,j5vm2,jgm2l,jy82d,kp5mt,kv6ys,kvf50,lc8ja,lcdej,m7l5v,mfwqf o3g4t u4par 2.65 2140000 184.4 -180 73.3 -192.4,n536x,n5l9z,nayfb,o6xdn,oly6a,oozbh,os578,p6wkx,qgw7x,r8zyv,s1owl,sghoq,sk27b,spq63,szc9e,td667,txxp5,u9jyu,uq4ci,w9ddu,ww0yh,xlvf9,xpmtq,yjceu,yzn02,zhnak,zt1d8,zt7eo,zzwhl",
+  "touchedWhenRun": [1,1],
+  "ranOn": "d1anxz6h2166136261z 765074325 951092148 [0,0,1] 3844552280 2"
+ },
+ "partBox": [
+  [-34,-41,-20],
+  [15,270,18]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "seconds": 0,
+ "clamps": [
+  {
+   "name": "Đỉnh cột",
+   "faces": [
+    "nua_duoi flat [0,0,-1] from [-34,-41,0] to [15,270,0] 0t7z-lpm3-37-@mwuh"
+   ],
+   "between": {
+    "x": [-10,10],
+    "y": [250,270]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Tay ấn nút",
+   "faces": [
+    "nua_tren flat [0,0,1] from [-34,-41,18] to [15,270,18] 0t7z-lpm3-59-@wmxe"
+   ],
+   "spot": [-10,248,18],
+   "newtons": [-30,0,-100]
+  }
+ ]
+}

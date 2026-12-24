@@ -1,0 +1,17 @@
+partdown 2
+part "Nắp che puly ngang" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 4, infill: 40)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+  // Che puly và đai ở bên hông xe. x, y theo robot, z từ sàn; hở phía trong cho đai đi vào gầm
+  sketch m on xz(72) { r = rect(50, 44, center: [-220, 42], corner: 3) + repeat(circle(d: 9), at: [[-238, 68.5], [-206, 68.5]]) + rect(9, 6, center: [-238, 65]) + rect(9, 6, center: [-206, 65]) }
+  khoi = extrude(m, 20, down: true)
+  sketch t on xz(70) { r = rect(60, 39, center: [-213, 42], corner: 2) }
+  long = cut(t, depth: 18)
+  lo = hole(khoi.front, at: [[-238, 69], [-206, 69]], d: 3.4)
+  // Mặt đặt xuống bàn in
+  frame print_bed = place(khoi.front, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

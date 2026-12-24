@@ -1,0 +1,16 @@
+partdown 2
+part "Puly GT2" {
+  material "6061-T6"
+  color "#b4bac0"
+  bought
+  designation "Puly GT2 {rang} răng, lỗ {lo}, đai {ban}, dài {than_dai}"
+  param rang: count = 20 in 14..80 "Số răng"
+  param lo: length = 5 in 3..15 "Lỗ trục"
+  param ban: length = 7 in 5..12 "Bề rộng lòng đai"
+  param than_dai: length = 16 in 6..24 "Tổng chiều dài"
+  let r_dinh = rang / pi - 0.25
+  // rough: răng vẽ trơn ở đường kính đỉnh răng; dùng loại vành thấp để vành không cao hơn lưng đai
+  sketch bien on xz { b = polygon([[lo / 2, 0], [r_dinh + 0.8, 0], [r_dinh + 0.8, 1], [r_dinh, 1], [r_dinh, 1 + ban], [r_dinh + 0.8, 1 + ban], [r_dinh + 0.8, than_dai], [lo / 2, than_dai]]) }
+  than = revolve(bien, axis: y)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

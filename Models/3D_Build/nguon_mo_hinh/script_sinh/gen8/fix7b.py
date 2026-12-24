@@ -1,0 +1,52 @@
+p="cad2-e50f/gen7/gen_asm.py"; s=open(p,encoding="utf8").read()
+def R(a,b,n=1):
+    global s
+    assert s.count(a)==n,(s.count(a),a[:90]); s=s.replace(a,b)
+R('import os\n','import os,math\n')
+R('B=[119,259]; O0=-96','YF=-152; YD=-190   # YF: truc banh truoc; YD: dau truoc thanh doc day\nB=[119,259]; O0=-96')
+R('Hai thanh dọc đáy, 540 mm','Hai thanh dọc đáy, 460 mm, đầu trước nằm lọt sau mép bánh trước')
+R('[([sx*180,-270,75],Y) for sx in(1,-1)],"dai: 540"','[([sx*180,YD,75],Y) for sx in(1,-1)],"dai: 460"')
+R('[([sx*180,-270,75],Z) for sx in(1,-1)])','[([sx*180,YD,75],Z) for sx in(1,-1)])')
+R('    K.append(([sx*170,250,75],([0,-1,0],x)))\n','')
+R('a.p("ke","ke_goc_2020",K); a.save()','a.p("ke","ke_goc_2020",K)\na.c("Góc đáy sau dùng bản mã phẳng bên dưới, chừa chỗ cho đuôi tay lướt ngang")\na.p("ban_ma","ban_ma_day",[([0,0,61],Z)]); a.p("ban_ma_trai","ban_ma_day",[([0,0,61],([0,0,1],[-1,0,0]))],"mirror: yz"); a.save()')
+R('-228','YF',s.count('-228')) 
+# xe ngang
+s=s.replace('"cong_tac","cong_tac",[([-27,12.5,62]','"cong_tac","cong_tac",[([-27,12.5,62]')
+# tay
+i=s.index('a.c("Động cơ xoay trụ đi theo tay'); j=s.index('a.p("ga_day","ga_day_tay"',i)
+s=s[:i]+'''a.c("Puly vành đứng yên trên vành ngoài ổ xoay; động cơ quay nằm trên đế trụ, tự kéo mình chạy quanh vành này")
+a.p("mam","puly_mam",[([0,0,79],Z)]); k=math.radians(78-180)
+a.p("kep_quay","kep_dai_quay",[([0,0,86],([0,0,1],[math.cos(k),math.sin(k),0]))])
+'''+s[j:]
+R('a.c("Công tắc gốc trục quay: cánh tấm đế trụ chạm cần ở 0 độ")\na.p("ga_cong_tac","ga_cong_tac_quay",[([0,0,0],Z)]); a.p("cong_tac","cong_tac",[([62,-8.4,93],([0,1,0],[-1,0,0]))])','a.c("Công tắc gốc trục quay: chốt dưới tấm đế trụ chạm cần ở 0 độ")\na.p("ga_cong_tac","ga_cong_tac_quay",[([0,0,67],Z)]); a.p("cong_tac","cong_tac",[([-10,48,92],([-1,0,0],[0,-1,0]))])')
+# dan dong ngang
+i=s.index('a.p("ray","ray_mgn",[([0,y,40],Z)'); j=s.index("# ---- tru quay",i)
+s=s[:i]+'''a.p("ray","ray_mgn",[([0,y,40],Z) for y in(-115,54)],"rong: 12, cao: 8, dai: 300, buoc: 25, so_lo: 12")
+MX_,IX=-218,146   # tam 364 mm = dai kin 760 mm, 16 rang
+a.c("Động cơ ngang nằm ngoài thanh dọc đáy bên trái, sau bánh trước; đai chui qua cửa má hông, chạy giữa hai dầm ray")
+a.p("ga_dc","ga_dong_co_x",[([0,0,0],Z)]); a.p("dc","nema17",[([MX_,-48,42],YM)],"than: 34, truc_dai: 20"); a.p("nap_che","nap_che_x",[([0,0,0],Z)])
+a.p("ga_puly","ga_puly_x",[([0,0,0],Z)])
+a.p("puly","puly_gt2",[([MX_,-55,42],YM)],"rang: 16, lo: 5, than_dai: 13"); a.p("puly_cang","puly_gt2",[([IX,-55.3,42],YM)],"rang: 16, lo: 5, than_dai: 8.4")
+a.p("chot","truc_tron",[([IX,-47.5,42],YM)],"d: 5, dai: 24")
+a.p("dai","dai_vong",[([MX_,-56.5,42],YM)],"rang_1: 16, rang_2: 16, tam: 364")
+a.c("Công tắc gốc trục ngang: mép phải tấm xe chạm cần ở x = 75")
+ct=([162.6,-99,56],([-1,0,0],[0,0,1])); a.p("cong_tac","cong_tac",[ct]); a.p("ga_cong_tac","ga_cong_tac",[ct]); a.save()
+'''+s[j:]
+# tru
+R('a.p("mam","puly_mam",[([0,0,79],Z)]); a.p("kep_quay","kep_dai_quay",[([0,0,79],Z)]); a.p("de","tam_de_tru",[([0,0,89],Z)])','a.p("moay_o","moay_o",[([0,0,79],Z)]); a.p("de","tam_de_tru",[([0,0,96],Z)])')
+R('a.p("tru","nhom_2020",[([0,-26,97],Z)],"dai: 335")','a.p("tru","nhom_2020",[([0,-26,102],Z)],"dai: 330")')
+R('[([-10,-26,97],([0,0,1],[-1,0,0])),([0,-16,97],','[([-10,-26,102],([0,0,1],[-1,0,0])),([0,-16,102],')
+R('[([MX+i*15.5,MY+j*15.5,97],Z)','[([MX+i*15.5,MY+j*15.5,102],Z)'); R('[([MX,MY,112],','[([MX,MY,117],')
+R('[([MX,MY,97.6],Z)]','[([MX,MY,102.6],Z)]'); R('[([SX,SY,97.6],Z)]','[([SX,SY,102.6],Z)]'); R('[([SX,SY,99],','[([SX,SY,104],')
+R('[([SX,SY,90],Z)],"dai: 338"','[([SX,SY,96],Z)],"dai: 332"'); R('[([SX,SY,92],Z),','[([SX,SY,97],Z),')
+R('a.c("Công tắc gốc trục nâng','''a.c("Động cơ quay cũng đứng trên đế trụ, đối xứng với động cơ nâng, trục quay xuống; đai kín 260 mm ôm puly vành")
+RX,RY=-53.5,26.5; g=math.degrees(math.atan2(RY,RX))-90; g=math.radians(g)
+a.p("cot_quay","cot_m3",[([RX+i*15.5,RY+j*15.5,102],Z) for i in(-1,1) for j in(-1,1)],"dai: 10")
+a.p("dc_quay","nema17",[([RX,RY,112],([0,0,-1],[1,0,0]))],"than: 28, truc_dai: 24")
+a.p("puly_nho","puly_gt2",[([RX,RY,88],Z)],"rang: 20, lo: 5, ban: 6.2, than_dai: 7.4"); a.p("dai_quay","dai_quay",[([0,0,89.1],([0,0,1],[math.cos(g),math.sin(g),0]))])
+a.p("chot_goc","cot_m3",[([-26,42,90],Z)],"dai: 6")
+a.c("Công tắc gốc trục nâng''')
+R('a.p("ga_cong_tac","ga_cong_tac_nang",[([0,0,97],Z)]); a.p("cong_tac","cong_tac",[([-32.8,-28,97]','a.p("ga_cong_tac","ga_cong_tac_nang",[([0,0,102],Z)]); a.p("cong_tac","cong_tac",[([-32.8,-28,102]')
+R('[([26,-28,104],','[([26,-28,109],')
+R('limit: -60..60','limit: -75..75')
+open(p,"w",encoding="utf8",newline="\n").write(s)

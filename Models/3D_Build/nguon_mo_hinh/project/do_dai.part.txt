@@ -1,0 +1,19 @@
+partdown 2
+part "Máng đỡ đai" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 4, infill: 40)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+  // Tâm làn x = 0, phía động cơ ở +x. Hai đường trượt đai dán băng PTFE 0.1 mm
+  let day_dai = 0.9
+  sketch v on xy(-day_dai) { r = polygon([[-52, 2], [52, 2], [52, 160], [45, 160], [45, 218], [-52, 218]]) - rect(46, 60, center: [0, 50], corner: 6) - rect(46, 60, center: [0, 130], corner: 6) }
+  mat = extrude(v, 3, down: true)
+  sketch th on xy(-day_dai) { r = rect(5, 158, center: [49.5, 81]) + rect(5, 158, center: [-49.5, 81]) + rect(4, 216, center: [27, 110]) + rect(4, 216, center: [-27, 110]) }
+  gan_doc = extrude(th, 11, down: true)
+  lo_phai = hole(gan_doc.right, at: [[20, -8], [100, -8], [140, -8]], d: 4, depth: 5)
+  lo_trai = hole(gan_doc.left, at: [[-20, -8], [-100, -8], [-140, -8]], d: 4, depth: 5)
+  // Mặt đặt xuống bàn in
+  frame print_bed = place(mat.top, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

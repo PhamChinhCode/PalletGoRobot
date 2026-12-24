@@ -1,0 +1,13 @@
+partdown 2
+part "Bản mã góc đáy" {
+  material "6061-T6"
+  color "#c4c8cc"
+  made by laser then drill
+  or made by waterjet then drill
+  or made by machine
+  // Bắt dưới góc thanh dọc đáy và thanh ngang sau (bên phải), để góc trong trống cho đuôi tay lướt ngang. x, y theo robot
+  sketch v on xy { r = rect(60, 20, center: [160, 260], corner: 2) + rect(20, 34, center: [180, 253], corner: 2) }
+  tam = extrude(v, 4)
+  lo = hole(tam.top, at: [[180, 243], [180, 260], [159, 260], [138, 260]], d: 5.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

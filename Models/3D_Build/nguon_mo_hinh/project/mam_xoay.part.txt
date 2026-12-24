@@ -1,0 +1,15 @@
+partdown 2
+part "Ổ xoay con lăn chéo RU42" {
+  material "1018 steel"
+  color "#aeb3b8"
+  bought
+  designation "Ổ con lăn chéo RU42, 20x70x12 mm"
+  // Chịu được cả lực đứng lẫn mô-men lật trong bề dày 12 mm. rough: hai vành vẽ liền
+  sketch v on xy { c = circle(d: 70) - circle(d: 20) }
+  than = extrude(v, 12)
+  sketch k on than.top { c = circle(d: 46) - circle(d: 44) }
+  khe = cut(k, depth: 0.5)
+  lo_ngoai = hole(than.top, at: ring(center: [0, 0], d: 57, count: 6), thread: "M3", depth: 8)
+  lo_trong = hole(than.top, at: ring(center: [0, 0], d: 28, count: 6, start: 30 deg), thread: "M3", depth: 8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,19 @@
+partdown 2
+part "Tấm gá động cơ bánh" {
+  material "6061-T6"
+  color "#c4c8cc"
+  made by laser then drill
+  or made by waterjet then drill
+  or made by machine
+  param day: length = 4 in 2..6 "Bề dày"
+  // Gốc ở trục bánh, mặt z = 0 tì vào nhôm khung
+  sketch v on xy { r = rect(64, 62, center: [0, 4.2], corner: 5) }
+  tam = extrude(v, day)
+  // Trục lệch 7 mm so với hộp số. Chỉ dùng 3 vít M3 phía dưới của động cơ, lỗ rộng vì động cơ treo mềm trên đệm cao su
+  lo_truc = hole(tam.top, at: [0, 0], d: 13)
+  lo_dong_co = hole(tam.top, at: [[-13.42, -14.75], [13.42, -14.75], [0, -22.5]], d: 4.5)
+  // Bốn vít M4x16 giữ gối đỡ ổ bi, đai ốc tự hãm phía động cơ
+  lo_goi = hole(tam.top, at: [[-24, -5.5], [24, -5.5], [-24, 7.5], [24, 7.5]], d: 4.3)
+  lo_khung = hole(tam.top, at: [[-22, 24.5], [0, 24.5], [22, 24.5]], d: 5.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,22 @@
+partdown 2
+part "Con trượt bi MGN-H" {
+  material "1018 steel"
+  color "#a3a9b0"
+  bought
+  designation "Con trượt MGN{ray_rong}H"
+  param ray_rong: length = 12 in 9..15 "Cỡ ray"
+  param rong: length = 27 in 15..40 "Bề rộng"
+  param dai: length = 45.4 in 20..60 "Chiều dài"
+  param cao: length = 13 in 8..20 "Cao tính từ đáy ray"
+  param ho: length = 3 in 1..5 "Khe dưới"
+  param lo_x: length = 20 "Bước lỗ dọc"
+  param lo_y: length = 20 "Bước lỗ ngang"
+  param cao_ray: length = 8 "Chiều cao ray"
+  sketch tiet_dien on yz { v = rect(rong, cao - ho, center: [0, (cao + ho) / 2], corner: 0.8) - rect(ray_rong + 0.4, cao_ray + 0.3, center: [0, (cao_ray + 0.3) / 2]) }
+  than = extrude(tiet_dien, dai, both: true)
+  lo_vit = hole(than.top, at: grid(center: [0, 0], count: [2, 2], step: [lo_x, lo_y]), thread: "M3", depth: 3)
+  // Hai nắp nhựa đầu con trượt
+  color than.left "#f0701e"
+  color than.right "#f0701e"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

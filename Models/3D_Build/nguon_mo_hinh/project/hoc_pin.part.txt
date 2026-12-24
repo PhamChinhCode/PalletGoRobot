@@ -1,0 +1,27 @@
+partdown 2
+part "Hộc pin" {
+  material "PETG" (density: 0.00127 g/mm3)
+  color "#585b60"
+  made by print(walls: 4, infill: 40)
+  // x = 0 áp vào khay nhôm, mở về phía cửa hông; y dọc xe, z = 0 là đáy. Lòng hộc 96 x 79.5, pin 94 x 78
+  sketch v on yz { r = rect(100.8, 84.9, center: [0, 42.45], corner: 4) }
+  vach = extrude(v, 4)
+  sketch lg on yz(4) { r = rect(100.8, 84.9, center: [0, 42.45], corner: 4) - rect(96, 79.5, center: [0, 42.75], corner: 2) }
+  thanh = extrude(lg, 61)
+  // Miệng hộc chạy tới sát tấm hông để vỏ pin không cọ mép nhôm
+  // Đầu vít M4 chìm hẳn, không chạm vỏ pin
+  lo_vit = hole(vach.right, at: [[-36, 18], [36, 18], [-36, 66], [36, 66]], d: 4.5, countersink_d: 9.4)
+  // Khe thoáng ở vách, hai bên và đáy
+  sketch kv on yz { r = repeat(slot(from: [0, 27], to: [0, 58], width: 6), at: [[-24, 0], [-12, 0], [0, 0], [12, 0], [24, 0]]) }
+  khe_vach = cut(kv, depth: 10, both: true)
+  sketch kb on xz { r = repeat(slot(from: [0, 18], to: [0, 66], width: 6), at: [[16, 0], [28, 0], [40, 0], [52, 0]]) }
+  khe_ben = cut(kb, depth: 110, both: true)
+  sketch kd on xy { r = repeat(slot(from: [14, 0], to: [42, 0], width: 6), at: [[0, -32], [0, -16], [0, 0], [0, 16], [0, 32]]) }
+  khe_day = cut(kd, depth: 8, both: true)
+  // Chừa mép trên cho dây và đầu XT60 đi lên cầu chì
+  sketch kt on xy(80) { r = rect(30, 56, center: [52, 0], corner: 2) }
+  cua_day = cut(kt, depth: 12, both: true)
+  // Mặt đặt xuống bàn in
+  frame print_bed = place(vach.left, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

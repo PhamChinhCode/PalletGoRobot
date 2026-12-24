@@ -1,0 +1,19 @@
+partdown 2
+part "Đế camera" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 4, infill: 40)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+  // Bắt mặt trước tấm xe nâng, hai tai ôm hai đầu camera. Nới hai vít M3 ở tai để chỉnh góc nhìn lên xuống
+  sketch b on xz(55) { r = rect(109, 17, center: [0, 124.5], corner: 2) }
+  de = extrude(b, 4)
+  sketch t on yz(50.5) { r = polygon([[-59, 116], [-52, 116], [-52, 158], [-69, 158], [-69, 134]], corner: 2) }
+  tai_phai = extrude(t, 4)
+  tai_trai = mirror(tai_phai, across: yz)
+  lo = hole(de.front, at: [[-24, 128], [24, 128]], d: 4, depth: 3.6)
+  lo_chot = hole(tai_phai.right, at: [-61, 152], d: 3.4)
+  // Mặt đặt xuống bàn in
+  frame print_bed = place(de.front, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

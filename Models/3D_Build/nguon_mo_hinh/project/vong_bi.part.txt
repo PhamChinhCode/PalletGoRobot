@@ -1,0 +1,15 @@
+partdown 2
+part "Vòng bi" {
+  material "1018 steel"
+  color "#b4bac0"
+  bought
+  designation "Vòng bi {d_trong}x{d_ngoai}x{day}"
+  param d_trong: length = 8 "Lỗ"
+  param d_ngoai: length = 16 "Đường kính ngoài"
+  param day: length = 5 "Bề dày"
+  sketch v on xy { c = circle(d: d_ngoai) - circle(d: d_trong) }
+  than = extrude(v, day)
+  sketch r on than.top { c = circle(d: d_ngoai * 0.82 + 0.18 * d_trong) - circle(d: d_trong + 0.25 * (d_ngoai - d_trong)) }
+  ranh = cut(r, depth: 0.3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

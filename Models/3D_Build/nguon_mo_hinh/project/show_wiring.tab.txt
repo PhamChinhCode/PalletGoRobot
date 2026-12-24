@@ -1,0 +1,434 @@
+{
+ "title": "Show wiring",
+ "about": "Dây nối giữa các bo và chỗ còn thiếu",
+ "show": "model",
+ "format": "2.126",
+ "headline": "2 chỗ cần xử lý trước",
+ "note": "Bấm từng dòng để xem dây và chân cắm. Đường dây và vị trí giắc chỉ để minh họa.",
+ "look": [
+  -0.7,
+  -0.6,
+  1.1
+ ],
+ "hide": [
+  "vo",
+  "banh_a",
+  "banh_b"
+ ],
+ "faint": "rest",
+ "rows": [
+  {
+   "name": "Pin phải: động lực",
+   "value": "4S2P, cầu chì 25 A",
+   "note": "Pin bên phải nuôi bo nguồn, bo F4, động cơ DC và trục bước. Dây dương qua cầu chì tổng 25 A ngay trên hộc pin, rồi mới tới XT60 của bo nguồn (nhận 2S đến 6S). 25 A là trị số khởi đầu, đo dòng thật rồi chọn lại. Dây 12 AWG. Không nối song song hai pin.",
+   "parts": [
+    "hop_phai.pin",
+    "hop_phai.xt60",
+    "hop_phai.cau_chi_tong",
+    "hop_phai.mach_nguon"
+   ],
+   "color": "#d23b35",
+   "flows": [
+    {
+     "path": [
+      "if(u < 0.500, 185 + -51 * t, 134 + 8 * t)",
+      "if(u < 0.500, 44 + -32 * t, 12 + 175 * t)",
+      "if(u < 0.500, 193 + 32 * t + 20 * sin(180 * t), 226 + -66 * t + 34 * sin(180 * t))"
+     ],
+     "lines": 2,
+     "speed": "120 mm/s",
+     "color": "#d23b35"
+    }
+   ],
+   "zoom": true
+  },
+  {
+   "name": "Nút dừng khẩn",
+   "value": "NC, cắt VM",
+   "note": "Hai dây vào đầu XH-2P của bo nguồn. Nhấn nút hoặc đứt dây đều cắt VM bằng phần cứng; Jetson và bo F4 vẫn có điện.",
+   "parts": [
+    "gam.dung_khan"
+   ],
+   "color": "#e0a800",
+   "flows": [
+    {
+     "path": [
+      "170 + -28 * t",
+      "248 + -151 * t",
+      "395 + -201 * t + 42 * sin(180 * t)"
+     ],
+     "lines": 1,
+     "speed": "120 mm/s",
+     "color": "#e0a800"
+    }
+   ],
+   "zoom": true
+  },
+  {
+   "name": "MiniPID",
+   "value": "cần 4, có 2",
+   "note": "Tám động cơ DC cần 4 mạch, tài liệu mặc định có 2. Bo nguồn chỉ có 2 cổng VM, mỗi cổng 10 A, nên hai mạch chung một cổng. Coi chừng ngược cực: bo nguồn 1 là dương, 2 là GND; J1 của MiniPID 1 là GND, 2 là VIN.",
+   "parts": [
+    "hop_phai.minipid"
+   ],
+   "color": "#d23b35",
+   "flows": [
+    {
+     "path": [
+      "if(u < 0.167, 142 + 0 * t, if(u < 0.500, 142 + 0 * t, if(u < 0.833, 142 + 0 * t, 142 + 0 * t)))",
+      "if(u < 0.167, 146 + 63 * t, if(u < 0.500, 146 + -26 * t, if(u < 0.833, 159 + -39 * t, 159 + 23 * t)))",
+      "if(u < 0.167, 194 + -55 * t + 22 * sin(180 * t), if(u < 0.500, 194 + 39 * t + 18 * sin(180 * t), if(u < 0.833, 194 + 82 * t + 23 * sin(180 * t), 194 + 17 * t + 15 * sin(180 * t))))"
+     ],
+     "lines": 4,
+     "speed": "120 mm/s",
+     "color": "#d23b35"
+    }
+   ],
+   "warn": "1",
+   "zoom": true
+  },
+  {
+   "name": "Động cơ bánh",
+   "value": "2 MiniPID",
+   "note": "J2, J3: 1 OUT1, 2 GND, 3 ENC_A, 4 ENC_B, 5 +3V3, 6 OUT2. Encoder được cấp 3,3 V, hãy kiểm tra encoder cũ có chạy ở mức này không.",
+   "parts": [
+    "gam.dc_banh"
+   ],
+   "color": "#2f6fd0",
+   "flows": [
+    {
+     "path": [
+      "if(u < 0.167, 142 + 29 * t, if(u < 0.500, 142 + 29 * t, if(u < 0.833, 142 + -313 * t, 142 + -313 * t)))",
+      "if(u < 0.167, 226 + -377 * t, if(u < 0.500, 210 + 6 * t, if(u < 0.833, 163 + -315 * t, 163 + 52 * t)))",
+      "if(u < 0.167, 182 + -120 * t + 45 * sin(180 * t), if(u < 0.500, 182 + -120 * t + 27 * sin(180 * t), if(u < 0.833, 260 + -198 * t + 45 * sin(180 * t), 276 + -214 * t + 45 * sin(180 * t))))"
+     ],
+     "lines": 4,
+     "speed": "120 mm/s",
+     "color": "#2f6fd0"
+    }
+   ],
+   "zoom": true
+  },
+  {
+   "name": "Động cơ băng tải",
+   "value": "2 MiniPID nữa",
+   "note": "Mỗi tầng khoang một MiniPID, hai động cơ GA25. Cùng thứ tự chân J2, J3 như động cơ bánh.",
+   "parts": [
+    "tang_1.dc",
+    "tang_2.dc"
+   ],
+   "color": "#8a4fd0",
+   "flows": [
+    {
+     "path": [
+      "if(u < 0.167, 142 + -2 * t, if(u < 0.500, 142 + -282 * t, if(u < 0.833, 142 + -2 * t, 142 + -282 * t)))",
+      "if(u < 0.167, 163 + 67 * t, if(u < 0.500, 163 + 67 * t, if(u < 0.833, 198 + 32 * t, 182 + 48 * t)))",
+      "if(u < 0.167, 217 + -93 * t + 26 * sin(180 * t), if(u < 0.500, 233 + -109 * t + 45 * sin(180 * t), if(u < 0.833, 254 + 10 * t + 16 * sin(180 * t), 254 + 10 * t + 45 * sin(180 * t))))"
+     ],
+     "lines": 4,
+     "speed": "120 mm/s",
+     "color": "#8a4fd0"
+    }
+   ],
+   "zoom": true
+  },
+  {
+   "name": "Bus F4, MiniPID",
+   "value": "UART hoặc I2C",
+   "note": "UART: PC6 TX, PC7 RX tới J5. I2C1: PB6 SCL, PB7 SDA tới J6. Mỗi loại có 2 giắc nên cần cáp chia và ID riêng. Không lắp R11, R12 trên MiniPID.",
+   "parts": [
+    "hop_phai.mach_f4"
+   ],
+   "color": "#2f9e54",
+   "flows": [
+    {
+     "path": [
+      "if(u < 0.167, 142 + 0 * t, if(u < 0.500, 142 + 0 * t, if(u < 0.833, 142 + 0 * t, 142 + 0 * t)))",
+      "if(u < 0.167, 63 + 162 * t, if(u < 0.500, 63 + 57 * t, if(u < 0.833, 76 + 44 * t, 76 + 122 * t)))",
+      "if(u < 0.167, 234 + -95 * t + 35 * sin(180 * t), if(u < 0.500, 234 + -17 * t + 19 * sin(180 * t), if(u < 0.833, 234 + 26 * t + 18 * sin(180 * t), 234 + -23 * t + 27 * sin(180 * t))))"
+     ],
+     "lines": 4,
+     "speed": "120 mm/s",
+     "color": "#2f9e54"
+    }
+   ],
+   "zoom": true
+  },
+  {
+   "name": "Bo nguồn, bo F4",
+   "value": "cáp 2x4",
+   "note": "Chân 1, 2: VIN_F4. 3, 4, 8: GND. 5: I2C1_SDA. 6: I2C1_SCL. 7: PMU_INT. F4 phải ghi HEARTBEAT mỗi 200 ms, quá hạn thì VM bị cắt.",
+   "parts": [
+    "hop_phai.mach_nguon",
+    "hop_phai.mach_f4"
+   ],
+   "color": "#6b7280",
+   "flows": [
+    {
+     "path": [
+      "142 + 0 * t",
+      "109 + -21 * t",
+      "194 + 40 * t + 17 * sin(180 * t)"
+     ],
+     "lines": 1,
+     "speed": "120 mm/s",
+     "color": "#6b7280"
+    }
+   ],
+   "zoom": true
+  },
+  {
+   "name": "Pin trái: Jetson",
+   "value": "4S2P, cầu chì 5 A",
+   "note": "Pin bên trái chỉ nuôi Jetson: qua cầu chì 5 A, công tắc riêng và bộ nguồn 12 V, vào jack DC (tài liệu NVIDIA ghi 9 đến 20 V). Nút dừng khẩn và SW1 không cắt nhánh này: tắt công tắc riêng và rút pin khi cất xe.",
+   "parts": [
+    "hop_trai.pin",
+    "hop_trai.xt60",
+    "hop_trai.cau_chi_jetson",
+    "hop_trai.nut",
+    "hop_trai.nguon_jetson",
+    "hop_trai.jetson"
+   ],
+   "color": "#f0701e",
+   "flows": [
+    {
+     "path": [
+      "if(u < 0.167, -185 + 51 * t, if(u < 0.500, -134 + -12 * t, if(u < 0.833, -146 + 6 * t, -140 + -4 * t)))",
+      "if(u < 0.167, 128 + 9 * t, if(u < 0.500, 138 + 102 * t, if(u < 0.833, 240 + -75 * t, 165 + -170 * t)))",
+      "if(u < 0.167, 193 + 32 * t + 19 * sin(180 * t), if(u < 0.500, 226 + 1 * t + 24 * sin(180 * t), if(u < 0.833, 226 + 74 * t + 25 * sin(180 * t), 301 + -160 * t + 40 * sin(180 * t))))"
+     ],
+     "lines": 4,
+     "speed": "120 mm/s",
+     "color": "#f0701e"
+    }
+   ],
+   "zoom": true
+  },
+  {
+   "name": "GND chung",
+   "value": "một dây 16 AWG",
+   "note": "Nối cực âm của bộ nguồn 12 V bên trái với GND của bo nguồn bên phải, để dòng về không chạy qua cáp USB. Chỉ nối GND, không nối hai cực dương.",
+   "parts": [
+    "hop_phai.mach_nguon",
+    "hop_trai.nguon_jetson"
+   ],
+   "color": "#6b7280",
+   "flows": [
+    {
+     "path": [
+      "142 + -282 * t",
+      "187 + -22 * t",
+      "157 + 144 * t + 45 * sin(180 * t)"
+     ],
+     "lines": 1,
+     "speed": "120 mm/s",
+     "color": "#6b7280"
+    }
+   ],
+   "zoom": true
+  },
+  {
+   "name": "USB của Jetson",
+   "value": "F4 và D435i",
+   "note": "Bo F4 nối USB-C dữ liệu (CDC). Camera D435i dùng cáp USB 3, đi dọc trụ rồi theo tay chữ L, chừa dây cho góc quay 180 độ và 192 mm hành trình tay.",
+   "parts": [
+    "nang.camera",
+    "hop_trai.jetson"
+   ],
+   "color": "#6b7280",
+   "flows": [
+    {
+     "path": [
+      "if(u < 0.500, 142 + -286 * t, 0 + -144 * t)",
+      "if(u < 0.500, 14 + 12 * t, -157 + 226 * t)",
+      "if(u < 0.500, 234 + -94 * t + 45 * sin(180 * t), 277 + -138 * t + 45 * sin(180 * t))"
+     ],
+     "lines": 2,
+     "speed": "120 mm/s",
+     "color": "#6b7280"
+    }
+   ],
+   "zoom": true
+  },
+  {
+   "name": "STEP và DIR",
+   "value": "4 cổng",
+   "note": "ENC1 PE9/PE11, ENC2 PA0/PA1, STEP3 PA2/PA3 (cắt JP6, JP7), STEP4 PB0/PB1 (cắt JP8, JP9). Chân 1 GND, 2 VCC, 3 STEP, 4 DIR. EN chung vào PD4. Thứ tự đề xuất: ngang, quay, nâng, kéo tay.",
+   "parts": [
+    "hop_trai.driver_buoc"
+   ],
+   "color": "#e0a800",
+   "flows": [
+    {
+     "path": [
+      "if(u < 0.125, 142 + -283 * t, if(u < 0.375, 142 + -283 * t, if(u < 0.625, 142 + -283 * t, if(u < 0.875, 142 + -283 * t, 142 + -283 * t))))",
+      "if(u < 0.125, 14 + 90 * t, if(u < 0.375, 26 + 54 * t, if(u < 0.625, 39 + 17 * t, if(u < 0.875, 51 + -19 * t, 63 + -41 * t))))",
+      "if(u < 0.125, 302 + -43 * t + 45 * sin(180 * t), if(u < 0.375, 302 + -43 * t + 45 * sin(180 * t), if(u < 0.625, 302 + -43 * t + 45 * sin(180 * t), if(u < 0.875, 302 + -43 * t + 45 * sin(180 * t), 302 + -43 * t + 45 * sin(180 * t)))))"
+     ],
+     "lines": 5,
+     "speed": "120 mm/s",
+     "color": "#e0a800"
+    }
+   ],
+   "zoom": true
+  },
+  {
+   "name": "Nguồn TMC2209",
+   "value": "VM, cầu chì 5 A",
+   "note": "VMOT rẽ từ cổng VM thứ hai qua cầu chì riêng 5 A, nên nút dừng khẩn cắt luôn bốn trục. Tụ 470 µF 35 V sát VMOT. Cả cổng phải dưới 10 A, đo trước khi chạy đủ tải.",
+   "parts": [
+    "hop_phai.cau_chi_buoc",
+    "ngang_tinh.dc",
+    "tru.dc_quay",
+    "tru.dc_nang",
+    "ngang.dc_tay"
+   ],
+   "color": "#f0701e",
+   "flows": [
+    {
+     "path": [
+      "if(u < 0.100, 142 + -8 * t, if(u < 0.300, 134 + -274 * t, if(u < 0.500, -141 + -77 * t, if(u < 0.700, -141 + 88 * t, if(u < 0.900, -141 + 191 * t, -141 + 147 * t)))))",
+      "if(u < 0.100, 159 + -99 * t, if(u < 0.300, 60 + 54 * t, if(u < 0.500, 104 + -145 * t, if(u < 0.700, 80 + -150 * t, if(u < 0.900, 56 + -125 * t, 32 + -14 * t)))))",
+      "if(u < 0.100, 194 + 32 * t + 24 * sin(180 * t), if(u < 0.300, 226 + 34 * t + 45 * sin(180 * t), if(u < 0.500, 259 + -196 * t + 43 * sin(180 * t), if(u < 0.700, 259 + -119 * t + 37 * sin(180 * t), if(u < 0.900, 259 + -108 * t + 42 * sin(180 * t), 259 + -182 * t + 40 * sin(180 * t))))))"
+     ],
+     "lines": 6,
+     "speed": "120 mm/s",
+     "color": "#f0701e"
+    }
+   ],
+   "zoom": true
+  },
+  {
+   "name": "Công tắc gốc",
+   "value": "LIM1 đến LIM4",
+   "note": "Nối giữa chân 3 và chân 1 (GND). Đề xuất: LIM1 PE2 ngang, LIM2 PE7 quay, LIM3 PD11 nâng, LIM4 PE13 kéo tay.",
+   "parts": [
+    "ngang_tinh.cong_tac",
+    "tay.cong_tac",
+    "tru.cong_tac",
+    "ngang.cong_tac"
+   ],
+   "color": "#f0701e",
+   "flows": [
+    {
+     "path": [
+      "if(u < 0.167, 142 + 14 * t, if(u < 0.500, 142 + -159 * t, if(u < 0.833, 142 + -175 * t, 142 + -169 * t)))",
+      "if(u < 0.167, 26 + -125 * t, if(u < 0.500, 39 + -87 * t, if(u < 0.833, 51 + -175 * t, 88 + -82 * t)))",
+      "if(u < 0.167, 234 + -168 * t + 37 * sin(180 * t), if(u < 0.500, 234 + -139 * t + 39 * sin(180 * t), if(u < 0.833, 234 + -119 * t + 45 * sin(180 * t), 234 + -169 * t + 42 * sin(180 * t))))"
+     ],
+     "lines": 4,
+     "speed": "120 mm/s",
+     "color": "#f0701e"
+    }
+   ],
+   "zoom": true
+  },
+  {
+   "name": "Cảm biến pallet",
+   "value": "8, còn 4 ngõ",
+   "note": "Sau công tắc gốc, bốn cổng LIM chỉ còn 4 ngõ vào cho 8 cảm biến. Đề xuất mạch mở rộng MCP23017 trên I2C2. Dây chưa vẽ vì chưa chốt.",
+   "parts": [
+    "tang_1.mat",
+    "tang_2.mat"
+   ],
+   "color": "#d23b35",
+   "warn": "1",
+   "zoom": true
+  },
+  {
+   "name": "Dò line",
+   "value": "I2C, 9 mắt",
+   "note": "Ba thanh tự làm, mỗi thanh một STM32F103, 9 mắt, slave I2C 400 kHz trên I2C2 của F4 (PB10, PB11, 3,3 V). Đặt chân PB15, PB14 cho địa chỉ 0x10, 0x11, 0x12. Không lắp điện trở kéo lên trên thanh. Chỉ có một cổng nên cần cáp chia ba.",
+   "parts": [
+    "gam.line",
+    "gam.line_doc"
+   ],
+   "color": "#2f9e54",
+   "flows": [
+    {
+     "path": [
+      "if(u < 0.250, 142 + -142 * t, if(u < 0.750, 142 + -142 * t, 142 + -23 * t))",
+      "if(u < 0.250, 76 + -191 * t, if(u < 0.750, 76 + 159 * t, 76 + 49 * t))",
+      "if(u < 0.250, 302 + -282 * t + 45 * sin(180 * t), if(u < 0.750, 302 + -282 * t + 45 * sin(180 * t), 302 + -282 * t + 45 * sin(180 * t)))"
+     ],
+     "lines": 3,
+     "speed": "120 mm/s",
+     "color": "#2f9e54"
+    }
+   ],
+   "zoom": true
+  }
+ ],
+ "flows": [
+  {
+   "path": [
+    "if(u < 0.100, 185 + -51 * t, if(u < 0.300, 134 + 8 * t, if(u < 0.500, 142 + 0 * t, if(u < 0.700, 142 + 0 * t, if(u < 0.900, 142 + 0 * t, 142 + 0 * t)))))",
+    "if(u < 0.100, 44 + -32 * t, if(u < 0.300, 12 + 175 * t, if(u < 0.500, 146 + 63 * t, if(u < 0.700, 146 + -26 * t, if(u < 0.900, 159 + -39 * t, 159 + 23 * t)))))",
+    "if(u < 0.100, 193 + 32 * t + 20 * sin(180 * t), if(u < 0.300, 226 + -66 * t + 34 * sin(180 * t), if(u < 0.500, 194 + -55 * t + 22 * sin(180 * t), if(u < 0.700, 194 + 39 * t + 18 * sin(180 * t), if(u < 0.900, 194 + 82 * t + 23 * sin(180 * t), 194 + 17 * t + 15 * sin(180 * t))))))"
+   ],
+   "lines": 6,
+   "speed": "120 mm/s",
+   "color": "#d23b35"
+  },
+  {
+   "path": [
+    "if(u < 0.100, 170 + -28 * t, if(u < 0.300, 142 + -283 * t, if(u < 0.500, 142 + -283 * t, if(u < 0.700, 142 + -283 * t, if(u < 0.900, 142 + -283 * t, 142 + -283 * t)))))",
+    "if(u < 0.100, 248 + -151 * t, if(u < 0.300, 14 + 90 * t, if(u < 0.500, 26 + 54 * t, if(u < 0.700, 39 + 17 * t, if(u < 0.900, 51 + -19 * t, 63 + -41 * t)))))",
+    "if(u < 0.100, 395 + -201 * t + 42 * sin(180 * t), if(u < 0.300, 302 + -43 * t + 45 * sin(180 * t), if(u < 0.500, 302 + -43 * t + 45 * sin(180 * t), if(u < 0.700, 302 + -43 * t + 45 * sin(180 * t), if(u < 0.900, 302 + -43 * t + 45 * sin(180 * t), 302 + -43 * t + 45 * sin(180 * t))))))"
+   ],
+   "lines": 6,
+   "speed": "120 mm/s",
+   "color": "#e0a800"
+  },
+  {
+   "path": [
+    "if(u < 0.167, 142 + 29 * t, if(u < 0.500, 142 + 29 * t, if(u < 0.833, 142 + -313 * t, 142 + -313 * t)))",
+    "if(u < 0.167, 226 + -377 * t, if(u < 0.500, 210 + 6 * t, if(u < 0.833, 163 + -315 * t, 163 + 52 * t)))",
+    "if(u < 0.167, 182 + -120 * t + 45 * sin(180 * t), if(u < 0.500, 182 + -120 * t + 27 * sin(180 * t), if(u < 0.833, 260 + -198 * t + 45 * sin(180 * t), 276 + -214 * t + 45 * sin(180 * t))))"
+   ],
+   "lines": 4,
+   "speed": "120 mm/s",
+   "color": "#2f6fd0"
+  },
+  {
+   "path": [
+    "if(u < 0.167, 142 + -2 * t, if(u < 0.500, 142 + -282 * t, if(u < 0.833, 142 + -2 * t, 142 + -282 * t)))",
+    "if(u < 0.167, 163 + 67 * t, if(u < 0.500, 163 + 67 * t, if(u < 0.833, 198 + 32 * t, 182 + 48 * t)))",
+    "if(u < 0.167, 217 + -93 * t + 26 * sin(180 * t), if(u < 0.500, 233 + -109 * t + 45 * sin(180 * t), if(u < 0.833, 254 + 10 * t + 16 * sin(180 * t), 254 + 10 * t + 45 * sin(180 * t))))"
+   ],
+   "lines": 4,
+   "speed": "120 mm/s",
+   "color": "#8a4fd0"
+  },
+  {
+   "path": [
+    "if(u < 0.083, 142 + 0 * t, if(u < 0.250, 142 + 0 * t, if(u < 0.417, 142 + 0 * t, if(u < 0.583, 142 + 0 * t, if(u < 0.750, 142 + -142 * t, if(u < 0.917, 142 + -142 * t, 142 + -23 * t))))))",
+    "if(u < 0.083, 63 + 162 * t, if(u < 0.250, 63 + 57 * t, if(u < 0.417, 76 + 44 * t, if(u < 0.583, 76 + 122 * t, if(u < 0.750, 76 + -191 * t, if(u < 0.917, 76 + 159 * t, 76 + 49 * t))))))",
+    "if(u < 0.083, 234 + -95 * t + 35 * sin(180 * t), if(u < 0.250, 234 + -17 * t + 19 * sin(180 * t), if(u < 0.417, 234 + 26 * t + 18 * sin(180 * t), if(u < 0.583, 234 + -23 * t + 27 * sin(180 * t), if(u < 0.750, 302 + -282 * t + 45 * sin(180 * t), if(u < 0.917, 302 + -282 * t + 45 * sin(180 * t), 302 + -282 * t + 45 * sin(180 * t)))))))"
+   ],
+   "lines": 7,
+   "speed": "120 mm/s",
+   "color": "#2f9e54"
+  },
+  {
+   "path": [
+    "if(u < 0.167, 142 + 0 * t, if(u < 0.500, 142 + -282 * t, if(u < 0.833, 142 + -286 * t, 0 + -144 * t)))",
+    "if(u < 0.167, 109 + -21 * t, if(u < 0.500, 187 + -22 * t, if(u < 0.833, 14 + 12 * t, -157 + 226 * t)))",
+    "if(u < 0.167, 194 + 40 * t + 17 * sin(180 * t), if(u < 0.500, 157 + 144 * t + 45 * sin(180 * t), if(u < 0.833, 234 + -94 * t + 45 * sin(180 * t), 277 + -138 * t + 45 * sin(180 * t))))"
+   ],
+   "lines": 4,
+   "speed": "120 mm/s",
+   "color": "#6b7280"
+  },
+  {
+   "path": [
+    "if(u < 0.038, -185 + 51 * t, if(u < 0.115, -134 + -12 * t, if(u < 0.192, -146 + 6 * t, if(u < 0.269, -140 + -4 * t, if(u < 0.346, 142 + -8 * t, if(u < 0.423, 134 + -274 * t, if(u < 0.500, -141 + -77 * t, if(u < 0.577, -141 + 88 * t, if(u < 0.654, -141 + 191 * t, if(u < 0.731, -141 + 147 * t, if(u < 0.808, 142 + 14 * t, if(u < 0.885, 142 + -159 * t, if(u < 0.962, 142 + -175 * t, 142 + -169 * t)))))))))))))",
+    "if(u < 0.038, 128 + 9 * t, if(u < 0.115, 138 + 102 * t, if(u < 0.192, 240 + -75 * t, if(u < 0.269, 165 + -170 * t, if(u < 0.346, 159 + -99 * t, if(u < 0.423, 60 + 54 * t, if(u < 0.500, 104 + -145 * t, if(u < 0.577, 80 + -150 * t, if(u < 0.654, 56 + -125 * t, if(u < 0.731, 32 + -14 * t, if(u < 0.808, 26 + -125 * t, if(u < 0.885, 39 + -87 * t, if(u < 0.962, 51 + -175 * t, 88 + -82 * t)))))))))))))",
+    "if(u < 0.038, 193 + 32 * t + 19 * sin(180 * t), if(u < 0.115, 226 + 1 * t + 24 * sin(180 * t), if(u < 0.192, 226 + 74 * t + 25 * sin(180 * t), if(u < 0.269, 301 + -160 * t + 40 * sin(180 * t), if(u < 0.346, 194 + 32 * t + 24 * sin(180 * t), if(u < 0.423, 226 + 34 * t + 45 * sin(180 * t), if(u < 0.500, 259 + -196 * t + 43 * sin(180 * t), if(u < 0.577, 259 + -119 * t + 37 * sin(180 * t), if(u < 0.654, 259 + -108 * t + 42 * sin(180 * t), if(u < 0.731, 259 + -182 * t + 40 * sin(180 * t), if(u < 0.808, 234 + -168 * t + 37 * sin(180 * t), if(u < 0.885, 234 + -139 * t + 39 * sin(180 * t), if(u < 0.962, 234 + -119 * t + 45 * sin(180 * t), 234 + -169 * t + 42 * sin(180 * t))))))))))))))"
+   ],
+   "lines": 14,
+   "speed": "120 mm/s",
+   "color": "#f0701e"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+partdown 2
+part "Cảm biến quang khoang" {
+  material "ABS"
+  color "#5d6166"
+  bought
+  designation "Cảm biến hồng ngoại phản xạ loại nhỏ"
+  mass 4 g
+  sketch v on xy { r = rect(20, 12, corner: 1) }
+  than = extrude(v, 7)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

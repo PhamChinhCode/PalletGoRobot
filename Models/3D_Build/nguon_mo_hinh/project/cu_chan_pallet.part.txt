@@ -1,0 +1,19 @@
+partdown 2
+part "Cữ chặn pallet" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 6, infill: 100)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+  // Mặt trước chạm hông pallet khi càng vào hết, cách trục quay 85 mm. Nằm trên lá càng 30 mm nên lọt qua răng gờ chặn
+  sketch m on xz(80) { r = rect(80, 20, center: [0, 40], corner: 2) }
+  mat = extrude(m, 5)
+  sketch c on xz(55) { r = rect(12, 20, center: [0, 40]) + rect(11, 20, center: [-33.5, 40]) + rect(11, 20, center: [33.5, 40]) }
+  chan = extrude(c, 25)
+  // Lỗ ép ren đồng M4
+  sketch l on xz(55) { r = repeat(circle(d: 5.6), at: [[0, 40], [-33.5, 40], [33.5, 40]]) }
+  lo = cut(l, depth: 18, both: true)
+  // Mặt đặt xuống bàn in
+  frame print_bed = place(mat.front, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

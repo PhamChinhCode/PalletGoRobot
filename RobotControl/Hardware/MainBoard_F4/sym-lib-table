@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "RobotController")(type "KiCad")(uri "${KIPRJMOD}/RobotController.kicad_sym")(options "")(descr "Project symbols: ICM-42605, USBLC6-2SC6 with jumper pin groups"))
+)

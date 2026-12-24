@@ -1,0 +1,55 @@
+{
+ "title": "Nhôm tay thò hết",
+ "format": "2.126",
+ "target": 2,
+ "maxDeflection_mm": 1,
+ "body": "tay.nhom[0]",
+ "dependsOn": [
+  "nang.tam",
+  "nang.la",
+  "tru.tru",
+  "tru.dc_nang",
+  "tay.mui",
+  "tay.o_xoay"
+ ],
+ "partMaterial": "6063-T5",
+ "partMade": {
+  "formedBy": "",
+  "mark": 3637985209,
+  "figuresMark": 459965472,
+  "yieldWhenRun": 145,
+  "others": "d1anxz6h2166136261:01e7y,021mu,0438j,0lk1z,0lx4i,0x1xg,17as2,1ba7m,28ipb,298fn,2goxd,32t38,3f5yt,4236z,45rx1,4jkxg,4mgcx,5nh61,7c1d4,7c97l,7iwz0,85t90,9dly4,9dr1v,9n9i4,9tu6z,a7llz,a9fwt cqpev yrg60 0.913 386000 104.6 -99.9 -5.3 101.6,aux6b,axrmv 9c60v 1bdxy 0.329 58800 0 -46 4 46,b1fog,bf10c,bmazg,bw8w9,c0nza,cek0e,cm0gs,d032v,dhgfk,dvidh,dz7d6,ebd0z,eber0,fbdts,fdta9,fdu5c,ff9km,fmn5t,g6p13,gbpj6,hh42l,hjqh3,hs2ug,i26s2,iveck,iw3o2,j5vm2,jgm2l,jy82d,kp5mt,kv6ys,kvf50,lc8ja,lcdej ayvet 7sonu 0.208 245000 19.5 -46 -65.8 -67,m7l5v,mfwqf p86g1 0xylb 2.27 1840000 191.5 -49.1 -67.9 217,n536x,n5l9z,nayfb,o6xdn,oly6a,oozbh,os578,p6wkx,pa5w5,qgw7x orbnf 2xqwp 0.218 91200 0 -46 13 70,r8zyv,s1owl,sghoq,sk27b,spq63,szc9e,td667 n42te tntfp 0.121 50900 0 -46 -114 -6,txxp5,u9jyu,uq4ci,w9ddu,ww0yh,xlvf9,xpmtq,yjceu,yzn02,zhnak,zt1d8,zt7eo,zzwhl",
+  "touchedWhenRun": [0,1],
+  "ranOn": "d1anxz6h2166136261z 2143101322 2013719295 [0,-1,0] 4038512413 2"
+ },
+ "partBox": [
+  [-10,-10,0],
+  [10,10,380]
+ ],
+ "partUp": [0,-1,0],
+ "down": [0,1,0],
+ "clamps": [
+  {
+   "name": "Con trượt trước",
+   "faces": [
+    "than flat [1,0,0] from [10,3.1,0] to [10,9,380] 0t7z-1fn4-100-4nvm-s1o7-@nhsk",
+    "than flat [1,0,0] from [10,-9,0] to [10,-3.1,380] 0t7z-wekc-100-4nvm-oiwi-@nhsk"
+   ],
+   "between": {
+    "z": [196,236]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Nửa tải ở mũi",
+   "faces": [
+    "than flat [0,1,0] from [3.1,10,0] to [9,10,380] 0t7z-2h8g-100-nl7m-92zp-@m7r3"
+   ],
+   "spot": [6,10,20],
+   "newtons": [0,18.6,0],
+   "torque_Nmm": [-1543,0,0],
+   "supports": false
+  }
+ ]
+}

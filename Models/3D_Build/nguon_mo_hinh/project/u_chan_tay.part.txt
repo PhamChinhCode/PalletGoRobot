@@ -1,0 +1,15 @@
+partdown 2
+part "Ụ chặn hai đầu tay" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 6, infill: 100)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+  // Mặt trước chặn tay khi thụt hết, mặt sau chặn khi thò hết. Dán đệm cao su 1 mm ở hai mặt
+  sketch v on xy { r = rect(10, 44, center: [29, 22.5], corner: 1) }
+  khoi = extrude(v, 15)
+  lo = hole(khoi.bottom, at: [[29, -9], [29, -36]], d: 5.6, depth: 9)
+  // Mặt đặt xuống bàn in
+  frame print_bed = place(khoi.bottom, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

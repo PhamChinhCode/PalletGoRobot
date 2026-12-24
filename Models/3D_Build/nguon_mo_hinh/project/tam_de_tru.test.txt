@@ -1,0 +1,54 @@
+{
+ "title": "Tấm đế trụ, đè 2 kg",
+ "format": "2.126",
+ "target": 2,
+ "maxDeflection_mm": 0.5,
+ "body": "tru.de",
+ "dependsOn": [
+  "nang.tam",
+  "nang.la",
+  "tru.tru",
+  "tru.dc_nang",
+  "tru.moay_o",
+  "tru.dc_quay"
+ ],
+ "partMaterial": "6061-T6",
+ "partMade": {
+  "formedBy": "",
+  "mark": 3637985209,
+  "others": "d1anxz6h2166136261:01e7y,021mu,0438j,0lk1z,0lx4i,0x1xg,17as2,1ba7m,28ipb,298fn,2goxd,32t38,3f5yt,4236z,45rx1,4jkxg,4mgcx,5nh61,7c1d4,7c97l,7iwz0,85t90,9dly4,9dr1v,9n9i4,9tu6z,a7llz,a9fwt f0zy0 e4c3s 0.913 386000 104.6 -53.9 55.6 -13.8,aux6b,axrmv,b1fog,bf10c,bmazg,bw8w9,c0nza,cek0e,cm0gs,d032v,dhgfk,dvidh,dz7d6,ebd0z,eber0,fbdts z1u6k q7inf 0.0506 34100 0 1.9 0 -8.5,fdta9,fdu5c,ff9km,fmn5t,g6p13,gbpj6,hh42l,hjqh3,hs2ug,i26s2,iveck,iw3o2,j5vm2,jgm2l,jy82d,kp5mt,kv6ys,kvf50,lc8ja,lcdej f91zd 7sonu 0.208 245000 19.5 0 -113 46.8,m7l5v,mfwqf hx5si yrm12 2.65 2140000 184.4 0 169.3 44.6,n536x,n5l9z,nayfb,o6xdn,oly6a,oozbh,os578,p6wkx,pa5w5,qgw7x,r8zyv,s1owl,sghoq,sk27b,spq63,szc9e,td667 0v7v8 tntfp 0.121 50900 0 0 -52 95,txxp5,u9jyu,uq4ci,ww0yh,xlvf9,xpmtq,yjceu,yzn02,zhnak,zt1d8,zt7eo,zzwhl",
+  "touchedWhenRun": [1,0],
+  "ranOn": "d1anxz6h2166136261z 1814450482 3673184331 [0,0,1] 1505942592 38"
+ },
+ "partBox": [
+  [-75.5,-40.47,0],
+  [72,49,6]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "clamps": [
+  {
+   "name": "Mặt moay ơ",
+   "faces": [
+    "tam flat [0,0,-1] from [-75.5,-40.47,0] to [72,49,0] 0t7z-lpm3-66-@u67r"
+   ],
+   "between": {
+    "x": [-20,20],
+    "y": [-20,20]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Vít chân trụ",
+   "faces": [
+    "lo_tru hole [0,0,-1] from [-2.7,-28.7,2.55] to [2.7,-23.3,6] 0t7z-lpm3-200-@rb0y",
+    "lo_ke hole [0,0,-1] from [-22.2,-28.2,2.1] to [-17.8,-23.8,6] 0t7z-m3x4-278-exbv-@jnv5",
+    "lo_ke hole [0,0,-1] from [-2.2,-8.2,2.1] to [2.2,-3.8,6] 0t7z-ahhc-278-s34g-@xmt6"
+   ],
+   "through": [0,-110,6],
+   "newtons": [0,0,-37.2],
+   "supports": false
+  }
+ ]
+}

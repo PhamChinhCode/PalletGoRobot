@@ -1,0 +1,19 @@
+partdown 2
+part "Camera RealSense D435i" {
+  material "6061-T6"
+  color "#b9bec4"
+  bought
+  designation "Intel RealSense D435i"
+  mass 72 g
+  // Tâm thân ở gốc, ống kính nhìn về -Y
+  sketch v on xz(-12.5) { r = rect(90, 25, corner: 12) }
+  than = extrude(v, 25)
+  sketch kinh on than.front { r = rect(82, 18, corner: 8.9) }
+  mat_kinh = extrude(kinh, 0.4)
+  sketch mat on mat_kinh.front { a = circle(d: 8, center: [-32, 0]) + circle(d: 8, center: [18, 0]) + circle(d: 7, center: [32, 0]) + circle(d: 6, center: [-12, 0]) }
+  ong_kinh = extrude(mat, 0.4)
+  lo_m3 = hole(than.back, at: [[-22.5, 0], [22.5, 0]], thread: "M3", depth: 4)
+  color mat_kinh "#5a5d62"
+  color ong_kinh "#7fa6c9"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

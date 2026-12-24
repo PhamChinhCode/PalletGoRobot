@@ -1,0 +1,13 @@
+partdown 2
+part "Ống đệm trục" {
+  material "6061-T6"
+  color "#c4c8cc"
+  made by machine
+
+  param d_trong: length = 8 in 3..20 "Đường kính trong"
+  param d_ngoai: length = 11 in 5..30 "Đường kính ngoài"
+  param dai: length = 5.5 in 1..40 "Chiều dài"
+  sketch v on xy { c = circle(d: d_ngoai) - circle(d: d_trong) }
+  than = extrude(v, dai)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,23 @@
+partdown 2
+part "Tấm đế trụ" {
+  material "6061-T6"
+  color "#c4c8cc"
+  made by machine
+
+  param day: length = 6 in 5..10 "Bề dày"
+  // Gốc ở trục quay. Mang trụ, vít me, động cơ nâng (phải) và động cơ quay (trái). Khuyết trước cho đầu dưới ray trụ
+  sketch v on xy { r = circle(r: 37.5) + circle(r: 12.5, center: [26, -28]) + polygon([[10, -36.1], [26, -40.5], [26, -28], [10, -28]]) + polygon([[0, 0], [38, -24], [72, 9], [50, 27]]) + rect(44, 44, center: [50, 27], corner: 4) + rect(44, 44, center: [-53.5, 26.5], corner: 4) + polygon([[0, 0], [-32, -18], [-75.5, 8.5], [-36, 48.5], [0, 37]]) + circle(d: 11, center: [-26, 42]) - rect(13, 14, center: [0, -43.1]) }
+  tam = extrude(v, day)
+  lo_moay_o = hole(tam.top, at: [[15.000, 0.000], [7.500, 12.990], [-7.500, 12.990], [-15.000, 0.000]], d: 4.4, countersink_d: 8.6)
+  lo_tru = hole(tam.bottom, at: [0, 26], d: 5.4, countersink_d: 10.5)
+  lo_ke = hole(tam.bottom, at: [[-20, 26], [0, 6]], d: 4.4, countersink_d: 8.6)
+  lo_bi = hole(tam.top, at: [26, -28], d: 10, counterbore_d: 16, counterbore_depth: 5)
+  // Hai động cơ treo ngược trên cột đồng, lỗ dài để căng đai. Động cơ nâng ba cột, góc thứ tư chừa cho đai
+  lo_truc = hole(tam.top, at: [[50, 27], [-53.5, 26.5]], d: 12)
+  sketch l on xy { r = repeat(slot(from: [-0.8, -1.8], to: [0.8, 1.8], width: 3.4), at: [[65.5, 11.5], [34.5, 42.5], [65.5, 42.5]]) + repeat(slot(from: [1.7, -0.84], to: [-1.7, 0.84], width: 3.4), at: [[-69.0, 11.0], [-38.0, 11.0], [-69.0, 42.0], [-38.0, 42.0]]) }
+  lo_cot = cut(l)
+  // Chốt bấm công tắc gốc treo dưới tấm
+  lo_chot = hole(tam.top, at: [-26, 42], d: 3.4, countersink_d: 6.5)
+  lo_cong_tac = hole(tam.top, at: [-23.5, -8], thread: "M3")
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

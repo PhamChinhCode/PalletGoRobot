@@ -1,0 +1,16 @@
+partdown 2
+part "Lá càng thép" {
+  material "Mild steel" (density: 0.00785 g/mm3, modulus: 205000 MPa, yield: 250 MPa)
+  color "#f0701e"
+  made by saw then bend then drill
+  or made by laser then bend
+  param rong: length = 15 in 10..20 "Bề rộng"
+  param day: length = 5 in 3..6 "Bề dày"
+  // Thép dẹt 15x5 bẻ L; cửa pallet 27 x 18 nên hở 6 mm mỗi bên. Gốc ở trục quay, mũi vát để tự dẫn vào cửa
+  sketch v on yz(-rong / 2) { r = polygon([[-171, -0.8], [-161, -day / 2], [-55, -day / 2], [-55, 68], [-60, 68], [-60, day / 2], [-161, day / 2], [-171, 0.8]]) }
+  than = extrude(v, rong)
+  sketch mui on xy(10) { r = polygon([[-20, -172], [-4, -172], [-20, -156]]) + polygon([[20, -172], [4, -172], [20, -156]]) }
+  vat_mui = cut(mui, depth: 20)
+  lo_vit = hole(than.near([0, -60, 50]), at: [[0, 45], [0, 61]], thread: "M4")
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

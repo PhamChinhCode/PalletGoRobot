@@ -1,0 +1,19 @@
+partdown 2
+part "Ke góc nhôm 2020" {
+  material "6061-T6"
+  color "#aeb3b8"
+  bought
+  designation "Ke góc đúc 2020 kèm 2 bu lông M5x8 + đai ốc T"
+  // Hai cánh 20 mm, một gân mỗi bên
+  sketch canh on xz(-9) { l = polygon([[0, 0], [20, 0], [20, 4], [4, 4], [4, 20], [0, 20]]) }
+  than = extrude(canh, 18)
+  sketch gan_ben on xz(6.5) { g = polygon([[2, 2], [18, 2], [18, 4], [4, 18], [2, 18]]) }
+  gan = extrude(gan_ben, 2.5)
+  gan_doi = mirror(gan, across: xz)
+  // Đầu bu lông M5
+  sketch dau_1 on xy(3.5) { d = circle(d: 8.5, center: [12, 0]) }
+  bu_long_1 = extrude(dau_1, 4)
+  sketch dau_2 on yz(3.5) { d = circle(d: 8.5, center: [0, 12]) }
+  bu_long_2 = extrude(dau_2, 4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

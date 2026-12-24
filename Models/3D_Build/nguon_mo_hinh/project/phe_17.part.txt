@@ -1,0 +1,10 @@
+partdown 2
+part "Phe gài trục 17" {
+  material "1018 steel"
+  color "#6b7076"
+  bought
+  designation "Phe gài ngoài DIN 471 17x1"
+  sketch v on xy { c = circle(d: 23) - circle(d: 16.2) - rect(4, 8, center: [0, 10]) }
+  than = extrude(v, 1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

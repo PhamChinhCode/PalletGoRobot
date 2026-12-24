@@ -1,0 +1,63 @@
+partdown 2
+assembly "Robot gắp pallet mecanum" {
+  use khung = assembly("khung.asm")
+  use gam = assembly("gam_xe.asm")
+  use vo = assembly("vo_xe.asm")
+  use hop_phai = assembly("hop_dien_phai.asm")
+  use hop_trai = assembly("hop_dien_trai.asm")
+  use ngang_tinh = assembly("dan_dong_ngang.asm")
+  use tang_1 = assembly("tang_khoang.asm")
+  use tang_2 = assembly("tang_khoang.asm")
+  use ngang = assembly("xe_ngang.asm")
+  use tay = assembly("tay_l.asm")
+  use tru = assembly("tru_quay.asm")
+  use nang = assembly("xe_nang.asm")
+  use banh_a = part("banh_mecanum.part", copies: 2)
+  use banh_b = part("banh_mecanum.part", copies: 2, mirror: yz)
+
+  // Khung, gầm và vỏ
+  joint dat_khung = fixed(world, khung.goc, same_way: true)
+  joint dat_gam = fixed(khung.goc, gam.goc, same_way: true)
+  joint dat_vo = fixed(khung.goc, vo.goc, same_way: true)
+  joint dat_hop_phai = fixed(khung.goc, hop_phai.goc, same_way: true)
+  joint dat_hop_trai = fixed(khung.goc, hop_trai.goc, same_way: true)
+  joint dat_ngang_tinh = fixed(khung.goc, ngang_tinh.goc, same_way: true)
+
+  // Hai tầng hàng nằm trên khoang điện: mặt đai cao 119 và 259 mm
+  frame mat_tang_1 = place(origin: [0, 0, 119], z: [0, 0, 1], x: [1, 0, 0])
+  joint dat_tang_1 = fixed(mat_tang_1, tang_1.goc, same_way: true)
+  frame mat_tang_2 = place(origin: [0, 0, 259], z: [0, 0, 1], x: [1, 0, 0])
+  joint dat_tang_2 = fixed(mat_tang_2, tang_2.goc, same_way: true)
+
+  // Bốn trục của cụm gắp: ngang, tay thò thụt, quay, nâng
+  frame ray_ngang = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  joint truc_ngang = prismatic(ray_ngang, ngang.truot, limit: -75..75, at: 0, same_way: true)
+  joint truc_day = prismatic(ngang.day, tay.day, limit: 0..192, at: 0, same_way: true)
+  joint truc_quay = revolute(tay.goc, tru.goc, limit: 0..180 deg, at: 0 deg, same_way: true)
+  joint truc_nang = prismatic(tru.goc, nang.goc, limit: 10..297, at: 110, same_way: true)
+
+  // Bánh mecanum: trước trái và sau phải cùng loại, hai bánh kia là loại đối xứng
+  joint banh_truoc_phai = revolute(gam.truc_banh_0, banh_b[0].o, limit: -360..360 deg, same_way: true)
+  joint banh_sau_phai = revolute(gam.truc_banh_1, banh_a[0].o, limit: -360..360 deg, same_way: true)
+  joint banh_truoc_trai = revolute(gam.truc_banh_2, banh_a[1].o, limit: -360..360 deg, same_way: true)
+  joint banh_sau_trai = revolute(gam.truc_banh_3, banh_b[1].o, limit: -360..360 deg, same_way: true)
+  use truc_banh = part("truc_banh.part", copies: 4)
+  use phe_banh = part("phe_17.part", copies: 4)
+  joint giu_banh_0 = fixed(banh_b[0].o, truc_banh[0].banh, same_way: true)
+  joint giu_phe_0 = fixed(truc_banh[0].phe, phe_banh[0].o, same_way: true)
+  joint giu_banh_1 = fixed(banh_a[0].o, truc_banh[1].banh, same_way: true)
+  joint giu_phe_1 = fixed(truc_banh[1].phe, phe_banh[1].o, same_way: true)
+  joint giu_banh_2 = fixed(banh_a[1].o, truc_banh[2].banh, same_way: true)
+  joint giu_phe_2 = fixed(truc_banh[2].phe, phe_banh[2].o, same_way: true)
+  joint giu_banh_3 = fixed(banh_b[1].o, truc_banh[3].banh, same_way: true)
+  joint giu_phe_3 = fixed(truc_banh[3].phe, phe_banh[3].o, same_way: true)
+
+  // Các tư thế làm việc
+  pose lay_tu_san = [truc_ngang: 0, truc_day: 186, truc_quay: 0 deg, truc_nang: 13]
+  pose lay_ke_tang_1 = [truc_ngang: 0, truc_day: 186, truc_quay: 0 deg, truc_nang: 38]
+  pose lay_ke_tang_2 = [truc_ngang: 0, truc_day: 186, truc_quay: 0 deg, truc_nang: 158]
+  pose xoay_ngoai = [truc_ngang: 0, truc_day: 192, truc_quay: 90 deg, truc_nang: 156.5]
+  pose cat_khoang_1 = [truc_ngang: 55, truc_day: 27, truc_quay: 180 deg, truc_nang: 156.5]
+  pose cat_khoang_2 = [truc_ngang: -55, truc_day: 27, truc_quay: 180 deg, truc_nang: 296.5]
+  pose di_chuyen = [truc_ngang: 0, truc_day: 0, truc_quay: 0 deg, truc_nang: 110]
+}

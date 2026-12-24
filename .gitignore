@@ -1,0 +1,16 @@
+# Tài liệu Hiwonder: bộ cài và file nén rất nặng, tải lại từ Google Drive của hãng (xem BAN_GIAO.md)
+RobotControl/Docs/Hiwonder/GoogleDrive/**/*.rar
+RobotControl/Docs/Hiwonder/GoogleDrive/**/*.zip
+RobotControl/Docs/Hiwonder/GoogleDrive/**/*.7z
+RobotControl/Docs/Hiwonder/GoogleDrive/**/*.exe
+# File biên dịch tạm
+*.o
+*.d
+*.crf
+*.axf
+__pycache__/
+# Lịch sử tự lưu của KiCad (mỗi thư mục là một kho Git riêng)
+.history/
+~*.lck
+# Cài đặt riêng của từng máy
+.claude/settings.local.json

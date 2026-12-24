@@ -1,0 +1,15 @@
+partdown 2
+part "Gờ chặn cửa khoang" {
+  material "6061-T6"
+  color "#c4c8cc"
+  made by laser then drill
+  or made by waterjet then drill
+  or made by machine
+  param nho: length = 16 in 10..17 "Răng nhô trên mặt đai"
+  // Ốp mặt trước thanh ngang; z = 0 là mặt đai. Răng tựa vào ba chân pallet, khe giữa răng cho lá càng đi qua
+  // why: răng 16 mm giữ được pallet trong thử phanh, gờ 4,5 mm thì pallet trèo qua. Càng phải nhấc pallet 19 mm
+  sketch v on xz { r = polygon([[-109, -20], [109, -20], [109, 4], [-109, 4]], corner: 1.5) + repeat(rect(16, nho + 10, center: [0, nho / 2 - 5], corner: 1.5), at: [[-55, 0], [55, 0]]) + repeat(rect(14, nho + 10, center: [0, nho / 2 - 5], corner: 1.5), at: [[-94, 0], [-16, 0], [16, 0], [94, 0]]) }
+  tam = extrude(v, 3)
+  lo = hole(tam.front, at: [[-80, -12], [0, -12], [80, -12]], d: 5.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

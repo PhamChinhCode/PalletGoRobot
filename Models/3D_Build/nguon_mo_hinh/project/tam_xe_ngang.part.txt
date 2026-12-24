@@ -1,0 +1,26 @@
+partdown 2
+part "Tấm xe ngang" {
+  material "6061-T6"
+  color "#c4c8cc"
+  made by laser then drill
+  or made by waterjet then drill
+  or made by machine
+  param day: length = 6 in 4..8 "Bề dày"
+  // x, y theo robot khi xe ở giữa. Bốn cửa chỉ để giảm nặng; khuyết mép phải cho công tắc gốc
+  sketch v on xy { r = rect(176, 200, center: [0, -30], corner: 4) - rect(36, 36, center: [0, -104], corner: 5) - rect(36, 26, center: [0, -29], corner: 5) - rect(30, 66, center: [44, -58], corner: 5) - rect(30, 66, center: [-44, -58], corner: 5) - rect(20, 14, center: [84, -99], corner: 2) }
+  tam = extrude(v, day)
+  // Bốn con trượt MGN12H của trục ngang, vít đầu chìm vì tay lướt sát trên mặt tấm
+  lo_truot = hole(tam.top, at: grid(center: [-48, -115], count: [2, 2], step: [20, 20]) + grid(center: [48, -115], count: [2, 2], step: [20, 20]) + grid(center: [-48, 54], count: [2, 2], step: [20, 20]) + grid(center: [48, 54], count: [2, 2], step: [20, 20]), d: 3.4, countersink_d: 6.5)
+  // Taro M5 ngay trong tấm, không có đai ốc bên dưới
+  lo_ke_ray = hole(tam.top, at: [[-80, -123], [-80, -72], [-80, -16], [-80, 32], [80, -123], [80, -72], [80, -16], [80, 32]], thread: "M5")
+  lo_dc_giua = hole(tam.top, at: [6, 18], d: 22.6)
+  lo_dc = hole(tam.top, at: grid(center: [6, 18], count: [2, 2], step: [31, 31]), d: 3.4, countersink_d: 6.5)
+  lo_lan = hole(tam.top, at: [[-6.4, 5.8], [-6.4, 30.2]], thread: "M3")
+  lo_chan = hole(tam.top, at: [[29, 9], [29, 36]], d: 4.4)
+  lo_kep = hole(tam.top, at: [[-8, -71.8], [8, -71.8]], d: 3.4, countersink_d: 6.5)
+  // Khe dây rút giữ đầu tĩnh của hai vòng dây
+  sketch kd on tam.top { r = repeat(rect(2, 5), at: [[-85, 62], [-78, 62], [85, 62], [78, 62]]) }
+  khe_day = cut(kd)
+  lo_cong_tac = hole(tam.top, at: [[-31.75, 9.5], [-22.25, 9.5]], d: 2.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

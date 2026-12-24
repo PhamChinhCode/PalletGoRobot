@@ -1,0 +1,32 @@
+{
+ "v": 1,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-23T02:36:13Z"
+ },
+ "title": "Robot gắp pallet mecanum",
+ "units": "engineering",
+ "couldInjure": true,
+ "suggest": [
+  {
+   "title": "Try it",
+   "about": "Gắp pallet từ sàn, cất vào khoang"
+  },
+  {
+   "title": "Build it",
+   "about": "Mua, cắt nhôm, in H2S và lắp"
+  },
+  {
+   "title": "Simulate tipping",
+   "about": "Đầy 12 pallet, phanh gấp có lật?"
+  },
+  {
+   "title": "Show wiring",
+   "about": "Jetson, bo F4, MiniPID, TMC2209"
+  },
+  {
+   "title": "Plan cycle",
+   "about": "Mất bao lâu để nạp đủ 12 pallet"
+  }
+ ]
+}

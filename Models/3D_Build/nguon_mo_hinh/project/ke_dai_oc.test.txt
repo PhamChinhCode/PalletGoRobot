@@ -1,0 +1,59 @@
+{
+ "title": "Ke đai ốc, vít kẹt",
+ "format": "2.126",
+ "target": 2,
+ "maxDeflection_mm": 1,
+ "body": "nang.ke_dai_oc",
+ "dependsOn": [
+  "nang.tam",
+  "nang.dai_oc",
+  "tru.dc_nang"
+ ],
+ "partMaterial": "5052-H32",
+ "partMade": {
+  "formedBy": "bend",
+  "mark": 3637985209,
+  "figuresMark": 933731968,
+  "yieldWhenRun": 193,
+  "others": "d1anxz6h2166136261:01e7y,021mu,0438j,0lk1z,0lx4i,0x1xg,17as2,1ba7m,28ipb,298fn,2goxd,32t38,3f5yt,4236z,45rx1,4jkxg,4mgcx,5nh61,7c1d4,7c97l,7iwz0,85t90,9dly4,9dr1v,9n9i4,9tu6z,a7llz,a9fwt methv yrg60 0.913 386000 104.6 -53.9 55.6 -27.8,aux6b,axrmv,b1fog,bf10c,bmazg 5siox d1cy3 0.0116 7260 0 26 -28 115,bw8w9,c0nza,cek0e,cm0gs,d032v,dhgfk,dvidh,dz7d6,ebd0z,eber0,fbdts,fdta9,fdu5c,ff9km,fmn5t,g6p13,gbpj6,hh42l,hjqh3,hs2ug,i26s2,iveck,iw3o2,j5vm2,jgm2l,jy82d,kp5mt,kv6ys,kvf50,lc8ja,lcdej,m7l5v,mfwqf,n536x,n5l9z,nayfb,o6xdn,oly6a,oozbh,os578,p6wkx,pa5w5,qgw7x,r8zyv,s1owl,sghoq,sk27b,spq63,td667 xpqk9 a94n3 0.121 50900 0 0 -52 81,txxp5,u9jyu,uq4ci,w9ddu,ww0yh,xlvf9,xpmtq,yjceu,yzn02,zhnak,zt1d8,zt7eo,zzwhl",
+  "touchedWhenRun": [1,1,0.78],
+  "ranOn": "d1anxz6h2166136261z 3001495499 724905594 [0,0,1] 3247870896 5"
+ },
+ "partBox": [
+  [15.5,-49,105],
+  [38,-16,133]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "clamps": [
+  {
+   "name": "Vít dưới",
+   "faces": [
+    "than flat [0,-1,0] from [15.5,-49,105] to [38,-49,133] 0t7z-lpm3-97-@8ala"
+   ],
+   "between": {
+    "x": [28,38],
+    "z": [109,119]
+   }
+  },
+  {
+   "name": "Vít trên",
+   "faces": [
+    "than flat [0,-1,0] from [15.5,-49,105] to [38,-49,133] 0t7z-lpm3-97-@8ala"
+   ],
+   "between": {
+    "x": [28,38],
+    "z": [123,133]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Đai ốc bị ghì",
+   "faces": [
+    "than flat [0,0,1] from [15.5,-45,109] to [38,-16,109] 0t7z-o4ff-81-k5kw-@hpwf"
+   ],
+   "newtons": [0,0,-250]
+  }
+ ]
+}

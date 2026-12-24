@@ -1,0 +1,28 @@
+partdown 2
+part "Trục bánh" {
+  material "1045 steel" (density: 0.00785 g/mm3, modulus: 205000 MPa, yield: 310 MPa)
+  color "#8b9097"
+  made by machine
+  param d_truc: length = 17 "Ngõng lắp ổ 6803, dung sai j6"
+  // Gốc cùng gốc với tấm gá. Lỗ 6 H7 ôm trục động cơ, phần còn lại quay trên hai ổ 6803
+  sketch n1 on xy(4.5) { c = circle(d: d_truc) - circle(d: 13) }
+  than_1 = extrude(n1, 1.2)
+  // Rãnh phe gài DIN 471 cỡ 17x1
+  sketch n2 on xy(5.7) { c = circle(d: 16.2) - circle(d: 6) }
+  ranh_1 = extrude(n2, 1.1)
+  sketch n4 on xy(6.8) { c = circle(d: d_truc) - circle(d: 6) }
+  than_2 = extrude(n4, 14.2)
+  sketch n5 on xy(21) { c = circle(d: d_truc) - circle(d: 2.5) }
+  than_3 = extrude(n5, 1.9)
+  sketch vai on xy(22.9) { c = circle(d: 19) - circle(d: 2.5) }
+  vai_truc = extrude(vai, 3.2)
+  // Đầu lục giác 12 h9 vừa hốc trong bánh cũ
+  sketch dau on xy(26.1) { h = polygon([[6.928, 0], [3.464, 6], [-3.464, 6], [-6.928, 0], [-3.464, -6], [3.464, -6]]) - circle(d: 2.5) }
+  dau_luc_giac = extrude(dau, 4.9)
+  // Lỗ giữa 2.5 mm taro M3 suốt 10 mm, cho vít M3x25 giữ bánh; M4 hướng tâm cho vít hãm
+  sketch b3 on xz(9) { c = circle(d: 3.3, center: [0, 14.85]) }
+  lo_ham = cut(b3, depth: 7)
+  frame phe = place(origin: [0, 0, 5.8], z: [0, 0, 1], x: [1, 0, 0])
+  frame banh = place(origin: [0, 0, 38.5], z: [0, 0, 1], x: [1, 0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

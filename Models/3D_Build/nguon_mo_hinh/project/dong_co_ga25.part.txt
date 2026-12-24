@@ -1,0 +1,19 @@
+partdown 2
+part "Động cơ GA25-370 (dùng lại)" {
+  material "1018 steel"
+  color "#9ba1a7"
+  bought
+  designation "GA25-370 có encoder (robot cũ)"
+  mass 100 g
+  // Đo từ file STEP cũ: mặt bích z = 0, trục 4 mm dài 14
+  sketch hop_so on xy { v = circle(d: 25) }
+  hop = extrude(hop_so, 24, down: true)
+  sketch than_dc on xy(-24) { v = circle(d: 24.4) }
+  than = extrude(than_dc, 32, down: true)
+  sketch vai on xy { v = circle(d: 7) }
+  vai_truc = extrude(vai, 2.5)
+  sketch truc_ra on xy { v = circle(d: 4) }
+  truc = extrude(truc_ra, 14)
+  color than "#5d6166"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

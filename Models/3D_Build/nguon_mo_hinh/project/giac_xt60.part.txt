@@ -1,0 +1,12 @@
+partdown 2
+part "Đầu XT60 phía robot" {
+  material "ABS"
+  color "#e0a800"
+  bought
+  designation "Đầu nối XT60 đực, kèm nắp đuôi"
+  mass 5 g
+  // Cắm vào đầu XT60 của pin
+  sketch x on xy { r = rect(8.2, 16, corner: 1) }
+  than = extrude(x, 22)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

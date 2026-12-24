@@ -1,0 +1,11 @@
+partdown 2
+part "Đai GT2 trục quay" {
+  material "Neoprene" (density: 0.0012 g/mm3)
+  color "#5d6166"
+  bought
+  designation "Đai GT2 vòng kín 260 mm, bản 6"
+  // rough: vẽ tròn liền ở chỗ hốc kẹp
+  sketch v on xy { vong = path([30.860, 16.300], line([6.204, 62.980]), arc([-6.204, 62.980], through: [0, 66.720]), line([-30.860, 16.300]), arc([30.860, 16.300], through: [0, -34.900])) - path([30.064, 15.879], line([5.408, 62.560]), arc([-5.408, 62.560], through: [0, 65.820]), line([-30.064, 15.879]), arc([30.064, 15.879], through: [0, -34.000])) }
+  than = extrude(v, 6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

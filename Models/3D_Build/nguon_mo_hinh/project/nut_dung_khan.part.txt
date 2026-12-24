@@ -1,0 +1,18 @@
+partdown 2
+part "Nút dừng khẩn cấp" {
+  material "ABS"
+  color "#d8b52a"
+  bought
+  designation "Nút dừng khẩn 22 mm, tiếp điểm NC"
+  mass 60 g
+  sketch hop_v on xy { r = rect(44, 40, corner: 4) }
+  hop = extrude(hop_v, 26)
+  sketch co_v on hop.top { c = circle(d: 22) }
+  co = extrude(co_v, 8)
+  sketch dau_v on co.top { c = circle(d: 34) }
+  dau = extrude(dau_v, 10)
+  tron = fillet(edges(dau.top, dau.sides), 3)
+  color dau "#cf2e26"
+  color co "#5a5d62"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

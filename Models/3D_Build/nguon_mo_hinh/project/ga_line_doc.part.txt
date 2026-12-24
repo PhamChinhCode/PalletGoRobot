@@ -1,0 +1,19 @@
+partdown 2
+part "Gá thanh dò line dọc" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 4, infill: 40)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+  // Bắt dưới hai tay đỡ bằng bốn vít M3; z tính từ sàn
+  sketch c on xy(15) { r = rect(144, 16, center: [0, 8], corner: 1) + rect(8.5, 30, center: [-67.75, 15], corner: 1) + rect(8.5, 30, center: [67.75, 15], corner: 1) }
+  chan = extrude(c, 4)
+  // Bốn chân đỡ sát lỗ mạch, chừa chỗ cho giắc và nút hiệu chỉnh
+  sketch d on xy(15) { r = repeat(circle(d: 7), at: [[-67, 5], [67, 5], [-67, 25], [67, 25]]) }
+  tru = extrude(d, 4.4, down: true)
+  lo_mach = hole(chan.top, at: [[-67, 5], [67, 5], [-67, 25], [67, 25]], d: 3.4)
+  lo_quai = hole(chan.top, at: [[-48.5, 8], [-32.5, 8], [32.5, 8], [48.5, 8]], d: 3.4)
+  // Mặt đặt xuống bàn in
+  frame print_bed = place(chan.top, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

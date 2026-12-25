@@ -1,0 +1,29 @@
+partdown 2
+part "Nắp nóc" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#5f646b"
+  made by print(walls: 5, infill: 100)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+  param day: length = 1.6 in 1.6..3 "Bề dày"
+  // x, y theo robot, z = 0 là mặt trên nẹp nóc. Hai sườn và phía sau dốc 45 độ, phía trước hở cho càng đưa hàng vào
+  sketch v on xz(36) { r = polygon([[-167, 0], [167, 0], [167, 2], [148, 21], [-148, 21], [-167, 2]]) }
+  khoi = extrude(v, 305, down: true)
+  sketch s on yz { r = polygon([[269, 2], [270, 2], [270, 22], [249, 22]]) }
+  doc_sau = cut(s, depth: 360, both: true)
+  // Chừa chỗ cho đế nút dừng khẩn ở góc sau bên phải
+  sketch k on xy(-1) { r = rect(30, 50, center: [160, 250]) }
+  khuyet = cut(k, depth: 60, both: true)
+  rong = shell(open: khoi.start + khoi.side(r.edge[0]), wall: day)
+  // Bốn chỗ bắt vít M3 xuống tai của nẹp nóc
+  sketch t on xy { r = repeat(rect(12, 18), at: [[160, 15], [160, 200], [-160, 15], [-160, 200]]) }
+  tai = extrude(t, 5)
+  sketch lv on xy(-1) { r = repeat(circle(d: 3.4), at: [[161, 15], [161, 200], [-161, 15], [-161, 200]]) }
+  lo_vit = cut(lv, depth: 30, both: true)
+  sketch lk on xy(13) { r = repeat(circle(d: 6.6), at: [[161, 15], [161, 200], [-161, 15], [-161, 200]]) }
+  lo_dau_vit = cut(lk, depth: 20, both: true)
+  // Bốn cửa sổ cắt góc 45 độ: nhẹ bớt, thoát nhiệt và nhìn hàng
+  sketch cs on xy(10) { r = repeat(polygon([[-50, -56], [50, -56], [62, -44], [62, 44], [50, 56], [-50, 56], [-62, 44], [-62, -44]]), at: [[-72, 36], [72, 36], [-72, 168], [72, 168]]) }
+  cua_so = cut(cs, depth: 40, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

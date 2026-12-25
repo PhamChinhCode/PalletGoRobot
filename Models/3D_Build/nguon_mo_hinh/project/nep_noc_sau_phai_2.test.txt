@@ -1,18 +1,15 @@
 {
  "title": "Nẹp có nút, bị nhấc",
- "format": "2.126",
+ "format": "4.156",
  "target": 3,
- "maxDeflection_mm": 3,
+ "maxDeflection": "3 mm",
  "body": "khung.nep_sau",
- "dependsOn": [
-  "khung.cot[0]",
-  "khung.cot[1]"
- ],
  "partMaterial": "PETG-CF",
- "partMade": {
-  "formedBy": "",
-  "others": "d1anxz6h2166136261:01e7y,021mu,0438j,0lk1z,0lx4i,0x1xg,17as2,1ba7m,28ipb,298fn,2goxd,32t38,3f5yt,4236z,45rx1,4jkxg,4mgcx,5nh61,7c1d4,7c97l,7iwz0,85t90,9dly4,9dr1v,9n9i4,9tu6z,a7llz,a9fwt,aux6b,axrmv,b1fog,bf10c,bmazg,bw8w9,c0nza,cek0e,cm0gs,d032v,dhgfk,dvidh,dz7d6,ebd0z,eber0,fbdts,fdta9,fdu5c,ff9km,fmn5t,g6p13,gbpj6,hh42l,hjqh3,hs2ug,i26s2,iveck,iw3o2,j5vm2,jgm2l,jy82d,kp5mt,kv6ys,kvf50,lc8ja,lcdej,m7l5v,mfwqf o3g4t u4par 2.65 2140000 184.4 -180 73.3 -192.4,n536x,n5l9z,nayfb,o6xdn,oly6a,oozbh,os578,p6wkx,qgw7x,r8zyv,s1owl,sghoq,sk27b,spq63,szc9e,td667,txxp5,u9jyu,uq4ci,w9ddu,ww0yh,xlvf9,xpmtq,yjceu,yzn02,zhnak,zt1d8,zt7eo,zzwhl",
-  "ranOn": "d1anxz6h2166136261z 765074325 951092148 [0,0,1] 1724182739 43"
+ "madeFor": {
+  "loads": "source=d1v62y4m2166136261;axis=z;parts=01e7y,7,0 021mu,9,0 0438j,1,0 0lk1z,1,0 0lx4i,3,0 0ovco,4,0 0x1xg,1,0 17as2,3,0 1ba7m,4,0 28ipb,1,0 298fn,1,0 2goxd,1,0 32t38,4,0 3nxl1,4,0 4236z,2,0 45rx1,1,0 4mgcx,2,0 5nh61,4,0 5rm1c,1,0 7c1d4,22,0 7c97l,1,0 7f4x8,1,0 7iwz0,2,0 85t90,2,0 9dly4,1,0 9dr1v,2,0 9n9i4,4,0 9tu6z,2,0 a7llz,2,0 a9fwt,4,0 aux6b,1,0 axrmv,1,0 b1fog,1,0 bf10c,1,0 bmazg,1,0 bw8w9,7,0 c0nza,1,0 cm0gs,2,0 d032v,4,0 dhgfk,2,0 dvidh,1,0 dz7d6,4,0 ebd0z,1,0 eber0,1,0 fbdts,1,0 fdta9,10,0 fdu5c,2,0 ff9km,1,0 fmn5t,1,1 g6p13,1,0 gbpj6,1,0 hh42l,2,0 hjqh3,10,0 hs2ug,1,0 i26s2,20,0 iveck,4,0 iw3o2,4,0 j5vm2,1,0 jgm2l,4,0 jy82d,12,0 kaofq,1,0 kbst6,2,0 kp5mt,1,0 kv6ys,4,0 kvf50,1,0 lc8ja,1,0 lcdej,2,0 m7l5v,1,0 mfwqf,16,2 n536x,10,0 n5l9z,1,0 nayfb,2,0 o6xdn,1,0 oly6a,8,0 oozbh,1,0 os578,4,0 p6wkx,4,0 qgw7x,1,0 qh42z,2,0 r8zyv,40,0 rdfa3,2,1 s1owl,4,0 sk27b,1,1 spq63,1,0 szc9e,1,0 td667,1,0 txxp5,5,0 u9jyu,4,0 uq4ci,4,0 uxr4d,2,1 w9ddu,1,0 ww0yh,2,0 xlvf9,1,0 xpmtq,1,0 yjceu,2,0 yzn02,4,0 zhnak,1,0 zt17e,1,1 zt1d8,1,0 zt7eo,1,0 zzwhl,2,0;fmn5t:contact=-34,15,-32,12 -41,270,228,268 -20,18,18,18;mfwqf:contact=-34,15,-10,-10,10,10 -41,270,-40,250,-20,270 -20,18,-20,-20,0,0;rdfa3:contact=-34,15,-10,15 -41,270,-41,-40.3 -20,18,-20,-1;sk27b:contact=-34,15,10,12 -41,270,-40,268 -20,18,-20,-2;uxr4d:contact=-34,15,-34,15 -41,270,270,270 -20,18,-20,18;zt17e:contact=-34,15,-34,-13 -41,270,-36,269 -20,18,18,18;uxr4d:material=PETG-CF;01e7y:all=c9j62s/zl6p78;021mu:all=14xfv2/6zv4rd;0438j:all=y6v7cd/1rzglc1;0lk1z:all=nojcjo/11s0o4i;0lx4i:all=rnhror/1l7xhg8;0ovco:all=1hrhlkn/k7t8of;0x1xg:all=1djaeax/k2rf8u;17as2:all=k8xl34/ussuaq;1ba7m:all=uvfxv6/6c6j0v;28ipb:all=1fjdgqf/1p8i7o4;298fn:all=gpswc2/1fvifox;2goxd:all=zxxjqq/zugh4p;32t38:all=14xpn42/1coht01;3nxl1:all=3dov98/bmw4b5;4236z:all=1dvujku/49wre4;45rx1:all=9ri0v4/180d915;4mgcx:all=107o38r/1t3rpgz;5nh61:all=ceabqc/1lufb5w;5rm1c:all=itp36u/13v9uat;7c1d4:all=1i6a4nb/1afehif;7c97l:all=1fmv3p5/1te7tm8;7f4x8:all=1gwejsh/1tyvm0g;7iwz0:all=lyaisb/1o945fq;85t90:all=17006em/cupt4v;9dly4:all=14jw56/xp0iyy;9dr1v:all=b24zhi/xgm3z7;9n9i4:all=elkbd3/1utync7;9tu6z:all=13dg925/1uhwc8;a7llz:all=yoy3wo/rnmf77;a9fwt:all=rsktpz/19z3nnx;aux6b:all=eqtnx9/ixyf0h;axrmv:all=reia35/qfyhbc;b1fog:all=1wsf9f8/13po9b2;bf10c:all=v3v8eb/106wzcb;bmazg:all=1y9qtk7/1cz9qjf;bw8w9:all=1h4vlli/zciy1t;c0nza:all=ss9st0/u9g3d8;cm0gs:all=16aepvk/1lwjgjj;d032v:all=58jbc/1g274ct;dhgfk:all=1j87lho/q6yasr;dvidh:all=sa5j16/rgo3hd;dz7d6:all=15kz2n3/12snsdo;ebd0z:all=p4r9w1/9hn07h;eber0:all=1ygoel5/1q0p6p4;fbdts:all=tsu8bl/1sktzbu;fdta9:all=rxq0wl/hg596g;fdu5c:all=14ap6bf/e35pql;ff9km:all=1si56sv/vt5o7d;fmn5t:all=55anym/1yqvtiw;g6p13:all=evvq05/1j07o5m;gbpj6:all=1iel1lc/e3631z;hh42l:all=n3fylo/1e8ujl;hjqh3:all=1rcg3c5/1vvyb7d;hs2ug:all=tns8o2/b8ukbx;i26s2:all=b4tk9v/p1tkpc;iveck:all=zmehqr/ky4plr;iw3o2:all=1pau2hi/5y6dhm;j5vm2:all=136cb6f/cbg7n3;jgm2l:all=gq1xhu/1432jjc;jy82d:all=16ntp7/1ai7s0s;kaofq:all=1iw0nia/6ehheq;kbst6:all=1obe6rq/1jaq5m1;kp5mt:all=2cd0ex/amjva3;kv6ys:all=rge6ru/qklt6f;kvf50:all=1q2xkl/1dv5xps;lc8ja:all=iad297/rgs7gu;lcdej:all=nd3fky/5swi0i;m7l5v:all=1cq8our/e78td7;mfwqf:all=cpibdg/166x46u;n536x:all=otlzcy/8w2pvn;n5l9z:all=1y4vkhl/s07op7;nayfb:all=iwlx5f/1ju3yrp;o6xdn:all=igoonh/8mgbqv;oly6a:all=1jh2g1k/1y7b9ti;oozbh:all=t4urd2/8c8st7;os578:all=1snw75f/1iulvvg;p6wkx:all=1dtqh7/jbq700;qgw7x:all=po4w8h/1ocvwd;qh42z:all=pjfbe9/x0ly69;r8zyv:all=2aw05r/c03mxp;rdfa3:all=1xtfdro/1hx91g0;s1owl:all=5p6ix1/1mwqia5;sk27b:all=di3rl6/1vneqxz;spq63:all=52m244/1x0gyix;szc9e:all=xqyz4h/tgqjew;td667:all=lrdrxe/1m6gnxa;txxp5:all=1ijwvdo/1rl284l;u9jyu:all=rt71h4/ia1dbh;uq4ci:all=n5c6qe/fl7qrn;uxr4d:all=alj7ll/4leez5;w9ddu:all=1cy709z/z8q79e;ww0yh:all=ep2z4y/lvjor2;xlvf9:all=x1e6o2/rgkyas;xpmtq:all=xi69bd/16vul51;yjceu:all=dkfl10/9ijlky;yzn02:all=v5vbi2/mck3m6;zhnak:all=15se1px/1wdzk5p;zt17e:all=1fapc0h/195xd48;zt1d8:all=1vrdrr7/1qlwnws;zt7eo:all=tu5jkp/1ti312z;zzwhl:all=1ybrs9o/njtl1p;#=25p2x4",
+  "strength": "formed=",
+  "answer": "source=d1v62y4m2166136261;axis=z;solid=2928389706;strength=951092148;up=[0,0,1];asked=1071861837;seconds=6",
+  "edges": "e1ey0o=none;p69ex9=none;xrrivp=none;13tmzum=none"
  },
  "partBox": [
   [-34,-41,-20],
@@ -20,7 +17,7 @@
  ],
  "partUp": [0,0,1],
  "down": [0,0,-1],
- "seconds": 0,
+ "duration": 0,
  "clamps": [
   {
    "name": "Vít sau",
@@ -31,11 +28,11 @@
   {
    "name": "Vít giữa",
    "faces": [
-    "nua_tren flat [0,0,1] from [-34,-41,18] to [15,270,18] 0t7z-lpm3-59-@wmxe"
+    "tai flat [0,0,1] from [-34,-37,18] to [12,270,18] 0t7z-lpm3-60-@wmxe"
    ],
    "between": {
-    "x": [-10,10],
-    "y": [-40,-20]
+    "x": ["-10 mm","10 mm"],
+    "y": ["-37 mm","-20 mm"]
    }
   }
  ],
@@ -45,24 +42,24 @@
    "faces": [
     "nua_duoi flat [0,0,-1] from [-34,-41,0] to [15,270,0] 0t7z-lpm3-37-@mwuh"
    ],
-   "spot": [-9.5,90,0],
-   "newtons": [0,0,51.5]
+   "spot": ["-9.5 mm","90 mm",0],
+   "force": [0,0,"51.5 N"]
   },
   {
    "name": "Tay nhấc",
    "faces": [
     "nua_duoi flat [0,0,-1] from [-34,-41,0] to [15,270,0] 0t7z-lpm3-37-@mwuh"
    ],
-   "spot": [-9.5,120,0],
-   "newtons": [0,0,51.5]
+   "spot": ["-9.5 mm","120 mm",0],
+   "force": [0,0,"51.5 N"]
   },
   {
    "name": "Tay nhấc",
    "faces": [
     "nua_duoi flat [0,0,-1] from [-34,-41,0] to [15,270,0] 0t7z-lpm3-37-@mwuh"
    ],
-   "spot": [-9.5,150,0],
-   "newtons": [0,0,51.5]
+   "spot": ["-9.5 mm","150 mm",0],
+   "force": [0,0,"51.5 N"]
   }
  ]
 }

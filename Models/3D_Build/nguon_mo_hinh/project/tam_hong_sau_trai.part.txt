@@ -6,15 +6,15 @@ part "Tấm hông trái, có cửa pin" {
   or made by waterjet then coat
   or made by cnc_router
   param day: length = 2 in 1.5..3 "Bề dày"
-  // Tấm chịu cắt thay thanh chéo. x = chiều dọc robot, y = chiều cao. Mép dưới khoét theo bánh để tháo tấm mà không phải tháo bánh
-  // Cửa pin 97 x 81.5; hai lỗ 6 mm trên và dưới cửa cho đai ốc tán M4
-  sketch v on xy { r = rect(308, 241, center: [143, 120.5], corner: 2) - circle(d: 106, center: [244, -39.5]) - rect(97, 81.5, center: [166.5, 70.25], corner: 4) }
+  // Góc dưới phía trước vát 45 độ. Tấm chịu cắt thay thanh chéo. x = chiều dọc robot, y = chiều cao. Mép dưới khoét theo bánh để tháo tấm mà không phải tháo bánh
+  // Cửa pin 97 x 113 để nắp nằm lọt vào trong; trên và dưới cửa có bốn lỗ M3 đầu chìm bắt hai thanh đỡ nắp ở mặt trong
+  sketch v on xy { r = rect(308, 241, center: [143, 120.5], corner: 2) - polygon([[-12, 7], [-12, -1], [-4, -1]]) - circle(d: 106, center: [244, -39.5]) - rect(97, 113, center: [166.5, 70.25], corner: 4) }
   tam = extrude(v, day)
   // Khe gió dưới và trên cho mạch đặt bên trong. Tháo tấm này là tới được mọi mạch
   sketch thong_gio on tam.top { r = repeat(slot(from: [0, 0], to: [10, 22], width: 5), at: [[36, 46], [53.33, 46], [70.67, 46], [88, 46], [226.67, 46], [244, 46], [36, 190], [53.33, 190], [70.67, 190], [88, 190], [105.33, 190], [122.67, 190], [140, 190], [157.33, 190], [174.67, 190], [192, 190], [209.33, 190], [226.67, 190], [244, 190]]) }
   khe_gio = cut(thong_gio)
   lo_vit = hole(tam.top, at: [[-1, 14], [-1, 86], [-1, 158], [-1, 230], [289, 14], [289, 86], [289, 158], [289, 230]], d: 5.4)
   lo_vom = hole(tam.top, at: [[228, 27.5], [260, 27.5]], d: 5.4)
-  lo_tan = hole(tam.top, at: [[166.5, 118.25], [166.5, 22.25]], d: 6)
+  lo_thanh = hole(tam.top, at: [[144.5, 133.75], [188.5, 133.75], [144.5, 6.75], [188.5, 6.75]], d: 3.4, countersink_d: 6.6)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

@@ -1,24 +1,15 @@
 {
  "title": "Má hông đỡ tay",
- "format": "2.126",
+ "format": "4.156",
  "target": 2,
- "maxDeflection_mm": 0.5,
+ "maxDeflection": "0.5 mm",
  "body": "ngang_tinh.ma_treo[0]",
- "dependsOn": [
-  "nang.tam",
-  "nang.la",
-  "tru.tru",
-  "tru.dc_nang",
-  "tay.nhom",
-  "ngang.tam"
- ],
  "partMaterial": "6061-T6",
- "partMade": {
-  "formedBy": "",
-  "mark": 3637985209,
-  "others": "d1anxz6h2166136261:01e7y,021mu,0438j,0lk1z,0lx4i,0x1xg,17as2,1ba7m,28ipb,298fn,2goxd,32t38,3f5yt,4236z,45rx1,4jkxg,4mgcx,5nh61,7c1d4,7c97l,7iwz0,85t90,9dly4,9dr1v,9n9i4,9tu6z,a7llz,a9fwt aseen yrg60 0.913 386000 104.6 -218.9 -40.4 82.3,aux6b,axrmv,b1fog,bf10c,bmazg,bw8w9,c0nza,cek0e,cm0gs,d032v,dhgfk,dvidh,dz7d6,ebd0z,eber0,fbdts,fdta9,fdu5c,ff9km,fmn5t,g6p13,gbpj6,hh42l,hjqh3,hs2ug,i26s2,iveck,iw3o2,j5vm2,jgm2l,jy82d,kp5mt,kv6ys,kvf50,lc8ja,lcdej 33oxf 7sonu 0.208 245000 19.5 -165 -209 142.8,m7l5v,mfwqf fyze5 556xx 2.65 2140000 184.4 -165 73.3 140.6,n536x,n5l9z,nayfb,o6xdn,oly6a,oozbh,os578,p6wkx,pa5w5,qgw7x,r8zyv,s1owl,sghoq,sk27b,spq63,szc9e,td667 e9zro tntfp 0.121 50900 0 -165 -148 191,txxp5,u9jyu,uq4ci,w9ddu,ww0yh,xlvf9,xpmtq m5uel tntfp 0.456 211000 0 -165 -30 56,yjceu,yzn02,zhnak,zt1d8,zt7eo,zzwhl",
-  "touchedWhenRun": [1,1,1,1,1,0,0,0],
-  "ranOn": "d1anxz6h2166136261z 2767796733 3673184331 [0,0,1] 3571512107 2"
+ "madeFor": {
+  "loads": "source=d1v62y4m2166136261;axis=z;parts=01e7y,7,0 021mu,9,0 0438j,1,0 0lk1z,1,0 0lx4i,3,0 0ovco,4,0 0x1xg,1,0 17as2,3,0 1ba7m,4,0 28ipb,1,0 298fn,1,0 2goxd,1,0 32t38,4,0 3nxl1,4,0 4236z,2,0 45rx1,1,0 4mgcx,2,0 5nh61,4,0 5rm1c,1,0 7c1d4,22,0 7c97l,1,0 7f4x8,1,0 7iwz0,2,0 85t90,2,1 9dly4,1,0 9dr1v,2,0 9n9i4,4,0 9tu6z,2,0 a7llz,2,0 a9fwt,4,0 aux6b,1,0 axrmv,1,0 b1fog,1,0 bf10c,1,0 bmazg,1,0 bw8w9,7,0 c0nza,1,0 cm0gs,2,0 d032v,4,0 dhgfk,2,0 dvidh,1,0 dz7d6,4,0 ebd0z,1,0 eber0,1,0 fbdts,1,0 fdta9,10,0 fdu5c,2,0 ff9km,1,0 fmn5t,1,0 g6p13,1,0 gbpj6,1,0 hh42l,2,0 hjqh3,10,0 hs2ug,1,0 i26s2,20,0 iveck,4,0 iw3o2,4,0 j5vm2,1,0 jgm2l,4,0 jy82d,12,1 kaofq,1,0 kbst6,2,1 kp5mt,1,0 kv6ys,4,0 kvf50,1,0 lc8ja,1,0 lcdej,2,0 m7l5v,1,0 mfwqf,16,4 n536x,10,0 n5l9z,1,0 nayfb,2,0 o6xdn,1,0 oly6a,8,0 oozbh,1,0 os578,4,0 p6wkx,4,0 pa5w5,1,0 qgw7x,1,0 qh42z,2,0 r8zyv,40,0 rdfa3,2,0 s1owl,4,1 sk27b,1,0 spq63,1,0 szc9e,1,0 td667,1,0 txxp5,5,0 u9jyu,4,0 uq4ci,4,0 uxr4d,2,0 w9ddu,1,0 ww0yh,2,0 xlvf9,1,0 xpmtq,1,0 yjceu,2,0 yzn02,4,0 zhnak,1,0 zt17e,1,0 zt1d8,1,1 zt7eo,1,0 zzwhl,1,0;85t90:contact=0,5,5,5 -130,68,-130,-124 20,85,85,85;jy82d:contact=0,5,5,5 -130,68,-20,0 20,85,85,85;kbst6:contact=0,5,3,5 -130,68,-40.5,68 20,85,20,84;mfwqf:contact=0,5,0,0,5,5,0,0,5,5 -130,68,-130,-125,-40,44,-105,-20,64,68 20,85,20,20,65,85,40,40,85,85;s1owl:contact=0,5,3,5 -130,68,-40.5,68 20,85,20,20;zt1d8:contact=0,5,0,0 -130,68,-84.5,-34.5 20,85,32,51;mfwqf:material=6063-T5;kbst6:material=PETG-CF;01e7y:all=1t0y6lq/qolzni;021mu:all=9ijjgd/yzqg40;0438j:all=rwykxj/ce1k2r;0lk1z:all=1ixezib/16qnp5x;0lx4i:all=1xx9j8/en2fgl;0ovco:all=1go0mc8/1kdga4w;0x1xg:all=10s0gdc/tcvn29;17as2:all=1a4e7ob/929trd;1ba7m:all=1cazi7p/1s7tfne;28ipb:all=16j8ydw/12q1b5j;298fn:all=jc07ea/ys0t0h;2goxd:all=1s1chlk/1w2x1e7;32t38:all=an89m1/18g0g4s;3nxl1:all=19e7yz9/81hlam;4236z:all=1eaxsv8/3iv00e;45rx1:all=piy8rk/mnbqp7;4mgcx:all=1y7fqfc/1co4uq8;5nh61:all=2x6xja/1i12wti;5rm1c:all=hhxfi3/s2rpgk;7c1d4:all=19qsysh/tpnb5;7c97l:all=xnrt8/tf7yx5;7f4x8:all=10m87t/1sky8p4;7iwz0:all=v85l4a/1uyzi7t;85t90:all=6s0cq7/tor60o;9dly4:all=1icup13/1460yyv;9dr1v:all=zcv4xc/qe4t3r;9n9i4:all=wn97h5/1ncancp;9tu6z:all=13laa4d/1s73c3o;a7llz:all=161mfhk/1frf0ov;a9fwt:all=1bi9oxj/dqu2nt;aux6b:all=9mu6g6/vf85ii;axrmv:all=1o3eern/6cmx4;b1fog:all=19xmbr5/1wxe81b;bf10c:all=1bd7mh/429w1d;bmazg:all=1tj26ds/1eij70;bw8w9:all=y1dxg1/g3zycc;c0nza:all=5gvb2e/19jdhb2;cm0gs:all=1s80yry/kf6l31;d032v:all=1asalh8/30k007;dhgfk:all=s4g2t9/15toyyw;dvidh:all=bshfme/xaoscj;dz7d6:all=nhucwg/y9cr1d;ebd0z:all=1vsyure/z4j7za;eber0:all=jceqn/1h6akwg;fbdts:all=1dx0je1/1k6bqhm;fdta9:all=1jh6nls/9qlk9l;fdu5c:all=tisu1/pc014z;ff9km:all=jeyjzm/1v9i8uk;fmn5t:all=mt1f5g/iu6rka;g6p13:all=fwnz0h/12fpk70;gbpj6:all=1l469ok/quwh4h;hh42l:all=1ba3cft/drlwiw;hjqh3:all=dr9pfl/1cqm3dh;hs2ug:all=nwxry6/wphlnr;i26s2:all=s0k5gp/12k9nxq;iveck:all=dwr45z/w1hutf;iw3o2:all=1mpuc8o/1vszu64;j5vm2:all=y1sy3k/1p9ufhk;jgm2l:all=1c1j0ih/1hf1wr3;jy82d:all=wxvdjg/b5hlod;kaofq:all=1te1wkq/ysitmy;kbst6:all=l6mvic/1pji2hd;kp5mt:all=qrm5qu/lqnujg;kv6ys:all=11zl4nf/us7nzi;kvf50:all=198ci20/otglod;lc8ja:all=1qde7pn/9tpgm;lcdej:all=1mz7mmo/1uyznls;m7l5v:all=16eedll/dgdfv5;mfwqf:all=1web8tz/1jrtaet;n536x:all=it88xt/1cg9wxy;n5l9z:all=1f6epgr/1qmsz11;nayfb:all=t7s35y/sd9af8;o6xdn:all=12otx8i/5sdekc;oly6a:all=1senlsf/ybjkld;oozbh:all=v2uqie/16y1srp;os578:all=t5kwrn/sm246q;p6wkx:all=12iumkv/15m0bp6;pa5w5:all=1yd5zml/xvuge3;qgw7x:all=k26x94/rgi84c;qh42z:all=2dhl4q/1upd9ai;r8zyv:all=1eoiqzo/vhhoqu;rdfa3:all=fhtv73/w802l7;s1owl:all=vspd7a/10ku6ou;sk27b:all=116n7wb/1azye8w;spq63:all=q102fw/1tnx5ef;szc9e:all=13fl6dg/1b1nv6t;td667:all=gsv01b/wsbkcr;txxp5:all=vy4if0/cho94x;u9jyu:all=3upusa/13hvusl;uq4ci:all=a4nm7l/14oot9k;uxr4d:all=1y7a1nm/1fwpw62;w9ddu:all=2s0tnu/1gifosd;ww0yh:all=1cvbzcg/15gy8wk;xlvf9:all=1lf1suh/1hxjhwz;xpmtq:all=1f0fgqe/rglrwy;yjceu:all=6bdxx/1445sq3;yzn02:all=15mu6qb/d7q7lj;zhnak:all=104i40b/1ortx83;zt17e:all=kh2vtb/vy9kvc;zt1d8:all=1cgdldh/is9wfs;zt7eo:all=9slfx8/1f6li6;zzwhl:all=11trywn;#=1eauv8c",
+  "touches": "0=1;0:mfwqf=1;1=1;1:mfwqf=1;2=1;2:mfwqf=1;3=1;3:mfwqf=1;3:kbst6=1;4=1;4:mfwqf=1;4:kbst6=1;5=0;6=0.82;6:kbst6=0.61;7=0.34",
+  "strength": "formed=;settings=1o5yncp;layers=",
+  "answer": "source=d1v62y4m2166136261;axis=z;solid=2767796733;strength=3673184331;up=[0,0,1];asked=3571512107;seconds=2"
  },
  "partBox": [
   [0,-130,20],
@@ -33,8 +24,8 @@
     "tam flat [1,0,0] from [5,-130,20] to [5,68,85] 0t7z-lpm3-86-@o76a"
    ],
    "between": {
-    "y": [-125,-115],
-    "z": [70,80]
+    "y": ["-125 mm","-115 mm"],
+    "z": ["70 mm","80 mm"]
    }
   },
   {
@@ -43,8 +34,8 @@
     "tam flat [1,0,0] from [5,-130,20] to [5,68,85] 0t7z-lpm3-86-@o76a"
    ],
    "between": {
-    "y": [-95,-85],
-    "z": [70,80]
+    "y": ["-95 mm","-85 mm"],
+    "z": ["70 mm","80 mm"]
    }
   },
   {
@@ -53,8 +44,8 @@
     "tam flat [1,0,0] from [5,-130,20] to [5,68,85] 0t7z-lpm3-86-@o76a"
    ],
    "between": {
-    "y": [-60,-50],
-    "z": [70,80]
+    "y": ["-60 mm","-50 mm"],
+    "z": ["70 mm","80 mm"]
    }
   },
   {
@@ -63,8 +54,8 @@
     "tam flat [1,0,0] from [5,-130,20] to [5,68,85] 0t7z-lpm3-86-@o76a"
    ],
    "between": {
-    "y": [-5,5],
-    "z": [70,80]
+    "y": ["-5 mm","5 mm"],
+    "z": ["70 mm","80 mm"]
    }
   },
   {
@@ -73,8 +64,8 @@
     "tam flat [1,0,0] from [5,-130,20] to [5,68,85] 0t7z-lpm3-86-@o76a"
    ],
    "between": {
-    "y": [50,60],
-    "z": [70,80]
+    "y": ["50 mm","60 mm"],
+    "z": ["70 mm","80 mm"]
    }
   }
  ],
@@ -84,14 +75,14 @@
    "faces": [
     "lo_dam hole [-1,0,0] from [0,-117.7,27.3] to [5,-112.3,32.7] 0t7z-m3x4-290-doc2-@ow99"
    ],
-   "newtons": [0,0,-100]
+   "force": [0,0,"-100 N"]
   },
   {
    "name": "Xe quẹt ngang",
    "faces": [
     "lo_dam hole [-1,0,0] from [0,51.3,27.3] to [5,56.7,32.7] 0t7z-o4ff-290-14yx-@lady"
    ],
-   "newtons": [50,0,0]
+   "force": ["50 N",0,0]
   },
   {
    "name": "Đai kéo gá puly",
@@ -99,7 +90,7 @@
     "lo_puly hole [-1,0,0] from [0,-80.2,39.3] to [5,-74.8,44.7] 0t7z-m3x4-290-9gbj-@wbvd",
     "lo_puly hole [-1,0,0] from [0,-44.2,39.3] to [5,-38.8,44.7] 0t7z-o4ff-290-rqmb-@95j6"
    ],
-   "newtons": [-80,0,0]
+   "force": ["-80 N",0,0]
   }
  ]
 }

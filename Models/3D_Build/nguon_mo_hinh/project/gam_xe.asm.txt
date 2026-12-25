@@ -103,14 +103,7 @@ assembly "Gầm xe và khoang điện" {
   frame cho_dem_dc_23 = place(origin: [-194, 215, 28], z: [-1, 0, 0], x: [0, -1, 0])
   joint bat_dem_dc_23 = fixed(cho_dem_dc_23, dem_dc[23].o, same_way: true)
 
-  // Hai tay đỡ thanh dò line dọc, bắt vào thanh dọc đáy bên phải
-  use tay_line = part("tay_do_line.part", copies: 2)
-  frame cho_tay_line_0 = place(origin: [0, 84.5, 0], z: [0, 0, 1], x: [1, 0, 0])
-  joint bat_tay_line_0 = fixed(cho_tay_line_0, tay_line[0].o, same_way: true)
-  frame cho_tay_line_1 = place(origin: [0, 165.5, 0], z: [0, 0, 1], x: [1, 0, 0])
-  joint bat_tay_line_1 = fixed(cho_tay_line_1, tay_line[1].o, same_way: true)
-
-  // Ba thanh dò line: trước, sau và dọc thân
+  // Bốn thanh dò line ở bốn cạnh: trước, sau, phải, trái. Hai thanh hông nằm giữa hai trục bánh (y = 31.5)
   use ga_line_sau = part("ga_line.part")
   frame cho_ga_line_sau = place(origin: [0, 250, 0], z: [0, 0, 1], x: [-1, 0, 0])
   joint bat_ga_line_sau = fixed(cho_ga_line_sau, ga_line_sau.o, same_way: true)
@@ -122,12 +115,18 @@ assembly "Gầm xe và khoang điện" {
   joint bat_line_0 = fixed(cho_line_0, line[0].o, same_way: true)
   frame cho_line_1 = place(origin: [0, 250, 9], z: [0, 0, 1], x: [-1, 0, 0])
   joint bat_line_1 = fixed(cho_line_1, line[1].o, same_way: true)
-  use ga_line_doc = part("ga_line_doc.part")
-  frame cho_ga_line_doc = place(origin: [104, 125, 0], z: [0, 0, 1], x: [0, -1, 0])
-  joint bat_ga_line_doc = fixed(cho_ga_line_doc, ga_line_doc.o, same_way: true)
-  use line_doc = part("cam_bien_line.part")
-  frame cho_line_doc = place(origin: [104, 125, 9], z: [0, 0, 1], x: [0, -1, 0])
-  joint bat_line_doc = fixed(cho_line_doc, line_doc.o, same_way: true)
+
+  // Gá hông áp mặt ngoài thanh dọc đáy, chân gập vào dưới gầm
+  use ga_line_hong = part("ga_line_hong.part", copies: 2)
+  frame cho_ga_line_hong_0 = place(origin: [198, 31.5, 0], z: [0, 0, 1], x: [0, 1, 0])
+  joint bat_ga_line_hong_0 = fixed(cho_ga_line_hong_0, ga_line_hong[0].o, same_way: true)
+  frame cho_ga_line_hong_1 = place(origin: [-198, 31.5, 0], z: [0, 0, 1], x: [0, -1, 0])
+  joint bat_ga_line_hong_1 = fixed(cho_ga_line_hong_1, ga_line_hong[1].o, same_way: true)
+  use line_hong = part("cam_bien_line.part", copies: 2)
+  frame cho_line_hong_0 = place(origin: [198, 31.5, 9], z: [0, 0, 1], x: [0, 1, 0])
+  joint bat_line_hong_0 = fixed(cho_line_hong_0, line_hong[0].o, same_way: true)
+  frame cho_line_hong_1 = place(origin: [-198, 31.5, 9], z: [0, 0, 1], x: [0, -1, 0])
+  joint bat_line_hong_1 = fixed(cho_line_hong_1, line_hong[1].o, same_way: true)
 
   // Nút dừng khẩn trên nẹp nóc sau bên phải, ngay trên cột
   use dung_khan = part("nut_dung_khan.part")

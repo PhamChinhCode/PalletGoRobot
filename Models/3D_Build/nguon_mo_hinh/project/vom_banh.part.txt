@@ -17,6 +17,8 @@ part "Vòm che bánh" {
   // Vạch cam nhận diện
   sketch s on xy(40) { r = quat(r_trong + 3.4) - quat(r_trong + 2) }
   vach_cam = extrude(s, 7)
+  // Vát 45 độ mép ngoài cho khỏi sắc
+  vat_mep = chamfer(edges(vo.top, vo.sides), 1.2)
   color vach_cam "#f0701e"
   // Mặt đặt xuống bàn in
   frame print_bed = place(vach.bottom, at: [0, 0])

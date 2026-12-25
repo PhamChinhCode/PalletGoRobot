@@ -33,7 +33,10 @@ assembly "Robot gắp pallet mecanum" {
   frame ray_ngang = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
   joint truc_ngang = prismatic(ray_ngang, ngang.truot, limit: -75..75, at: 0, same_way: true)
   joint truc_day = prismatic(ngang.day, tay.day, limit: 0..192, at: 0, same_way: true)
-  joint truc_quay = revolute(tay.goc, tru.goc, limit: 0..180 deg, at: 0 deg, same_way: true)
+  joint truc_quay = revolute(tay.goc, tru.goc, limit: -180..180 deg, at: 0 deg, same_way: true)
+  // Cữ trôi thật nằm lỏng, chỉ đi khi bị vấu đẩy; ở đây cho đi nửa góc quay, đúng vị trí ở hai đầu hành trình
+  use cu_xoay = part("cu_xoay.part")
+  joint troi_cu_xoay = revolute(tay.mam.o, cu_xoay.o, follows: truc_quay, ratio: 0.5, at: 0 deg, same_way: true)
   joint truc_nang = prismatic(tru.goc, nang.goc, limit: 10..297, at: 110, same_way: true)
 
   // Bánh mecanum: trước trái và sau phải cùng loại, hai bánh kia là loại đối xứng
@@ -57,7 +60,9 @@ assembly "Robot gắp pallet mecanum" {
   pose lay_ke_tang_1 = [truc_ngang: 0, truc_day: 186, truc_quay: 0 deg, truc_nang: 38]
   pose lay_ke_tang_2 = [truc_ngang: 0, truc_day: 186, truc_quay: 0 deg, truc_nang: 158]
   pose xoay_ngoai = [truc_ngang: 0, truc_day: 192, truc_quay: 90 deg, truc_nang: 156.5]
+  pose xoay_ngoai_nguoc = [truc_ngang: 0, truc_day: 192, truc_quay: -90 deg, truc_nang: 156.5]
   pose cat_khoang_1 = [truc_ngang: 55, truc_day: 27, truc_quay: 180 deg, truc_nang: 156.5]
+  pose cat_khoang_1_nguoc = [truc_ngang: 55, truc_day: 27, truc_quay: -180 deg, truc_nang: 156.5]
   pose cat_khoang_2 = [truc_ngang: -55, truc_day: 27, truc_quay: 180 deg, truc_nang: 296.5]
   pose di_chuyen = [truc_ngang: 0, truc_day: 0, truc_quay: 0 deg, truc_nang: 110]
 }

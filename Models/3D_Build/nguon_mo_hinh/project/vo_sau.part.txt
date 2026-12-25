@@ -1,0 +1,34 @@
+partdown 2
+part "Tấm vỏ sau" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#5f646b"
+  made by print(walls: 5, infill: 100)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+  param day: length = 1.6 in 1.6..3 "Bề dày"
+  // Nửa phải của vỏ sau, nửa trái là bản đối xứng. x, y, z theo robot; ốp ngoài mặt sau khung ở y = 270
+  // Góc đứng ngoài vát 45 độ
+  sketch v on xy(62) { r = polygon([[0.2, 270.3], [196, 270.3], [196, 274], [186, 284], [0.2, 284]]) }
+  khoi = extrude(v, 289)
+  // Mép trên và mép dưới vát 45 độ
+  sketch vm on yz(-5) { r = polygon([[285, 340], [285, 352], [273, 352]]) + polygon([[285, 73], [285, 61], [273, 61]]) }
+  vat_mep = cut(vm, depth: 420, both: true)
+  rong = shell(open: khoi.side(r.edge[0]), wall: day)
+  // Chân đỡ tì vào rãnh khung: ba chỗ ở cột, hai chỗ ở thanh ngang
+  sketch cc on xy(102) { r = polygon([[171, 270.1], [189, 270.1], [189, 279], [185, 283], [171, 283]]) }
+  chan_cot = extrude(cc, 18)
+  sketch cc2 on xy(211) { r = polygon([[171, 270.1], [189, 270.1], [189, 279], [185, 283], [171, 283]]) }
+  chan_cot_2 = extrude(cc2, 18)
+  sketch cc3 on xy(312) { r = polygon([[171, 270.1], [189, 270.1], [189, 279], [185, 283], [171, 283]]) }
+  chan_cot_3 = extrude(cc3, 18)
+  sketch cn on xz(-283) { r = rect(18, 18, center: [24, 107]) + rect(18, 18, center: [24, 247]) }
+  chan_ngang = extrude(cn, 12.9)
+  sketch lv on xz(-284) { r = repeat(circle(d: 5.4), at: [[180, 111], [180, 220], [180, 321], [24, 107], [24, 247]]) }
+  lo_vit = cut(lv, depth: 20, both: true)
+  sketch lk on xz(-279.35) { r = repeat(circle(d: 10.4), at: [[180, 111], [180, 220], [180, 321], [24, 107], [24, 247]]) }
+  lo_dau_vit = cut(lk, depth: 10.7, both: true)
+  // Cửa sổ cắt góc 45 độ để thoát nhiệt và nhìn hàng; lỗ tròn để với tới công tắc nguồn
+  sketch cs on xz(-284) { r = polygon([[30, 170], [110, 170], [120, 180], [120, 222], [110, 232], [30, 232], [20, 222], [20, 180]]) + polygon([[28, 302], [152, 302], [160, 310], [160, 326], [152, 334], [28, 334], [20, 326], [20, 310]]) + circle(d: 42, center: [146, 215]) + repeat(polygon([[-3, -22], [3, -22], [15, 22], [9, 22]]), at: [[56, 118], [72, 118], [88, 118], [104, 118], [120, 118], [136, 118]]) }
+  cua_so = cut(cs, depth: 12, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

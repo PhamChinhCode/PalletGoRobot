@@ -1,0 +1,16 @@
+partdown 2
+part "Vấu bấm công tắc trục quay" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 4, infill: 40)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+  // Gốc ở trục quay, y hướng ra xa trục. Treo dưới góc trái của tấm đế trụ; hai sườn dốc 33 độ để con lăn trèo qua được từ cả hai phía
+  sketch v on xy { r = polygon([[-10.5, 70], [10.5, 70], [10.5, 78], [2.5, 83.2], [-2.5, 83.2], [-10.5, 78]]) }
+  khoi = extrude(v, 5)
+  // Lỗ cho ốc cấy nhiệt M3
+  lo = hole(khoi.top, at: [[-4.5, 74], [4.5, 74]], d: 4)
+  // Mặt đặt xuống bàn in
+  frame print_bed = place(khoi.bottom, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

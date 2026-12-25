@@ -28,9 +28,6 @@ assembly "Tay chữ L trượt" {
   use mam = part("puly_mam.part")
   frame cho_mam = place(origin: [0, 0, 79], z: [0, 0, 1], x: [1, 0, 0])
   joint bat_mam = fixed(cho_mam, mam.o, same_way: true)
-  use kep_quay = part("kep_dai_quay.part")
-  frame cho_kep_quay = place(origin: [0, 0, 86], z: [0, 0, 1], x: [-0.2079, -0.9781, 0])
-  joint bat_kep_quay = fixed(cho_kep_quay, kep_quay.o, same_way: true)
   use ga_day = part("ga_day_tay.part")
   frame cho_ga_day = place(origin: [0, 0, 67], z: [0, 0, 1], x: [1, 0, 0])
   joint bat_ga_day = fixed(cho_ga_day, ga_day.o, same_way: true)
@@ -47,11 +44,11 @@ assembly "Tay chữ L trượt" {
   frame cho_dai = place(origin: [0, 0, 67.6], z: [0, 0, 1], x: [1, 0, 0])
   joint bat_dai = fixed(cho_dai, dai.o, same_way: true)
 
-  // Công tắc gốc trục quay: chốt dưới tấm đế trụ chạm cần ở 0 độ
+  // Công tắc gốc trục quay: vấu dưới tấm đế trụ đè con lăn ở 0 độ, đi qua được từ cả hai phía
   use ga_cong_tac = part("ga_cong_tac_quay.part")
-  frame cho_ga_cong_tac = place(origin: [0, 0, 67], z: [0, 0, 1], x: [1, 0, 0])
+  frame cho_ga_cong_tac = place(origin: [0, 0, 87], z: [0, 0, 1], x: [1, 0, 0])
   joint bat_ga_cong_tac = fixed(cho_ga_cong_tac, ga_cong_tac.o, same_way: true)
-  use cong_tac = part("cong_tac.part")
-  frame cho_cong_tac = place(origin: [-10, 48, 92], z: [-1, 0, 0], x: [0, -1, 0])
+  use cong_tac = part("cong_tac_lan.part")
+  frame cho_cong_tac = place(origin: [-96.64, 27.78, 93], z: [0.93606, -0.35184, 0], x: [0.35184, 0.93606, 0])
   joint bat_cong_tac = fixed(cho_cong_tac, cong_tac.o, same_way: true)
 }

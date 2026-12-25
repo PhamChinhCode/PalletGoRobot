@@ -1,0 +1,16 @@
+partdown 2
+part "Nẹp góc trước" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#5f646b"
+  made by print(walls: 4, infill: 40)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+  // Bên phải, bên trái là bản đối xứng. x, y, z theo robot; ốp trước cột, che mép đứng của tấm hông bằng góc vát 45 độ
+  sketch v on xy(100) { r = polygon([[173, -50], [186, -50], [195.7, -40.3], [170, -40.3], [170, -47]]) }
+  than = extrude(v, 232)
+  sketch lv on xz(30) { r = repeat(circle(d: 5.4), at: [[180, 115], [180, 216], [180, 317]]) }
+  lo_vit = cut(lv, depth: 30, both: true)
+  sketch lk on xz(50.5) { r = repeat(circle(d: 10.4), at: [[180, 115], [180, 216], [180, 317]]) }
+  lo_dau_vit = cut(lk, depth: 6.2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

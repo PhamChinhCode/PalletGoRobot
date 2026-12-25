@@ -70,9 +70,9 @@ assembly "Trụ quay và trục nâng" {
   use dai_quay = part("dai_quay.part")
   frame cho_dai_quay = place(origin: [0, 0, 89.1], z: [0, 0, 1], x: [0.4439, 0.8961, 0])
   joint bat_dai_quay = fixed(cho_dai_quay, dai_quay.o, same_way: true)
-  use chot_goc = part("cot_m3.part", dai: 6)
-  frame cho_chot_goc = place(origin: [-26, 42, 90], z: [0, 0, 1], x: [1, 0, 0])
-  joint bat_chot_goc = fixed(cho_chot_goc, chot_goc.o, same_way: true)
+  use vau_goc = part("vau_bam_quay.part")
+  frame cho_vau_goc = place(origin: [0, 0, 91], z: [0, 0, 1], x: [0.35184, 0.93606, 0])
+  joint bat_vau_goc = fixed(cho_vau_goc, vau_goc.o, same_way: true)
 
   // Công tắc gốc trục nâng: ke trên tấm xe nâng chạm cần ở vị trí thấp nhất
   use ga_cong_tac = part("ga_cong_tac_nang.part")

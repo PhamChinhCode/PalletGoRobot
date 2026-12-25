@@ -230,7 +230,7 @@
   {
    "name": "USB của Jetson",
    "value": "F4 và D435i",
-   "note": "Bo F4 nối USB-C dữ liệu (CDC). Camera D435i dùng cáp USB 3, đi dọc trụ rồi theo tay chữ L, chừa dây cho góc quay 180 độ và 192 mm hành trình tay.",
+   "note": "Bo F4 nối USB-C dữ liệu (CDC). Camera D435i dùng cáp USB 3, đi dọc trụ rồi theo tay chữ L, chừa dây cho góc quay 180 độ về mỗi phía và 192 mm hành trình tay.",
    "parts": [
     "nang.camera",
     "hop_trai.jetson"
@@ -337,21 +337,21 @@
   },
   {
    "name": "Dò line",
-   "value": "I2C, 9 mắt",
-   "note": "Ba thanh tự làm, mỗi thanh một STM32F103, 9 mắt, slave I2C 400 kHz trên I2C2 của F4 (PB10, PB11, 3,3 V). Đặt chân PB15, PB14 cho địa chỉ 0x10, 0x11, 0x12. Không lắp điện trở kéo lên trên thanh. Chỉ có một cổng nên cần cáp chia ba.",
+   "value": "4 thanh, I2C",
+   "note": "Bốn thanh tự làm ở bốn cạnh, mỗi thanh một STM32F103, 9 mắt, slave I2C 400 kHz trên I2C2 của F4 (PB10, PB11). Nối móc xích: F4, phải, trước, trái, sau. Địa chỉ: trước 0x10, sau 0x11, phải 0x12, trái 0x13. Thanh cần 5 V, khoảng 0,4 A cho cả bốn (ước tính): lấy từ 5V_HOST của bo nguồn, không lấy chân 3,3 V của cổng I2C2. Không lắp điện trở kéo lên trên thanh.",
    "parts": [
     "gam.line",
-    "gam.line_doc"
+    "gam.line_hong"
    ],
    "color": "#2f9e54",
    "flows": [
     {
      "path": [
-      "if(u < 0.250, 142 + -142 * t, if(u < 0.750, 142 + -142 * t, 142 + -23 * t))",
-      "if(u < 0.250, 76 + -191 * t, if(u < 0.750, 76 + 159 * t, 76 + 49 * t))",
-      "if(u < 0.250, 302 + -282 * t + 45 * sin(180 * t), if(u < 0.750, 302 + -282 * t + 45 * sin(180 * t), 302 + -282 * t + 45 * sin(180 * t)))"
+      "if(u < 0.167, 142 + 37 * t, if(u < 0.500, 179 + -179 * t, if(u < 0.833, 0 + -179 * t, -179 + 179 * t)))",
+      "if(u < 0.167, 76 + -44.5 * t, if(u < 0.500, 31.5 + -146.5 * t, if(u < 0.833, -115 + 146.5 * t, 31.5 + 203.5 * t)))",
+      "if(u < 0.167, 302 + -282 * t + 45 * sin(180 * t), if(u < 0.500, 20 + 0 * t + 12 * sin(180 * t), if(u < 0.833, 20 + 0 * t + 12 * sin(180 * t), 20 + 0 * t + 12 * sin(180 * t))))"
      ],
-     "lines": 3,
+     "lines": 4,
      "speed": "120 mm/s",
      "color": "#2f9e54"
     }
@@ -402,11 +402,11 @@
   },
   {
    "path": [
-    "if(u < 0.083, 142 + 0 * t, if(u < 0.250, 142 + 0 * t, if(u < 0.417, 142 + 0 * t, if(u < 0.583, 142 + 0 * t, if(u < 0.750, 142 + -142 * t, if(u < 0.917, 142 + -142 * t, 142 + -23 * t))))))",
-    "if(u < 0.083, 63 + 162 * t, if(u < 0.250, 63 + 57 * t, if(u < 0.417, 76 + 44 * t, if(u < 0.583, 76 + 122 * t, if(u < 0.750, 76 + -191 * t, if(u < 0.917, 76 + 159 * t, 76 + 49 * t))))))",
-    "if(u < 0.083, 234 + -95 * t + 35 * sin(180 * t), if(u < 0.250, 234 + -17 * t + 19 * sin(180 * t), if(u < 0.417, 234 + 26 * t + 18 * sin(180 * t), if(u < 0.583, 234 + -23 * t + 27 * sin(180 * t), if(u < 0.750, 302 + -282 * t + 45 * sin(180 * t), if(u < 0.917, 302 + -282 * t + 45 * sin(180 * t), 302 + -282 * t + 45 * sin(180 * t)))))))"
+    "if(u < 0.071, 142 + 0 * t, if(u < 0.214, 142 + 0 * t, if(u < 0.357, 142 + 0 * t, if(u < 0.500, 142 + 0 * t, if(u < 0.643, 142 + 37 * t, if(u < 0.786, 179 + -179 * t, if(u < 0.929, 0 + -179 * t, -179 + 179 * t)))))))",
+    "if(u < 0.071, 63 + 162 * t, if(u < 0.214, 63 + 57 * t, if(u < 0.357, 76 + 44 * t, if(u < 0.500, 76 + 122 * t, if(u < 0.643, 76 + -44.5 * t, if(u < 0.786, 31.5 + -146.5 * t, if(u < 0.929, -115 + 146.5 * t, 31.5 + 203.5 * t)))))))",
+    "if(u < 0.071, 234 + -95 * t + 35 * sin(180 * t), if(u < 0.214, 234 + -17 * t + 19 * sin(180 * t), if(u < 0.357, 234 + 26 * t + 18 * sin(180 * t), if(u < 0.500, 234 + -23 * t + 27 * sin(180 * t), if(u < 0.643, 302 + -282 * t + 45 * sin(180 * t), if(u < 0.786, 20 + 0 * t + 12 * sin(180 * t), if(u < 0.929, 20 + 0 * t + 12 * sin(180 * t), 20 + 0 * t + 12 * sin(180 * t))))))))"
    ],
-   "lines": 7,
+   "lines": 8,
    "speed": "120 mm/s",
    "color": "#2f9e54"
   },

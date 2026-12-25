@@ -1,0 +1,16 @@
+partdown 2
+part "Thanh đỡ nắp pin" {
+  material "1018 steel"
+  color "#8b8f94"
+  made by laser then drill then thread then coat
+  or made by saw then drill then thread then coat
+  param day: length = 3 in 3..4 "Bề dày"
+  // Áp mặt trong tấm hông, nắp tì lên phần thò vào cửa. z = 0 là mặt áp tấm hông, y hướng ra xa pin, y = 0 là mép phía pin
+  // why: thép chứ không phải nhôm, vì ren M3 phải vặn ra vặn vào mỗi lần thay pin
+  sketch v on xy { r = rect(60, 26.5, center: [0, 13.25], corner: 2) }
+  thanh = extrude(v, day, down: true)
+  // Ren giữa cho vít nắp, hai ren ngoài bắt thanh vào tấm hông
+  ren_nap = hole(thanh.top, at: [0, 6.5], thread: "M3")
+  ren_hong = hole(thanh.top, at: [[-22, 20.5], [22, 20.5]], thread: "M3")
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

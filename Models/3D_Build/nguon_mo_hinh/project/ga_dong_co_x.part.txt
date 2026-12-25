@@ -14,5 +14,8 @@ part "Gá động cơ trục ngang" {
   lo_khung = cut(g, depth: 10, both: true)
   sketch n on xz(48) { r = repeat(circle(d: 2.5), at: [[-238, 69], [-206, 69]]) }
   lo_nap = cut(n, depth: 10, both: true)
+  // Vát 45 độ hai góc ngoài cho khỏi nhọn
+  sketch vg on xz(53) { r = polygon([[-246, 77], [-246, 85], [-238, 85]]) + polygon([[-246, 27], [-246, 19], [-238, 19]]) }
+  vat_goc = cut(vg, depth: 6)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

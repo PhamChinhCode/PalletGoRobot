@@ -2,7 +2,7 @@
  "title": "Build it",
  "about": "Mua, cắt, in và lắp robot theo thứ tự",
  "show": "build",
- "format": "2.126",
+ "format": "3.0",
  "buy": [
   {
    "name": "Nhôm định hình 2020 rãnh 6, cây 2 m",
@@ -83,7 +83,7 @@
   },
   {
    "name": "Nhựa PETG-CF, cuộn 1 kg",
-   "count": 2
+   "count": 3
   },
   {
    "name": "Đầu phun thép cứng 0,4 mm",
@@ -98,11 +98,11 @@
   {
    "name": "Vít M5x8 và M5x10 đầu nấm",
    "note": "Tấm hông, tấm gá, gá in 3D",
-   "count": 80
+   "count": 98
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6, M5",
-   "count": 90
+   "count": 108
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6, M3",
@@ -138,6 +138,11 @@
    "name": "Vít M3x25 đầu trụ cho nắp che",
    "note": "Nắp che puly ngang",
    "count": 2
+  },
+  {
+   "name": "Vít M3x8 đầu trụ và ren đồng ép M3 (lỗ 4 mm)",
+   "note": "Bắt nắp nóc vào bốn tai của nẹp nóc",
+   "count": 4
   },
   {
    "name": "Vít M5x10 và M5x16 đầu chìm",
@@ -236,7 +241,7 @@
   {
    "name": "Giắc JST XH 4 chân và XH 2 chân, kèm dây",
    "note": "STEP/DIR, công tắc, dò line, nút dừng",
-   "count": 14
+   "count": 18
   },
   {
    "name": "Giắc JST PH 6 chân kèm dây",
@@ -277,9 +282,9 @@
    "count": 2
   },
   {
-   "name": "Đai ốc tán rút M4, thân 6 mm",
-   "note": "Vào tấm hông, cho vít tai của nắp pin",
-   "count": 4
+   "name": "Vít M3x5 đầu chìm lục giác 2 mm",
+   "note": "Bắt bốn thanh đỡ nắp pin vào tấm hông, cùng loại với vít nắp",
+   "count": 8
   },
   {
    "name": "Vít M4x12 đầu chìm và đai ốc M4 tự hãm",
@@ -293,8 +298,8 @@
   },
   {
    "name": "Vít M3x6 đầu chìm",
-   "note": "Tấm treo vào mặt động cơ GA25",
-   "count": 8
+   "note": "Tấm treo vào mặt động cơ GA25, đuôi gá công tắc trục quay",
+   "count": 9
   },
   {
    "name": "Vít hãm M3x3",
@@ -308,12 +313,22 @@
   {
    "name": "Mỡ cho ray trượt và vít me",
    "count": 1
+  },
+  {
+   "name": "Vít M2x8 đầu nấm",
+   "note": "Bắt công tắc gốc trục quay vào gá",
+   "count": 2
+  },
+  {
+   "name": "Tấm nhựa POM (acetal) dày 10 mm, 60 x 60 mm",
+   "note": "Phôi phay cữ trôi trục quay, vành chữ C cao 9,7 mm",
+   "count": 1
   }
  ],
  "tools": [
   "Bộ lục giác 2, 2,5, 3 và 4 mm",
-  "Khoan và mũi 3,3, 4,2, 5 mm",
-  "Taro M4 và M5",
+  "Khoan và mũi 2,5, 3,3, 4,2, 5 mm",
+  "Taro M3, M4 và M5",
   "Ê tô, dũa, ê ke",
   "Thước cặp",
   "Mỏ hàn, kìm tuốt và kìm bấm cos",
@@ -340,6 +355,9 @@
    "parts": [
     "la_cang.part"
    ],
+   "inputs": [
+    "method = Saw and bend"
+   ],
    "steps": [
     {
      "title": "Bẻ thép thành chữ L",
@@ -357,6 +375,32 @@
      "title": "Taro ren M4",
      "note": "Nhỏ dầu, quay tới một vòng thì lùi nửa vòng để bẻ phoi.",
      "by": "thread"
+    }
+   ]
+  },
+  {
+   "parts": [
+    "thanh_do_nap.part"
+   ],
+   "inputs": [
+    "method = laser"
+   ],
+   "steps": [
+    {
+     "title": "Khoan ba lỗ cho ren M3",
+     "note": "Mũi khoan 2,5 mm. Kẹp thanh chắc trên bàn khoan. Dũa tròn mọi cạnh, vì dây pin đi sát thanh này.",
+     "by": "drill",
+     "with": "machine"
+    },
+    {
+     "title": "Taro ren M3",
+     "note": "Nhỏ dầu, quay tới nửa vòng thì lùi lại để bẻ phoi. Taro M3 dễ gãy, giữ thật thẳng.",
+     "by": "thread"
+    },
+    {
+     "title": "Sơn chống gỉ",
+     "note": "Lau sạch dầu rồi sơn mỏng. Che ba lỗ ren trước khi sơn.",
+     "by": "coat"
     }
    ]
   }
@@ -1108,7 +1152,7 @@
   },
   {
    "title": "Lắp nẹp nóc",
-   "note": "Nóc không dùng nhôm: mỗi bên một nẹp in PETG-CF dài 311 mm, bắt hai vít M5x35 có long đen rộng 20 mm vào lỗ taro ở đỉnh cột. Vít sau bên phải là M5x30 đầu nấm, chìm dưới hộp nút dừng.\nHai nẹp này che mép tấm hông và mang nút dừng, không phải tay nắm. Khi nhấc robot hãy nắm hai thanh dọc đáy, cần hai người.",
+   "note": "Nóc không dùng nhôm: mỗi bên một nẹp in PETG-CF dài 311 mm, bắt hai vít M5x35 có long đen rộng 20 mm vào lỗ taro ở đỉnh cột. Vít sau bên phải là M5x30 đầu nấm, chìm dưới hộp nút dừng.\nHai nẹp này che mép tấm hông và mang nút dừng, không phải tay nắm. Khi nhấc robot hãy nắm hai thanh dọc đáy, cần hai người.\nTrước khi bắt nẹp, ép hai ren đồng M3 vào hai tai phía trong bằng mỏ hàn, để sau này bắt nắp nóc.",
    "moves": [
     {
      "add": "khung.nep_sau",
@@ -1321,7 +1365,7 @@
   },
   {
    "title": "Lắp ổ xoay và puly vành lên mũi tay",
-   "note": "Ổ con lăn chéo RU42 đặt giữa hai nhôm, sáu vít M3x10 đầu chìm từ dưới lên vào vành ngoài.\nBắt moay ơ vào vành trong bằng sáu vít M3x12 đầu trụ, vấu nhỏ hướng sang phải.\nChụp puly vành lên, hốc mặt dưới ôm lấy vấu, sáu vít M3x12 vào vành ngoài. Quay moay ơ bằng tay: phải đi đúng 180 độ rồi chạm cữ ở hai đầu.\nBắt trụ công tắc gốc bằng hai vít M3x12 từ dưới lên.",
+   "note": "Ổ con lăn chéo RU42 đặt giữa hai nhôm, sáu vít M3x10 đầu chìm từ dưới lên vào vành ngoài.\nBắt moay ơ vào vành trong bằng sáu vít M3x12 đầu trụ, vấu nhỏ hướng sang phải.\nĐặt cữ trôi chữ C quanh moay ơ, miệng quay về phía vấu, chấm ít mỡ. Cữ này nằm lỏng, không bắt vít.\nChụp puly vành lên, vấu trong hốc cũng hướng sang phải, sáu vít M3x12 vào vành ngoài.\nQuay moay ơ bằng tay: từ vị trí vấu sang phải, mỗi chiều phải đi quá nửa vòng một chút, khoảng 183 độ, rồi mới chạm cữ.",
    "moves": [
     {
      "add": "tay.o_xoay",
@@ -1336,20 +1380,13 @@
      "by": "screw"
     },
     {
+     "add": "cu_xoay",
+     "on": "tru.moay_o",
+     "from": "+z"
+    },
+    {
      "add": "tay.mam",
      "on": "tay.o_xoay",
-     "from": "+z",
-     "by": "screw"
-    },
-    {
-     "add": "tay.cong_tac",
-     "on": "tay.ga_cong_tac",
-     "from": "+z",
-     "by": "screw"
-    },
-    {
-     "add": "tay.ga_cong_tac",
-     "on": "tay.mui",
      "from": "+z",
      "by": "screw"
     }
@@ -1438,20 +1475,8 @@
    ]
   },
   {
-   "title": "Bắt hai tay đỡ dò line dọc",
-   "note": "Pin không còn nằm dưới bụng. Hai tay nhôm bẻ chữ Z này chỉ mang thanh dò line dọc.\nMỗi tay một vít M5x10 và đai ốc T vào mặt dưới thanh dọc bên phải, cách nhau 81 mm. Giữ vuông góc với thanh dọc khi siết.",
-   "moves": [
-    {
-     "add": "gam.tay_line",
-     "on": "khung.doc_day[0]",
-     "from": "-z",
-     "by": "screw"
-    }
-   ]
-  },
-  {
-   "title": "Gắn ba thanh dò line",
-   "note": "Thanh trước bắt vào rãnh dưới của dầm ray trước, thanh sau bắt vào thanh ngang đáy, thanh dọc bắt dưới hai tay đỡ. Mỗi thanh có gá in 3D riêng.\nMỗi mạch bốn vít M3x12 và đai ốc. Mắt dò quay xuống, cách sàn khoảng 6 mm; chỉnh khi robot đã đứng trên bánh.\nGiắc quay vào giữa xe. Thanh sau xoay ngược thanh trước, nên thứ tự mắt trái phải bị đảo: sửa trong phần mềm.",
+   "title": "Gắn bốn thanh dò line",
+   "note": "Mỗi cạnh một thanh. Thanh trước bắt vào rãnh dưới của dầm ray trước. Thanh sau bắt vào thanh ngang đáy. Hai thanh hông bắt vào mặt ngoài hai thanh dọc đáy, chân gá gập vào dưới gầm.\nMỗi gá hai vít M5x10 và đai ốc T. Hai gá hông giống nhau, đầu vít chìm trong lỗ khoét.\nTâm hai thanh hông cách đầu trước thanh dọc 221,5 mm, đúng giữa hai trục bánh. Đo hai bên cho bằng nhau.\nMỗi mạch bốn vít M3x12 và đai ốc. Mắt dò quay xuống, nằm sát mép ngoài, cách sàn khoảng 6 mm; chỉnh khi robot đã đứng trên bánh.\nGiắc quay vào giữa xe, cắm dây trước khi siết gá. Riêng thanh trước, đầu chân nạp chỉ cách dầm nhôm khoảng 0,4 mm: dán băng cách điện lên mặt dưới dầm ở chỗ đó, kẻo chập 3,3 V vào khung.\nThanh sau xoay ngược thanh trước, thanh trái xoay ngược thanh phải, nên thứ tự mắt bị đảo: sửa trong phần mềm.",
    "moves": [
     {
      "add": "gam.line[0]",
@@ -1478,14 +1503,26 @@
      "by": "screw"
     },
     {
-     "add": "gam.line_doc",
-     "on": "gam.ga_line_doc",
+     "add": "gam.line_hong[0]",
+     "on": "gam.ga_line_hong[0]",
      "from": "-z",
      "by": "screw"
     },
     {
-     "add": "gam.ga_line_doc",
-     "on": "gam.tay_line[1]",
+     "add": "gam.line_hong[1]",
+     "on": "gam.ga_line_hong[1]",
+     "from": "-z",
+     "by": "screw"
+    },
+    {
+     "add": "gam.ga_line_hong[0]",
+     "on": "khung.doc_day[0]",
+     "from": "-z",
+     "by": "screw"
+    },
+    {
+     "add": "gam.ga_line_hong[1]",
+     "on": "khung.doc_day[1]",
      "from": "-z",
      "by": "screw"
     }
@@ -1567,8 +1604,14 @@
   },
   {
    "title": "Lắp động cơ quay cạnh động cơ nâng",
-   "note": "Động cơ quay cũng đứng trên tấm đế trụ, trục xuống dưới, nên quay cùng trụ và không còn gì treo dưới tay.\nBắt bốn cột đồng M3x10 vào mặt động cơ thân 28 mm, trục dài 24 mm. Đặt lên tấm đế, bốn vít M3x10 đầu nấm từ dưới lên qua lỗ dài, chưa siết.\nTừ dưới, lồng puly 20 răng không vai (cao 7,4 mm) vào trục, hở mặt dưới tấm đế 0,6 mm rồi siết vít hãm.\nVặn cột M3x6 làm chốt bấm công tắc gốc vào mặt dưới tấm đế.",
+   "note": "Động cơ quay cũng đứng trên tấm đế trụ, trục xuống dưới, nên quay cùng trụ và không còn gì treo dưới tay.\nTrước hết bắt vấu bấm công tắc gốc (in 3D, ép sẵn hai ốc cấy M3) dưới góc trái tấm đế bằng hai vít M3x10 đầu chìm từ trên xuống, vì động cơ sẽ che hai lỗ này.\nBắt bốn cột đồng M3x10 vào mặt động cơ thân 28 mm, trục dài 24 mm. Đặt lên tấm đế, bốn vít M3x10 đầu nấm từ dưới lên qua lỗ dài, chưa siết.\nTừ dưới, lồng puly 20 răng không vai (cao 7,4 mm) vào trục, hở mặt dưới tấm đế 0,6 mm rồi siết vít hãm.",
    "moves": [
+    {
+     "add": "tru.vau_goc",
+     "on": "tru.de",
+     "from": "-z",
+     "by": "screw"
+    },
     {
      "add": "tru.cot_quay",
      "on": "tru.dc_quay",
@@ -1585,25 +1628,13 @@
      "add": "tru.puly_nho",
      "on": "tru.dc_quay",
      "from": "-z"
-    },
-    {
-     "add": "tru.chot_goc",
-     "on": "tru.de",
-     "from": "-z",
-     "by": "screw"
     }
    ]
   },
   {
    "title": "Đặt trụ lên ổ xoay",
-   "note": "Lồng đai kín 260 mm quanh puly vành trên tay. Puly này đứng yên: ép đai vào hốc của nó bằng miếng kẹp và một vít M3 đầu chìm xuyên đai.\nHạ tấm đế cùng trụ xuống moay ơ, cho puly động cơ lọt vào vòng đai, rồi siết bốn vít M4x12 đầu chìm từ trên.\nKéo động cơ quay ra ngoài để căng đai rồi siết bốn vít.\nThử xoay tay từ 0 tới 180 độ: puly nhỏ và đai phải lướt trên nhôm tay, hở khoảng 1 mm, không chỗ nào quệt.",
+   "note": "Lồng đai kín 260 mm quanh vành răng của puly trên tay. Puly này đứng yên, đai không kẹp vào đâu cả: chỉ ăn răng, nhờ vậy trụ quay được trọn vòng.\nHạ tấm đế cùng trụ xuống moay ơ, cho puly động cơ lọt vào vòng đai, rồi siết bốn vít M4x12 đầu chìm từ trên.\nKéo động cơ quay ra ngoài khoảng 0,3 mm cho đai căng rồi siết bốn vít. Đai chùng sẽ nhảy răng và mất vị trí.\nBắt gá công tắc gốc lên nhôm trái bằng vít M3 đầu chìm và đai ốc T (M3x8 phía trước, M3x6 ở đuôi mỏng), công tắc con lăn bằng hai vít M2x8. Trượt gá dọc rãnh tới khi vấu bấm kêu tách lúc càng quay thẳng ra trước.\nThử xoay tay từ 0 tới 180 độ về cả hai phía: puly nhỏ và đai phải lướt trên nhôm tay, hở khoảng 1 mm, con lăn phải trèo qua vấu êm từ cả hai phía.",
    "moves": [
-    {
-     "add": "tay.kep_quay",
-     "on": "tay.mam",
-     "from": "+z",
-     "by": "screw"
-    },
     {
      "add": "tru.dai_quay",
      "on": "tay.mam",
@@ -1613,6 +1644,18 @@
      "add": "tru.de",
      "on": "tru.moay_o",
      "from": "+z",
+     "by": "screw"
+    },
+    {
+     "add": "tay.ga_cong_tac",
+     "on": "tay.nhom[1]",
+     "from": "-x",
+     "by": "screw"
+    },
+    {
+     "add": "tay.cong_tac",
+     "on": "tay.ga_cong_tac",
+     "from": "-x",
      "by": "screw"
     }
    ]
@@ -1729,7 +1772,7 @@
   },
   {
    "title": "Đi dây cho cụm di động",
-   "note": "Dây chưa vẽ trên mô hình; chỗ dành sẵn là hai khe rộng 20 mm ở hai bên tay, cao 72 đến 86 mm so với sàn.\nBên trái: dây dẹt silicone 12 lõi 26 AWG dựng cạnh, uốn thành chữ U bán kính 9 mm, cho động cơ xoay, động cơ nâng và hai công tắc. Bên phải: cáp USB loại dẹt hoặc đường kính tối đa 3 mm, uốn được ở bán kính 8 mm. Hai vòng không được rộng quá 93 mm tính từ tâm xe, nếu không sẽ quệt thanh dọc đáy khi xe ngang chạy hết 75 mm.\nĐầu tĩnh buộc vào hai khe ở mép sau tấm xe ngang, đầu động buộc vào gá ở đuôi tay. Mỗi vòng dài khoảng 190 mm, đủ cho 192 mm hành trình.\nTừ đuôi, dây chạy trong rãnh nhôm ra mũi, rồi chừa một vòng lỏng quanh chân trụ cho 180 độ, chung cho động cơ nâng, động cơ quay và công tắc trục nâng. Kéo tay và xoay bằng tay hết hành trình, dây không được căng hay kẹt.",
+   "note": "Dây chưa vẽ trên mô hình; chỗ dành sẵn là hai khe rộng 20 mm ở hai bên tay, cao 72 đến 86 mm so với sàn.\nBên trái: dây dẹt silicone 12 lõi 26 AWG dựng cạnh, uốn thành chữ U bán kính 9 mm, cho động cơ xoay, động cơ nâng và hai công tắc. Bên phải: cáp USB loại dẹt hoặc đường kính tối đa 3 mm, uốn được ở bán kính 8 mm. Hai vòng không được rộng quá 93 mm tính từ tâm xe, nếu không sẽ quệt thanh dọc đáy khi xe ngang chạy hết 75 mm.\nĐầu tĩnh buộc vào hai khe ở mép sau tấm xe ngang, đầu động buộc vào gá ở đuôi tay. Mỗi vòng dài khoảng 190 mm, đủ cho 192 mm hành trình.\nTừ đuôi, dây chạy trong rãnh nhôm ra mũi, rồi chừa một vòng lỏng quanh chân trụ cho 180 độ về mỗi phía, chung cho động cơ nâng, động cơ quay và công tắc trục nâng. Buộc dây khi càng quay thẳng ra trước để hai phía bằng nhau. Dây quấn sát ngoài tấm đế trụ thì mỗi phía cần dư khoảng 290 mm.\nVòng này chưa kiểm tra trên mô hình: thử bằng sợi dây trước, tay thò 132 mm xoay hết hai phía, rồi thụt về 27 mm ở cả 180 và -180 độ. Dây không được căng, kẹt, mắc vào công tắc gốc hay chạm khoang.",
    "show": [
     "tay.ga_day",
     "tay.ga_day_trai",
@@ -2285,7 +2328,19 @@
       8,
       17.6
      ],
-     "to": "tang_2.dc[1]"
+     "to": "tang_2.dc[1]",
+     "via": [
+      [
+       60,
+       264,
+       232
+      ],
+      [
+       -60,
+       264,
+       232
+      ]
+     ]
     }
    ]
   },
@@ -2559,7 +2614,7 @@
   },
   {
    "title": "Cắm USB cho Jetson",
-   "note": "Bo F4: cổng USB-C dữ liệu (CDC) tới một cổng USB-A của Jetson.\nCamera D435i: cáp USB 3 tới cổng USB-A khác của Jetson.\nCáp camera đi dọc trụ, vòng lỏng quanh chân trụ cho 180 độ, rồi theo tay chữ L về khe dây bên phải.",
+   "note": "Bo F4: cổng USB-C dữ liệu (CDC) tới một cổng USB-A của Jetson.\nCamera D435i: cáp USB 3 tới cổng USB-A khác của Jetson.\nCáp camera đi dọc trụ, vòng lỏng quanh chân trụ cho 180 độ về mỗi phía, rồi theo tay chữ L về khe dây bên phải.",
    "wires": [
     {
      "color": [
@@ -2813,7 +2868,7 @@
   },
   {
    "title": "Nối bốn động cơ bước",
-   "note": "Dây đi từ khay trái, dưới mép khay, tới từng động cơ.\nĐộng cơ ngang nằm ngoài khung bên trái: dây chui dưới thanh dọc đáy, buộc sát má hông, cách xa đai và bánh.\nDây động cơ quay và động cơ nâng đi qua khe dây bên trái của tay trượt, rồi cùng quay theo trụ: chừa một vòng lỏng đủ cho 180 độ.\nMỗi động cơ bốn dây: dò từng cặp cuộn bằng đồng hồ.\nThứ tự đề xuất: 1 ngang, 2 quay, 3 nâng, 4 kéo tay.\nKhông rút dây động cơ khi còn điện, driver sẽ hỏng.",
+   "note": "Dây đi từ khay trái, dưới mép khay, tới từng động cơ.\nĐộng cơ ngang nằm ngoài khung bên trái: dây chui dưới thanh dọc đáy, buộc sát má hông, cách xa đai và bánh.\nDây động cơ quay và động cơ nâng đi qua khe dây bên trái của tay trượt, rồi cùng quay theo trụ: chừa một vòng lỏng đủ cho 180 độ về mỗi phía.\nMỗi động cơ bốn dây: dò từng cặp cuộn bằng đồng hồ.\nThứ tự đề xuất: 1 ngang, 2 quay, 3 nâng, 4 kéo tay.\nKhông rút dây động cơ khi còn điện, driver sẽ hỏng.",
    "wires": [
     {
      "color": [
@@ -2887,7 +2942,7 @@
   },
   {
    "title": "Nối bốn công tắc gốc",
-   "note": "Hàn sẵn dây vào bốn công tắc trước khi lắp chúng, vì sau đó mỏ hàn không với tới. Bước này chỉ cắm giắc vào bo F4.\nCông tắc nối giữa chân 3 và chân 1 (GND). Bo đã có điện trở kéo lên.\nLIM1 PE2: ngang. LIM2 PE7: quay. LIM3 PD11: nâng. LIM4 PE13: kéo tay.\nThứ tự trục là đề xuất. Dùng tiếp điểm thường đóng để đứt dây là phát hiện được.\nTHIẾU: chân 4 của bốn cổng còn trống, nhưng có 8 cảm biến pallet. Cần thêm mạch mở rộng, ví dụ MCP23017 trên I2C2.",
+   "note": "Hàn sẵn dây vào bốn công tắc trước khi lắp chúng, vì sau đó mỏ hàn không với tới. Bước này chỉ cắm giắc vào bo F4.\nCông tắc nối giữa chân 3 và chân 1 (GND). Bo đã có điện trở kéo lên.\nLIM1 PE2: ngang. LIM2 PE7: quay (loại có con lăn). LIM3 PD11: nâng. LIM4 PE13: kéo tay.\nThứ tự trục là đề xuất. Dùng tiếp điểm thường đóng để đứt dây là phát hiện được.\nTHIẾU: chân 4 của bốn cổng còn trống, nhưng có 8 cảm biến pallet. Cần thêm mạch mở rộng, ví dụ MCP23017 trên I2C2.",
    "wires": [
     {
      "color": [
@@ -2964,8 +3019,8 @@
    ]
   },
   {
-   "title": "Nối ba thanh dò line",
-   "note": "Cổng I2C2 của F4: PB10 và PB11, nguồn 3,3 V, đã có điện trở kéo lên.\nThứ tự chân: 1 GND, 2 VCC, 3 tín hiệu A, 4 tín hiệu B.\nChỉ có một cổng nên cần cáp chia ba.\nMỗi thanh là mạch tự làm 9 mắt với STM32F103, làm slave I2C ở 400 kHz.\nĐặt chân PB15, PB14 cho ba địa chỉ khác nhau: 0x10, 0x11, 0x12.\nTrên thanh không lắp điện trở kéo lên, cả bus chỉ dùng một bộ ở bo F4.\nMọi cổng 3,3 V của F4 cộng lại chỉ được khoảng 0,4 A.",
+   "title": "Nối bốn thanh dò line",
+   "note": "Tín hiệu lấy ở cổng I2C2 của F4 (PB10, PB11), bo này đã có điện trở kéo lên. Không lắp thêm trên thanh.\nMỗi thanh có hai giắc song song, nên nối móc xích: F4, phải, trước, trái, sau. Không cần cáp chia.\nThứ tự chân trên thanh: 1 GND, 2 +5V, 3 SDA, 4 SCL.\nChân 2 của cổng I2C2 trên F4 là 3,3 V: đừng nối vào thanh, thanh cần 5 V.\nBốn thanh ăn khoảng 0,4 A (ước tính). Nhánh +5V_IO của F4 chỉ có cầu chì 0,5 A dùng chung, nên lấy 5 V từ ngõ 5V_HOST của bo nguồn, qua cầu chì 1 A. Nối chung GND. Đo dòng thật trước khi chốt.\nHàn cầu A0, A1 để mỗi thanh một địa chỉ: trước 0x10 hàn cả hai; sau 0x11 chỉ hàn A1; phải 0x12 chỉ hàn A0; trái 0x13 để hở cả hai.\nDây dài hơn trước, nếu bus lỗi ở 400 kHz thì hạ xuống 100 kHz.",
    "wires": [
     {
      "color": [
@@ -2982,6 +3037,18 @@
       34,
       17.6
      ],
+     "to": "gam.line_hong[0]"
+    },
+    {
+     "color": [
+      "green"
+     ],
+     "d": 2,
+     "ends": [
+      "plug",
+      "plug"
+     ],
+     "from": "gam.line_hong[0]",
      "to": "gam.line[0]"
     },
     {
@@ -2993,13 +3060,8 @@
       "plug",
       "plug"
      ],
-     "from": [
-      "hop_phai.mach_f4",
-      17.7,
-      34,
-      17.6
-     ],
-     "to": "gam.line[1]"
+     "from": "gam.line[0]",
+     "to": "gam.line_hong[1]"
     },
     {
      "color": [
@@ -3010,13 +3072,8 @@
       "plug",
       "plug"
      ],
-     "from": [
-      "hop_phai.mach_f4",
-      17.7,
-      34,
-      17.6
-     ],
-     "to": "gam.line_doc"
+     "from": "gam.line_hong[1]",
+     "to": "gam.line[1]"
     }
    ]
   },
@@ -3026,8 +3083,14 @@
   },
   {
    "title": "Đậy hai tấm hông sau",
-   "note": "Bắt vòm bánh sau vào tấm hông, rồi bắt cả tấm vào cột bằng tám vít M5x8. Mép dưới khoét theo bánh nên không phải tháo bánh.\nMuốn sửa mạch chỉ cần tháo tấm này, nhớ rút pin trước. Lúc tháo tấm, đừng đẩy hay nhấc robot vì khung mềm đi theo chiều dọc.\nKiểm tra không dây nào chạm quạt Jetson, đai hay động cơ. Đừng dán che khe gió.",
+   "note": "Bắt hai thanh đỡ nắp pin vào mặt trong mỗi tấm hông: bốn vít M3x5 đầu chìm từ ngoài vào, bôi keo khóa ren. Đặt thử nắp pin vào cửa, nắp phải phẳng và hở đều quanh mép, rồi mới siết.\nBắt vòm bánh sau vào tấm hông, rồi bắt cả tấm vào cột bằng tám vít M5x8. Mép dưới khoét theo bánh nên không phải tháo bánh.\nMuốn sửa mạch chỉ cần tháo tấm này, nhớ rút pin trước. Lúc tháo tấm, đừng đẩy hay nhấc robot vì khung mềm đi theo chiều dọc.\nKiểm tra không dây nào chạm quạt Jetson, đai hay động cơ. Đừng dán che khe gió.",
    "moves": [
+    {
+     "add": "vo.thanh_phai",
+     "on": "vo.hong_sau",
+     "from": "-x",
+     "by": "screw"
+    },
     {
      "add": "vo.vom[1]",
      "on": "vo.hong_sau",
@@ -3037,6 +3100,12 @@
     {
      "add": "vo.hong_sau",
      "on": "khung.cot[0]",
+     "from": "+x",
+     "by": "screw"
+    },
+    {
+     "add": "vo.thanh_trai",
+     "on": "vo.hong_sau_trai",
      "from": "+x",
      "by": "screw"
     },
@@ -3055,6 +3124,54 @@
    ]
   },
   {
+   "title": "Lắp vỏ in",
+   "note": "Bốn loại chi tiết in PETG-CF, cạnh ngoài đã vát 45 độ. In úp mặt ngoài xuống bàn, không cần giá đỡ. Nắp nóc rộng 334 x 305 mm, gần kín bàn máy H2S, nên đừng thêm viền.\nVỏ chỉ để che: không nhấc, không kéo robot bằng vỏ.\nỐp mũi: lồng hốc vào đầu thanh dọc, bắt một vít M5x10 và đai ốc T từ dưới lên, qua lỗ lớn ở đáy.\nNẹp góc trước: mỗi bên ba vít M5x10 vào rãnh trước của cột, che mép đứng của tấm hông.\nVỏ sau: mỗi nửa năm vít M5x10, ba vào cột, hai vào thanh ngang. Lỗ tròn phải trùng công tắc nguồn. Muốn tới mạch từ phía sau thì tháo nửa bên đó.\nNắp nóc: bốn vít M3x8 vào ren đồng ở tai nẹp nóc. Góc khuyết ôm hộp nút dừng khẩn, không được chạm nút.\nSiết vừa tay để nhựa không nứt. Chạy thử tay càng thật chậm hết hành trình, xem có chạm ốp mũi không.",
+   "moves": [
+    {
+     "add": "vo.mui_phai",
+     "on": "khung.doc_day[0]",
+     "from": "-y",
+     "by": "screw"
+    },
+    {
+     "add": "vo.mui_trai",
+     "on": "khung.doc_day[1]",
+     "from": "-y",
+     "by": "screw"
+    },
+    {
+     "add": "vo.nep_goc_phai",
+     "on": "khung.cot[0]",
+     "from": "+x",
+     "by": "screw"
+    },
+    {
+     "add": "vo.nep_goc_trai",
+     "on": "khung.cot[2]",
+     "from": "-x",
+     "by": "screw"
+    },
+    {
+     "add": "vo.vo_sau_phai",
+     "on": "khung.cot[1]",
+     "from": "+y",
+     "by": "screw"
+    },
+    {
+     "add": "vo.vo_sau_trai",
+     "on": "khung.cot[3]",
+     "from": "+y",
+     "by": "screw"
+    },
+    {
+     "add": "vo.nap_noc",
+     "on": "khung.nep_sau",
+     "from": "+z",
+     "by": "screw"
+    }
+   ]
+  },
+  {
    "title": "Đóng hai pin 4S2P",
    "note": "Hai pin giống hệt nhau, mỗi pin 8 cell BAK INR21700-45D, khối bao không quá 94 x 52 x 78 mm kể cả mạch BMS.\nNếu chưa từng đóng pin, hãy đưa kích thước này cho cửa hàng đóng pin làm. Đây là việc dễ gây cháy.\nDùng 8 cell cùng lô, cùng tuổi, đo điện áp từng cell bằng nhau rồi mới ghép.\nHàn điểm bằng băng niken. Không hàn thiếc trực tiếp lên cell.\nDán giấy cách điện lên mọi đầu dương, dùng giá cell để các cell không chạm nhau.\nMạch BMS 4S loại Li-ion, có cân bằng, dòng liên tục từ 30 A cho pin bên phải.\nĐầu XT60 cái ở phía pin, nằm sát mặt ngoài. Dây cân bằng để ra cùng phía. Dán một dải vải để kéo pin ra.\nSạc ngoài robot bằng bộ sạc cân bằng 4S Li-ion tới 16,8 V, luôn có người trông.",
    "show": [
@@ -3064,7 +3181,7 @@
   },
   {
    "title": "Cho pin vào và đậy nắp cửa",
-   "note": "Tắt nút nguồn bên phải và công tắc Jetson bên trái. Kiểm tra pin không móp, không phồng, màng co không rách.\nĐẩy pin vào hộc qua cửa ở tấm hông, đầu XT60 quay ra ngoài. Pin phải trượt nhẹ, không cọ mép nhôm.\nCắm XT60, gập dây lên phía trên, không để dây kẹt giữa nắp và pin.\nDán xốp 3 mm vào gân nắp. Áp nắp vào cửa rồi vặn tay hai vít tai M4 vào đai ốc tán.\nRút pin làm ngược lại, không cần dụng cụ và không phải rút dây mạch nào.\nRút cả hai pin khi cất xe hoặc sạc.",
+   "note": "Tắt nút nguồn bên phải và công tắc Jetson bên trái. Kiểm tra pin không móp, không phồng, màng co không rách.\nĐẩy pin vào hộc qua cửa ở tấm hông, đầu XT60 quay ra ngoài. Pin phải trượt nhẹ, không cọ mép nhôm.\nCắm XT60, gập dây lên phía trên và đi phía trong thanh đỡ thép, không để dây kẹt giữa nắp, thanh đỡ và pin.\nDán xốp 3 mm vào gân nắp. Đặt nắp lọt vào cửa cho tì lên hai thanh đỡ, rồi siết nhẹ hai vít M3x5 bằng lục giác 2 mm. Không bôi keo khóa ren vào hai vít này. Đầu vít phải chìm hết, mặt nắp phẳng với tấm hông.\nRút pin làm ngược lại: tháo hai vít, móc lục giác vào khe gió để kéo nắp ra. Không phải rút dây mạch nào. Nên để một cây lục giác 2 mm theo robot.\nRút cả hai pin khi cất xe hoặc sạc.",
    "moves": [
     {
      "add": "hop_phai.pin",
@@ -3088,7 +3205,7 @@
      "from": "+x"
     },
     {
-     "add": "vo.vit_tai_phai",
+     "add": "vo.vit_nap_phai",
      "on": "vo.nap_pin_phai",
      "from": "+x",
      "by": "screw"
@@ -3115,7 +3232,7 @@
      "from": "-x"
     },
     {
-     "add": "vo.vit_tai_trai",
+     "add": "vo.vit_nap_trai",
      "on": "vo.nap_pin_trai",
      "from": "-x",
      "by": "screw"
@@ -3131,7 +3248,7 @@
   },
   {
    "title": "Đặt khóa an toàn trong phần mềm",
-   "note": "Càng: độ cao tính từ sàn tới giữa bề dày lá càng. Tay: 0 mm là thụt hết, 192 mm là thò hết.\nXoay: chỉ khi tay thò từ 132 mm (không tải: 122 mm) và càng cao từ 156,5 mm. Xoay ở x = 0.\nHạ càng dưới 45 mm: chỉ khi càng quay thẳng ra trước, khi đó tay thò bao nhiêu và xe ngang ở đâu cũng được.\nKhi càng quay vào khoang: cấm càng thấp dưới 131 mm. Chạy ngang chỉ khi tay thò từ 126 mm (có pallet: 132 mm).\nTrục ngang: giới hạn mềm 75 mm mỗi bên. Trục nâng: không vượt 297 mm.\nCất vào khoang: x = 55 hoặc -55, càng ở 156,5 mm (tầng 1) hoặc 296,5 mm (tầng 2), thụt tay về 27 mm, hạ 25 mm đặt pallet xuống đai, thò tay ra 140 mm. Hai độ cao này chỉ được sai khoảng 1,5 mm.\nKhi robot chạy nhanh: tay thụt hết, xe ngang ở giữa, càng quay ra trước và cao trên 45 mm. Lúc đó mũi càng vẫn nhô khoảng 62 mm trước vòm bánh, tính vào khoảng cách tránh vật cản.\nMecanum: hai trục bánh cách nhau 367 mm, tim bánh trái phải cách nhau 457 mm. Sửa hai số này trong mã điều khiển. Tay đang thò thì chạy chậm, dưới 0,3 m/s, và không leo gờ.\nChạy thử không tải, giữ tay ngoài vùng càng.",
+   "note": "Càng: độ cao tính từ sàn tới giữa bề dày lá càng. Tay: 0 mm là thụt hết, 192 mm là thò hết.\nXoay: từ -180 tới 180 độ, 0 là quay thẳng ra trước, vào khoang bằng chiều nào cũng được. Chỉ xoay khi tay thò từ 132 mm (không tải: 122 mm) và càng cao từ 156,5 mm, giống nhau cho cả hai chiều. Xoay ở x = 0. Giới hạn mềm 180 độ mỗi phía, cữ cứng ở khoảng 183 độ.\nVề gốc trục quay: công tắc chỉ bấm quanh 0 độ. Chưa bấm thì quay chậm một chiều, sau 370 độ hoặc khi chạm cữ mà vẫn chưa bấm thì quay ngược lại. Luôn lấy gốc ở cùng một mép của vấu. 180 và -180 độ là cùng một hướng nhưng dây quấn ngược nhau, nên phần mềm phải nhớ góc có dấu và không quay tiếp qua 180.\nHạ càng dưới 45 mm: chỉ khi càng quay thẳng ra trước, khi đó tay thò bao nhiêu và xe ngang ở đâu cũng được.\nKhi càng quay vào khoang: cấm càng thấp dưới 131 mm. Chạy ngang chỉ khi tay thò từ 126 mm (có pallet: 132 mm).\nTrục ngang: giới hạn mềm 75 mm mỗi bên. Trục nâng: không vượt 297 mm.\nCất vào khoang: x = 55 hoặc -55, càng ở 156,5 mm (tầng 1) hoặc 296,5 mm (tầng 2), thụt tay về 27 mm, hạ 25 mm đặt pallet xuống đai, thò tay ra 140 mm. Hai độ cao này chỉ được sai khoảng 1,5 mm.\nKhi robot chạy nhanh: tay thụt hết, xe ngang ở giữa, càng quay ra trước và cao trên 45 mm. Lúc đó mũi càng vẫn nhô khoảng 62 mm trước vòm bánh, tính vào khoảng cách tránh vật cản.\nMecanum: hai trục bánh cách nhau 367 mm, tim bánh trái phải cách nhau 457 mm. Sửa hai số này trong mã điều khiển. Tay đang thò thì chạy chậm, dưới 0,3 m/s, và không leo gờ.\nChạy thử không tải, giữ tay ngoài vùng càng.",
    "show": [
     "nang.la",
     "tay.nhom"

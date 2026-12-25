@@ -1,24 +1,15 @@
 {
  "title": "Khay phải, pin nảy 3 g",
- "format": "2.126",
+ "format": "4.156",
  "target": 2,
- "maxDeflection_mm": 3,
+ "maxDeflection": "3 mm",
  "body": "hop_phai.de",
- "dependsOn": [
-  "hop_phai.pin",
-  "hop_phai.mach_nguon",
-  "khung.cot[0]",
-  "khung.cot[1]"
- ],
  "partMaterial": "5052-H32",
- "partMade": {
-  "formedBy": "bend",
-  "mark": 3637985209,
-  "figuresMark": 933731968,
-  "yieldWhenRun": 193,
-  "others": "d1anxz6h2166136261:01e7y,021mu,0438j,0lk1z,0lx4i,0x1xg,17as2,1ba7m,28ipb,298fn,2goxd,32t38,3f5yt,4236z,45rx1,4jkxg,4mgcx,5nh61,7c1d4,7c97l,7iwz0,85t90,9dly4,9dr1v,9n9i4,9tu6z,a7llz,a9fwt,aux6b,axrmv,b1fog,bf10c,bmazg,bw8w9,c0nza,cek0e,cm0gs,d032v,dhgfk,dvidh,dz7d6,ebd0z,eber0,fbdts,fdta9,fdu5c j5lxt jkr77 0.15 316000 68.1 -15.5 214 10.8,ff9km,fmn5t,g6p13,hh42l yqouc c1bj9 1.3 883000 166.7 -28.8 160 -122,hjqh3,hs2ug,i26s2,iveck,iw3o2,j5vm2,jgm2l,jy82d,kp5mt,kv6ys,kvf50,lc8ja,lcdej,m7l5v,mfwqf umzro mtg0e 2.65 2140000 184.4 -41.7 140.6 -122,n536x,n5l9z,nayfb,o6xdn,oly6a,oozbh,os578,p6wkx,pa5w5,qgw7x,r8zyv,s1owl,sghoq,sk27b,spq63,szc9e,td667,txxp5,u9jyu,uq4ci,w9ddu,ww0yh,xlvf9,xpmtq,yjceu,yzn02,zhnak,zt1d8,zt7eo,zzwhl",
-  "touchedWhenRun": [1,1,1,1,1,1,0,0,0,0,0],
-  "ranOn": "d1anxz6h2166136261z 1592943607 724905594 [0,1,0] 2193070546 9"
+ "madeFor": {
+  "loads": "source=d1v62y4m2166136261;axis=z;parts=01e7y,7,0 021mu,9,0 0438j,1,0 0lk1z,1,0 0lx4i,3,0 0ovco,4,1 0x1xg,1,0 17as2,3,2 1ba7m,4,0 28ipb,1,0 298fn,1,0 2goxd,1,0 32t38,4,0 3nxl1,4,2 4236z,2,0 45rx1,1,0 4mgcx,2,0 5nh61,4,0 5rm1c,1,0 7c1d4,22,0 7c97l,1,0 7f4x8,1,0 7iwz0,2,0 85t90,2,0 9dly4,1,0 9dr1v,2,0 9n9i4,4,0 9tu6z,2,1 a7llz,2,1 a9fwt,4,0 aux6b,1,0 axrmv,1,0 b1fog,1,0 bf10c,1,0 bmazg,1,0 bw8w9,7,0 c0nza,1,0 cm0gs,2,1 d032v,4,0 dhgfk,2,0 dvidh,1,0 dz7d6,4,0 ebd0z,1,0 eber0,1,0 fbdts,1,0 fdta9,10,1 fdu5c,2,2 ff9km,1,0 fmn5t,1,0 g6p13,1,0 hh42l,2,1 hjqh3,10,0 hs2ug,1,0 i26s2,20,0 iveck,4,0 iw3o2,4,0 j5vm2,1,0 jgm2l,4,2 jy82d,12,4 kaofq,1,0 kbst6,2,0 kp5mt,1,0 kv6ys,4,0 kvf50,1,0 lc8ja,1,0 lcdej,2,0 m7l5v,1,0 mfwqf,16,6 n536x,10,0 n5l9z,1,0 nayfb,2,1 o6xdn,1,0 oly6a,8,0 oozbh,1,0 os578,4,0 p6wkx,4,0 pa5w5,1,0 qgw7x,1,0 qh42z,2,0 r8zyv,40,3 rdfa3,2,0 s1owl,4,0 sk27b,1,1 spq63,1,1 szc9e,1,0 td667,1,0 txxp5,5,0 u9jyu,4,0 uq4ci,4,0 uxr4d,2,0 w9ddu,1,0 ww0yh,2,0 xlvf9,1,0 xpmtq,1,0 yjceu,2,0 yzn02,4,4 zhnak,1,0 zt17e,1,0 zt1d8,1,0 zt7eo,1,0 zzwhl,2,0;0ovco:contact=-135,135,-83,-77 118,311,206.8,212.8 0,67,65,67;17as2:contact=-135,135,-123,-75,-83,-35 118,311,203.5,203.5,225.5,225.5 0,67,2,2,21,21;3nxl1:contact=-135,135,-110,-110,-50,-50 118,311,118,203.3,118,229.8 0,67,65,65,67,67;9tu6z:contact=-135,135,-128,-32 118,311,118,216.3 0,67,61.5,67;a7llz:contact=-135,135,-124,-36 118,311,133.3,186.3 0,67,58.5,61.5;cm0gs:contact=-135,135,-130.4,-29.6 118,311,118,202.9 0,67,2,67;fdta9:contact=-135,135,-135,-113 118,311,229,256 0,67,0,11.5;fdu5c:contact=-135,135,-111,-28,-3,80 118,311,118.5,226.5,201.5,309.5 0,67,2,2,19.6,19.6;hh42l:contact=-135,135,-127,-33 118,311,121,199 0,67,6.5,66.7;jgm2l:contact=-135,135,102.5,102.5,127.5,127.5 118,311,118,239.5,124.5,264.5 0,67,0,0,53,53;jy82d:contact=-135,135,-135,-135,135,135,-135,-135,135,135 118,311,118,118,257,257,137,137,277,277 0,67,28,28,28,28,48,48,48,48;mfwqf:contact=-135,135,-135,-135,-135,135,135,135,-135,-135,-135,135,135,135 118,311,118,118,118,118,237,237,118,118,257,257,311,311 0,67,0,0,0,0,48,48,48,48,48,48,67,67;nayfb:contact=-135,135,-82,-60 118,311,177,193 0,67,58.5,66.7;r8zyv:contact=-135,135,99.5,123.5,123.5,106.5,130.5,130.5 118,311,120.5,236.5,260.5,127.5,243.5,267.5 0,67,0,0,0,0,0,0;sk27b:contact=-135,135,-135,135 118,311,118,311 0,67,67,67;spq63:contact=-135,135,111,135 118,311,203.5,226.5 0,67,12.5,35.5;yzn02:contact=-135,135,-1.5,-1.5,55,82.5,53.5,53.5,95,122.5 118,311,132.5,204.5,205,247.5,187.5,245,259.5,287.5 0,67,2,2,2,2,19.6,19.6,19.6,19.6;mfwqf:material=6063-T5;01e7y:all=exl2o1/2j9jjl;021mu:all=uqo8i4/8tqfkz;0438j:all=161knyq/i4qfha;0lk1z:all=l8mlbs/g71nku;0lx4i:all=1z0p4xq/1rxpwdv;0ovco:all=5kxqg3/ub9hbv;0x1xg:all=1vv66wf/rgdo4g;17as2:all=b7ei34/eqqx6;1ba7m:all=caz14f/1etf8rs;28ipb:all=1xr4jyd/13cgzyu;298fn:all=dow87b/144kvje;2goxd:all=pwq33s/12n3a8l;32t38:all=j87aoo/b2g9tl;3nxl1:all=j2c8ch/1qlp45y;4236z:all=17jpn40/1t310zq;45rx1:all=131y2my/1gffovl;4mgcx:all=1ibv0mb/1qjtpyz;5nh61:all=rzdt5x/1rozd1h;5rm1c:all=jxdh8h/dkpj9y;7c1d4:all=1hjj9kq/ivuvru;7c97l:all=1kcph9v/1o7668k;7f4x8:all=ebgaam/1bdzh0f;7iwz0:all=1fj6ra3/qpexs8;85t90:all=m2t8yu/afg6r5;9dly4:all=1ui7wqj/9fu74b;9dr1v:all=104yx9s/rpt0zp;9n9i4:all=1i43yiq/mw4iw2;9tu6z:all=m0wet4/dbsf29;a7llz:all=hlcvul/1g7ndme;a9fwt:all=201u29/x9x1zf;aux6b:all=3pprlb/1vxliob;axrmv:all=1m4j73d/1jgk20y;b1fog:all=hezcqf/64b1rt;bf10c:all=yv7c5q/q2kqom;bmazg:all=1khx0ah/1ynsnm5;bw8w9:all=ag6pgz/15kv11y;c0nza:all=1u0equ/11o8r1a;cm0gs:all=pgvdht/86wxlm;d032v:all=1v14kdc/lnqwgh;dhgfk:all=11vdgdz/x1j652;dvidh:all=166hf0h/iede2m;dz7d6:all=tucjb4/19q00kr;ebd0z:all=1xllamq/17mkx9i;eber0:all=1wj5lha/1idbtnv;fbdts:all=vxbej2/1j1rxxt;fdta9:all=rtsw6g/1ycr0z3;fdu5c:all=1v8dqfg/2bffpu;ff9km:all=aaczcg/1hwrrzy;fmn5t:all=1662d6y/pmq3w8;g6p13:all=15mifvn/1islozm;hh42l:all=op5b9v/7sdf80;hjqh3:all=1qi2hpi/1i4rn3e;hs2ug:all=1aytviz/1qrqa4u;i26s2:all=1s2gagz/1g90ldk;iveck:all=1k0rha0/1ejw4r0;iw3o2:all=1jujw6n/1ooow6j;j5vm2:all=e2dbzx/10yx2f9;jgm2l:all=13swddz/1xy1dk5;jy82d:all=1hgd59j/1srcxy6;kaofq:all=17gg1xr/l0iasv;kbst6:all=1g2nqlh/1qg8nk4;kp5mt:all=1mqo4js/1cd21me;kv6ys:all=17basn9/15itc7a;kvf50:all=1i585v6/8zci45;lc8ja:all=1368nzc/m1gy31;lcdej:all=o9afnu/109thga;m7l5v:all=b6n0xq/5kx55i;mfwqf:all=g1anw7/z0ep99;n536x:all=1vw4z02/1vex1a7;n5l9z:all=9xelo1/13g8q77;nayfb:all=9n3e1v/xeyxn9;o6xdn:all=13hoot2/fx63mo;oly6a:all=8etg9z/ychj9d;oozbh:all=10tz0a8/11cbrkj;os578:all=h78qlw/sbkwg5;p6wkx:all=tg7owh/t382fu;pa5w5:all=p3xgl2/1nvnaso;qgw7x:all=zve9vw/1pqs3uw;qh42z:all=3it1vp/1hg1qdx;r8zyv:all=1m6rxl3/gplet1;rdfa3:all=1h7e3qs/1s1wvyg;s1owl:all=zv13md/1k6csz1;sk27b:all=xvgudb/ptcpe8;spq63:all=wft52u/bwafx5;szc9e:all=eisqie/1gzlt4t;td667:all=11a344z/1eyv4hj;txxp5:all=4bg29j/1fzyswu;u9jyu:all=c52vmp/15z6h6e;uq4ci:all=8efe14/owe1qn;uxr4d:all=14nl0rh/n1521x;w9ddu:all=1tj3d1n/lv358g;ww0yh:all=1jb9t2a/mypaty;xlvf9:all=18ivigy/w66qlg;xpmtq:all=6m63he/1v1irf2;yjceu:all=16gguj0/s99l6i;yzn02:all=m2yhv1/qaa70x;zhnak:all=iswsvt/1usfrj5;zt17e:all=sz41ew/suxtel;zt1d8:all=1sd7t4o/xfq1wr;zt7eo:all=rk08i6/1l1astg;zzwhl:all=d5fxxx/g8b8zg;#=tghqy2",
+  "touches": "0=1;0:mfwqf=1;1=1;1:mfwqf=1;2=1;2:mfwqf=1;3=1;3:mfwqf=1;4=1;4:mfwqf=1;5=1;5:mfwqf=1;6=1;6:cm0gs=1;7=1;7:cm0gs=1;8=1;8:cm0gs=1;9=1;9:cm0gs=1;10=1;10:yzn02=1",
+  "strength": "formed=bend;settings=1o5yncp;layers=;figures=933731968;yield=193",
+  "answer": "source=d1v62y4m2166136261;axis=z;solid=1592943607;strength=724905594;up=[0,1,0];asked=2193070546;seconds=5"
  },
  "partBox": [
   [-135,118,0],
@@ -33,8 +24,8 @@
     "tam flat [-1,0,0] from [-135,118,0] to [-135,311,67] 0t7z-bt4j-96-ix3k-@d5ki"
    ],
    "between": {
-    "y": [134,146],
-    "z": [52,64]
+    "y": ["134 mm","146 mm"],
+    "z": ["52 mm","64 mm"]
    }
   },
   {
@@ -43,8 +34,8 @@
     "tam flat [-1,0,0] from [-135,118,0] to [-135,311,67] 0t7z-bt4j-96-ix3k-@d5ki"
    ],
    "between": {
-    "y": [204,216],
-    "z": [52,64]
+    "y": ["204 mm","216 mm"],
+    "z": ["52 mm","64 mm"]
    }
   },
   {
@@ -53,8 +44,8 @@
     "tam flat [-1,0,0] from [-135,118,0] to [-135,311,67] 0t7z-bt4j-96-ix3k-@d5ki"
    ],
    "between": {
-    "y": [284,296],
-    "z": [52,64]
+    "y": ["284 mm","296 mm"],
+    "z": ["52 mm","64 mm"]
    }
   },
   {
@@ -63,8 +54,8 @@
     "tam flat [1,0,0] from [135,118,0] to [135,311,67] 0t7z-pm0m-89-m696-zcwm-@7pkb"
    ],
    "between": {
-    "y": [134,146],
-    "z": [52,64]
+    "y": ["134 mm","146 mm"],
+    "z": ["52 mm","64 mm"]
    }
   },
   {
@@ -73,8 +64,8 @@
     "tam flat [1,0,0] from [135,118,0] to [135,311,67] 0t7z-pm0m-89-m696-zcwm-@7pkb"
    ],
    "between": {
-    "y": [204,216],
-    "z": [52,64]
+    "y": ["204 mm","216 mm"],
+    "z": ["52 mm","64 mm"]
    }
   },
   {
@@ -83,8 +74,8 @@
     "tam flat [1,0,0] from [135,118,0] to [135,311,67] 0t7z-pm0m-89-m696-zcwm-@7pkb"
    ],
    "between": {
-    "y": [284,296],
-    "z": [52,64]
+    "y": ["284 mm","296 mm"],
+    "z": ["52 mm","64 mm"]
    }
   }
  ],
@@ -94,8 +85,8 @@
    "faces": [
     "tam flat [0,0,1] from [-133,118,2] to [133,311,2] 0t7z-lpm3-94-@o76a"
    ],
-   "spot": [-117.42,134.27,2],
-   "newtons": [0,-5.5,-6.4],
+   "spot": ["-117.42 mm","134.27 mm","2 mm"],
+   "force": [0,"-5.5 N","-6.4 N"],
    "supports": false
   },
   {
@@ -103,8 +94,8 @@
    "faces": [
     "tam flat [0,0,1] from [-133,118,2] to [133,311,2] 0t7z-lpm3-94-@o76a"
    ],
-   "spot": [-45.42,134.27,2],
-   "newtons": [0,-5.5,-6.4],
+   "spot": ["-45.42 mm","134.27 mm","2 mm"],
+   "force": [0,"-5.5 N","-6.4 N"],
    "supports": false
   },
   {
@@ -112,8 +103,8 @@
    "faces": [
     "tam flat [0,0,1] from [-133,118,2] to [133,311,2] 0t7z-lpm3-94-@o76a"
    ],
-   "spot": [-114.58,182.27,2],
-   "newtons": [0,-5.5,6.4],
+   "spot": ["-114.58 mm","182.27 mm","2 mm"],
+   "force": [0,"-5.5 N","6.4 N"],
    "supports": false
   },
   {
@@ -121,8 +112,8 @@
    "faces": [
     "tam flat [0,0,1] from [-133,118,2] to [133,311,2] 0t7z-lpm3-94-@o76a"
    ],
-   "spot": [-45.42,185.73,2],
-   "newtons": [0,-5.5,6.4],
+   "spot": ["-45.42 mm","185.73 mm","2 mm"],
+   "force": [0,"-5.5 N","6.4 N"],
    "supports": false
   },
   {
@@ -130,8 +121,8 @@
    "faces": [
     "tam flat [0,0,1] from [-133,118,2] to [133,311,2] 0t7z-lpm3-94-@o76a"
    ],
-   "spot": [0,240,2],
-   "newtons": [0,0,-49]
+   "spot": [0,"240 mm","2 mm"],
+   "force": [0,0,"-49 N"]
   }
  ]
 }

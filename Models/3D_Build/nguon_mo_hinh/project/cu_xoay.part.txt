@@ -1,0 +1,11 @@
+partdown 2
+part "Cữ trôi trục quay" {
+  material "Acetal" (density: 0.00141 g/mm3)
+  color "#e9e6dc"
+  made by machine
+
+  // Vành chữ C nằm lỏng trong hốc của puly vành. Vấu moay ơ đẩy nó đi vòng tới khi nó tựa vào vấu cố định, nên trụ quay được 183 độ mỗi chiều rồi mới chạm cữ
+  sketch v on xy(0.2) { c = circle(r: 25.4) - circle(r: 21.9) - polygon([[-4.001, 0], [-4.787, 30], [30, 30], [30, -30], [-4.787, -30]]) }
+  than = extrude(v, 9.7)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

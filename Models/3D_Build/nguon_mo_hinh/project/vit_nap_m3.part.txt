@@ -1,0 +1,14 @@
+partdown 2
+part "Vít nắp pin M3" {
+  material "304 stainless"
+  color "#b4bac0"
+  bought
+  designation "Vít M3x5 đầu chìm lục giác 2 mm"
+  mass 0.4 g
+  // z = 0 là mặt đầu vít, phẳng với mặt nắp. Thân vẽ bằng đường kính lõi ren
+  sketch d on xz { r = polygon([[0, 0], [3, 0], [1.2, -1.8], [1.2, -5], [0, -5]]) }
+  than = revolve(d, axis: y)
+  sketch l on xy { r = ngon(6, across: 2) }
+  lo_luc_giac = cut(l, depth: 1.1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

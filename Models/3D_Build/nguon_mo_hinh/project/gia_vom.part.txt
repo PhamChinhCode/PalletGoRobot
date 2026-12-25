@@ -10,5 +10,8 @@ part "Giá vòm bánh trước" {
   lo_doc = hole(than.top.near([178, 0, 87]), at: [[180, -18], [180, 18]], d: 5.4)
   sketch lv on yz(190) { r = repeat(circle(d: 5.4), at: [[-16, 117.5], [16, 117.5]]) }
   lo_vom = cut(lv, depth: 6, both: true)
+  // Vát 45 độ hai góc trên cho khỏi nhọn
+  sketch vg on yz(195) { r = polygon([[-29, 119], [-29, 129], [-19, 129]]) + polygon([[29, 119], [29, 129], [19, 129]]) }
+  vat_goc = cut(vg, depth: 6)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

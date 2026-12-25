@@ -17,6 +17,15 @@ part "Nẹp nóc phải, đế nút dừng" {
   lo_giua = hole(nua_tren.top, at: [0, -30], d: 5.4)
   // Lỗ ép ren đồng M3 giữ hộp nút dừng
   lo_nut = hole(nua_tren.top, at: [[-26, 248], [6, 236]], d: 4, depth: 7)
+  // Hai tai đỡ nắp nóc, lỗ ép ren đồng M3
+  sketch tn on xy(7) { r = rect(18, 18, center: [-18, 15]) + rect(18, 18, center: [-18, 200]) }
+  tai = extrude(tn, 11)
+  lo_tai = hole(nua_tren.top, at: [[-19, 15], [-19, 200]], d: 4, depth: 7)
+  // Vát 45 độ mép ngoài và đầu trước cho khỏi sắc
+  sketch vn on xz { r = polygon([[11, 19], [16, 19], [16, 14]]) }
+  vat_ngoai = cut(vn, depth: 700, both: true)
+  sketch vt on yz { r = polygon([[-42, 13], [-42, 19], [-36, 19]]) }
+  vat_truoc = cut(vt, depth: 60, both: true)
   // Mặt đặt xuống bàn in
   frame print_bed = place(nua_tren.top, at: [0, 0])
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])

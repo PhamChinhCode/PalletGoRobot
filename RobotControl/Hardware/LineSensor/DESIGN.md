@@ -8,23 +8,24 @@ Mạch 144 × 30 mm, 2 lớp, vi điều khiển STM32F103C8T6 nằm chung. Châ
 | Một mắt | Quang trở GL5516 xuống GND, trở kéo 2.2k lên 3V3 analog, tụ lọc 100 nF. Nền trắng → ADC thấp, vạch đen → ADC cao |
 | LED | 9 LED trắng 3528 ở mặt dưới, mỗi LED một trở 330 Ω từ 5 V (khoảng 6 mA), sáng thường trực |
 | Nguồn | 5 V vào → AMS1117-3.3 → 3V3; 3V3 analog lọc qua ferrite |
-| Giao tiếp | I2C 400 kHz, 2 cổng XH-4P nối song song để móc tiếp 3 thanh |
+| Giao tiếp | I2C 400 kHz, 2 cổng XH-4P nối song song để móc tiếp 4 thanh |
 
 ## Dây nối
 Thứ tự chân J1/J2: **1 GND, 2 +5V, 3 SDA, 4 SCL**.
 
-**Chú ý:** cổng I2C2 của bo F4 cùng thứ tự chân nhưng chân 2 là **3V3**. Cắm thẳng thì LED và vi điều khiển thiếu áp, mạch không chạy đúng. Dây từ bo F4 lấy GND, SDA, SCL ở cổng I2C2, còn +5V lấy ở chân 2 của một cổng GPIO (`+5V_IO`). Ba thanh tiêu thụ ước tính khoảng 0,3 A, còn cầu chì `+5V_IO` là 0,5 A dùng chung, nên đừng cắm thêm tải lớn vào nhóm cổng đó.
+**Chú ý:** cổng I2C2 của bo F4 cùng thứ tự chân nhưng chân 2 là **3V3**. Cắm thẳng thì LED và vi điều khiển thiếu áp, mạch không chạy đúng. Dây từ bo F4 lấy GND, SDA, SCL ở cổng I2C2, còn +5V lấy từ ngõ 5V_HOST của bo nguồn, qua cầu chì 1 A. Bốn thanh tiêu thụ ước tính khoảng 0,4 A, quá sát cầu chì `+5V_IO` 0,5 A dùng chung của bo F4. Khi thử một, hai thanh thì lấy tạm ở chân 2 của một cổng GPIO (`+5V_IO`) được.
 
 Mạch này không có trở kéo lên I2C vì bo F4 đã có 4.7k.
 
 ## Địa chỉ I2C
 Hàn cầu JP1 (A0), JP2 (A1) là mức 0.
 
-| Địa chỉ | A0 | A1 |
-|---|---|---|
-| 0x10 | hàn | hàn |
-| 0x11 | hở | hàn |
-| 0x12 | hàn | hở |
+| Địa chỉ | A0 | A1 | Vị trí |
+|---|---|---|---|
+| 0x10 | hàn | hàn | trước |
+| 0x11 | hở | hàn | sau |
+| 0x12 | hàn | hở | phải |
+| 0x13 | hở | hở | trái |
 
 ## Hàn và hiệu chuẩn
 1. Hàn mặt trên trước: U2, U1, trở và tụ, thạch anh, nút, cổng XH.

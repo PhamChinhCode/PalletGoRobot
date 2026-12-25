@@ -1,0 +1,25 @@
+partdown 2
+part "Ốp mũi" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#5f646b"
+  made by print(walls: 6, infill: 100)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+  // Bên phải, bên trái là bản đối xứng. x, y, z theo robot; khối đặc che đầu thanh dọc và mặt trước động cơ, hai góc đứng vát 45 độ
+  // Mặt trên thấp hơn mặt thanh dọc để tay thò ra vẫn lướt qua phía trên
+  sketch v on xy(22) { r = polygon([[141, -174], [141, -199], [151, -209], [181.6, -209], [191.6, -199], [191.6, -187], [187.5, -187], [187.5, -174]]) }
+  than = extrude(v, 62)
+  // Mép trên và mép dưới phía trước vát 45 độ
+  sketch vm on yz { r = polygon([[-210, 73], [-210, 85], [-198, 85]]) + polygon([[-210, 33], [-210, 21], [-198, 21]]) }
+  vat_mep = cut(vm, depth: 420, both: true)
+  // Hốc ôm đầu thanh dọc đáy
+  sketch h on yz(200) { r = rect(30, 40, center: [-179.3, 84.7]) }
+  hoc = cut(h, depth: 30.3)
+  // Lưỡi bắt một vít M5 vào rãnh dưới thanh dọc; lỗ lớn từ đáy lên để đưa vít và lục giác vào
+  sketch l on xy(60.7) { r = rect(18, 16, center: [180, -180]) }
+  luoi = extrude(l, 4)
+  lo_vit = hole(luoi.top, at: [180, -178.5], d: 5.4)
+  sketch dv on xy(60.7) { r = circle(d: 11, center: [180, -178.5]) }
+  duong_vit = cut(dv, depth: 45)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

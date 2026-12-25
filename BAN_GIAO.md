@@ -1,11 +1,11 @@
-# Bàn giao dự án PalletGo (cập nhật 2026-12-25)
+# Bàn giao dự án PalletGo (cập nhật 2026-12-26)
 
 Đọc file này trước khi làm tiếp trên máy khác. Claude mở phiên mới cũng nên đọc đầu tiên.
 
 ## Mô hình robot
 - Mô hình nằm trên Claude 3D Builds, lưu trong tài khoản Claude: https://claude.ai/artifact/VHZgrucPxoAN9SBEJ57ETW (riêng tư, phải đăng nhập đúng tài khoản). Slug: `e50fed52-0714-431c-884e-30b24b8e10e5`.
-- Bản sao đầy đủ nguồn: `Models/3D_Build/nguon_mo_hinh/project` (183 file, khớp trang ngày 2026-12-25). Nếu khác nhau thì **bản trên trang là bản đúng**.
-- `nguon_mo_hinh/script_sinh`: script Python đã dùng để sinh mô hình, chỉ để tham khảo; **chưa có nắp pin phẳng, trụ quay ±180°, bốn thanh dò line và vỏ in, chạy lại sẽ ghi đè các phần này**; đường dẫn bên trong là của máy cũ. Thứ tự chạy sau khi đổi hình học: `mk8.sh`, `tabs8.sh`, `tab_tip8.py`, `mk8.sh` lần nữa.
+- Bản sao đầy đủ nguồn: `Models/3D_Build/nguon_mo_hinh/project` (182 file, khớp trang ngày 2026-12-26). Nếu khác nhau thì **bản trên trang là bản đúng**.
+- `nguon_mo_hinh/script_sinh`: script Python đã dùng để sinh mô hình, chỉ để tham khảo; **chưa có nắp pin phẳng, trụ quay ±180°, bốn thanh dò line, vỏ in và tấm đế trụ mới, chạy lại sẽ ghi đè các phần này**; đường dẫn bên trong là của máy cũ. Thứ tự chạy sau khi đổi hình học: `mk8.sh`, `tabs8.sh`, `tab_tip8.py`, `mk8.sh` lần nữa.
 
 ## Yêu cầu đã chốt
 - Mỗi cạnh 45–60 cm khi thu gọn, được vươn ra ngoài khi hoạt động; bánh mecanum và động cơ cũ, thêm động cơ bước.
@@ -19,7 +19,7 @@
 - Kích thước thu gọn 508×493 mm (551 tính cả càng), nặng khoảng 17,4 kg.
 - Pin: hai khối 4S2P BAK INR21700-45D, mỗi hộp bên hông một khối, thân tối đa 94×52×78 mm kể cả BMS, rút ngang qua cửa hông. Khối phải nuôi động cơ và bo, khối trái nuôi Jetson. **Không nối song song.**
 - Nắp cửa pin phẳng với tấm hông, tì lên hai thanh đỡ thép ở mặt trong, giữ bằng hai vít M3 đầu chìm (cần lục giác 2 mm để thay pin).
-- Trụ càng quay từ -180 tới 180°, vào khoang bằng cả hai chiều. Đai 260 mm ăn răng quanh puly vành 107 răng, cữ cứng ở khoảng 183°, công tắc gốc loại con lăn ở 0°.
+- Trụ càng quay từ -180 tới 180°, vào khoang bằng cả hai chiều. Đai 260 mm ăn răng quanh puly vành 107 răng, cữ cứng ở khoảng 183°, công tắc gốc loại con lăn ở 0°: công tắc nằm úp dưới tấm đế trụ, quay cùng trụ; vấu in đứng yên trên nhôm tay trái.
 - Bốn động cơ băng tải GA25 nối thẳng trục sau, sát đuôi xe.
 - Va chạm, dây điện và 30 phép thử độ bền đạt **trên máy tính**. Chưa có gì được lắp thật.
 - Bộ trục bánh thử: `Models/3D_Build/V0.1/bo_truc_banh_thu`, xem `HUONG_DAN.md`.
@@ -36,7 +36,7 @@
 2. Xem số vòng/phút trên nhãn JGA37-520 (nên dùng loại 107–178 vòng/phút, mô-men định mức từ 5 kg·cm).
 3. Đo cell và BMS thật trước khi chốt khối pin, đo dòng để chọn cầu chì, theo dõi nhiệt trong hộp.
 4. Thử vòng dây quanh chân trụ bằng sợi dây thật: mỗi phía cần dư khoảng 290 mm (ước tính), thử cả ở 180 và -180° khi tay thụt về 27 mm. Dây chưa có trong mô hình.
-5. Đo chiều cao công tắc con lăn thật trước khi gia công gá.
+5. Đo công tắc con lăn thật (mô hình vẽ thân 20×6×10, đỉnh con lăn khi ấn 16,9 mm) trước khi in vấu và gia công tấm đế trụ. Đầu vít bắt động cơ dưới tấm đế không cao quá 2,2 mm kể cả long đen.
 6. Đo dòng bốn thanh dò line (ước tính 0,4 A) và thử lấy 5 V từ ngõ 5V_HOST của bo nguồn; nhánh `+5V_IO` của bo F4 chỉ có cầu chì 0,5 A dùng chung.
 7. Nhờ người có chuyên môn xem lại phần pin và cơ khí trước khi gia công.
 

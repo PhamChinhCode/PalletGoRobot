@@ -298,8 +298,8 @@
   },
   {
    "name": "Vít M3x6 đầu chìm",
-   "note": "Tấm treo vào mặt động cơ GA25, đuôi gá công tắc trục quay",
-   "count": 9
+   "note": "Tấm treo vào mặt động cơ GA25",
+   "count": 8
   },
   {
    "name": "Vít hãm M3x3",
@@ -315,8 +315,8 @@
    "count": 1
   },
   {
-   "name": "Vít M2x8 đầu nấm",
-   "note": "Bắt công tắc gốc trục quay vào gá",
+   "name": "Vít M2x10 đầu nấm",
+   "note": "Bắt công tắc gốc trục quay vào mặt dưới tấm đế trụ",
    "count": 2
   },
   {
@@ -1604,10 +1604,10 @@
   },
   {
    "title": "Lắp động cơ quay cạnh động cơ nâng",
-   "note": "Động cơ quay cũng đứng trên tấm đế trụ, trục xuống dưới, nên quay cùng trụ và không còn gì treo dưới tay.\nTrước hết bắt vấu bấm công tắc gốc (in 3D, ép sẵn hai ốc cấy M3) dưới góc trái tấm đế bằng hai vít M3x10 đầu chìm từ trên xuống, vì động cơ sẽ che hai lỗ này.\nBắt bốn cột đồng M3x10 vào mặt động cơ thân 28 mm, trục dài 24 mm. Đặt lên tấm đế, bốn vít M3x10 đầu nấm từ dưới lên qua lỗ dài, chưa siết.\nTừ dưới, lồng puly 20 răng không vai (cao 7,4 mm) vào trục, hở mặt dưới tấm đế 0,6 mm rồi siết vít hãm.",
+   "note": "Động cơ quay cũng đứng trên tấm đế trụ, trục xuống dưới, nên quay cùng trụ và không còn gì treo dưới tay.\nLật tấm đế lại, bắt công tắc con lăn đã hàn dây vào hai lỗ ren M2 ở mặt dưới bằng hai vít M2x10 và keo khóa ren, con lăn hướng ra ngoài. Luồn dây lên qua cửa giữa tấm.\nBắt ba cột đồng M3x10 vào mặt động cơ thân 28 mm, trục dài 24 mm, bỏ trống góc nằm trên công tắc. Đặt lên tấm đế, ba vít M3x10 đầu nấm có long đen từ dưới lên qua lỗ dài, chưa siết. Đầu vít cộng long đen không cao quá 2,2 mm, nếu không sẽ quệt vấu trên tay.\nTừ dưới, lồng puly 20 răng không vai (cao 7,4 mm) vào trục, hở mặt dưới tấm đế 0,6 mm rồi siết vít hãm.",
    "moves": [
     {
-     "add": "tru.vau_goc",
+     "add": "tru.cong_tac_quay",
      "on": "tru.de",
      "from": "-z",
      "by": "screw"
@@ -1633,8 +1633,14 @@
   },
   {
    "title": "Đặt trụ lên ổ xoay",
-   "note": "Lồng đai kín 260 mm quanh vành răng của puly trên tay. Puly này đứng yên, đai không kẹp vào đâu cả: chỉ ăn răng, nhờ vậy trụ quay được trọn vòng.\nHạ tấm đế cùng trụ xuống moay ơ, cho puly động cơ lọt vào vòng đai, rồi siết bốn vít M4x12 đầu chìm từ trên.\nKéo động cơ quay ra ngoài khoảng 0,3 mm cho đai căng rồi siết bốn vít. Đai chùng sẽ nhảy răng và mất vị trí.\nBắt gá công tắc gốc lên nhôm trái bằng vít M3 đầu chìm và đai ốc T (M3x8 phía trước, M3x6 ở đuôi mỏng), công tắc con lăn bằng hai vít M2x8. Trượt gá dọc rãnh tới khi vấu bấm kêu tách lúc càng quay thẳng ra trước.\nThử xoay tay từ 0 tới 180 độ về cả hai phía: puly nhỏ và đai phải lướt trên nhôm tay, hở khoảng 1 mm, con lăn phải trèo qua vấu êm từ cả hai phía.",
+   "note": "Bắt vấu công tắc gốc (in 3D) lên nhôm trái bằng một vít M3x8 đầu nấm và đai ốc T, gờ dưới lọt vào rãnh nhôm để vấu không xoay. Chưa siết chặt.\nLồng đai kín 260 mm quanh vành răng của puly trên tay. Puly này đứng yên, đai không kẹp vào đâu cả: chỉ ăn răng, nhờ vậy trụ quay được trọn vòng.\nHạ tấm đế cùng trụ xuống moay ơ, cho puly động cơ lọt vào vòng đai, rồi siết bốn vít M4x12 đầu chìm từ trên.\nKéo động cơ quay ra ngoài khoảng 0,3 mm cho đai căng rồi siết bốn vít. Đai chùng sẽ nhảy răng và mất vị trí.\nQuay càng thẳng ra trước, trượt vấu dọc rãnh tới khi công tắc kêu tách rồi siết. Vít nằm sau mép tấm đế nên vặn được từ trên.\nThử xoay tay từ 0 tới 180 độ về cả hai phía: puly nhỏ và đai phải lướt trên nhôm tay, hở khoảng 1 mm, con lăn phải trèo qua vấu êm từ cả hai phía.",
    "moves": [
+    {
+     "add": "tay.vau_goc",
+     "on": "tay.nhom[1]",
+     "from": "-x",
+     "by": "screw"
+    },
     {
      "add": "tru.dai_quay",
      "on": "tay.mam",
@@ -1644,18 +1650,6 @@
      "add": "tru.de",
      "on": "tru.moay_o",
      "from": "+z",
-     "by": "screw"
-    },
-    {
-     "add": "tay.ga_cong_tac",
-     "on": "tay.nhom[1]",
-     "from": "-x",
-     "by": "screw"
-    },
-    {
-     "add": "tay.cong_tac",
-     "on": "tay.ga_cong_tac",
-     "from": "-x",
      "by": "screw"
     }
    ]
@@ -2978,7 +2972,7 @@
       -34,
       17.6
      ],
-     "to": "tay.cong_tac"
+     "to": "tru.cong_tac_quay"
     },
     {
      "color": [

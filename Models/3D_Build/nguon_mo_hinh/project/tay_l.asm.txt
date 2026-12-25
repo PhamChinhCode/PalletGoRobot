@@ -44,11 +44,8 @@ assembly "Tay chữ L trượt" {
   frame cho_dai = place(origin: [0, 0, 67.6], z: [0, 0, 1], x: [1, 0, 0])
   joint bat_dai = fixed(cho_dai, dai.o, same_way: true)
 
-  // Công tắc gốc trục quay: vấu dưới tấm đế trụ đè con lăn ở 0 độ, đi qua được từ cả hai phía
-  use ga_cong_tac = part("ga_cong_tac_quay.part")
-  frame cho_ga_cong_tac = place(origin: [0, 0, 87], z: [0, 0, 1], x: [1, 0, 0])
-  joint bat_ga_cong_tac = fixed(cho_ga_cong_tac, ga_cong_tac.o, same_way: true)
-  use cong_tac = part("cong_tac_lan.part")
-  frame cho_cong_tac = place(origin: [-96.64, 27.78, 93], z: [0.93606, -0.35184, 0], x: [0.35184, 0.93606, 0])
-  joint bat_cong_tac = fixed(cho_cong_tac, cong_tac.o, same_way: true)
+  // Vấu công tắc gốc trục quay: đứng yên trên nhôm trái, đè con lăn của công tắc dưới tấm đế trụ ở 0 độ
+  use vau_goc = part("vau_bam_quay.part")
+  frame cho_vau_goc = place(origin: [0, 0, 87], z: [0, 0, 1], x: [1, 0, 0])
+  joint bat_vau_goc = fixed(cho_vau_goc, vau_goc.o, same_way: true)
 }

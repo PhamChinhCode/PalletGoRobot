@@ -8,7 +8,7 @@ part "Gá công tắc trục nâng" {
   // Gốc ở trục quay, z = 0 là mặt trên tấm đế trụ
   sketch b on yz(-29.8) { r = rect(36, 9, center: [-20, 4.5], corner: 0.8) }
   vach = extrude(b, 2.4)
-  sketch d on xy { r = rect(11.8, 12, center: [-23.9, -8], corner: 1) }
+  sketch d on xy { r = rect(11.8, 10.5, center: [-23.9, -8.75], corner: 1) }
   de = extrude(d, 3)
   lo_m3 = hole(de.top, at: [-23.5, -8], d: 3.4)
   lo_m2 = hole(vach.left, at: [[32.75, 3], [23.25, 3]], d: 1.8)

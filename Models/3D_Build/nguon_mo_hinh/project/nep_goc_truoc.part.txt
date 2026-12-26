@@ -6,8 +6,13 @@ part "Nẹp góc trước" {
   or made by print(process: "SLS"), material "PA12"
   or made by print(process: "MJF"), material "PA12"
   // Bên phải, bên trái là bản đối xứng. x, y, z theo robot; ốp trước cột, góc ngoài vát 45 độ, mặt ngoài x = 192 nằm ngang mặt ngoài tấm hông
-  sketch v on xy(100) { r = polygon([[173, -50], [186, -50], [192, -44], [192, -40.3], [170, -40.3], [170, -47]]) }
-  than = extrude(v, 232.5)
+  sketch v on xy(90) { r = polygon([[173, -50], [186, -50], [192, -44], [192, -40.3], [170, -40.3], [170, -47]]) }
+  than = extrude(v, 261)
+  // Trùm lên đầu nẹp nóc; mép trên và mép dưới vát 45 độ cùng cỡ góc đứng, mép hông vát 2 mm nối tiếp nẹp nóc
+  sketch vt on yz { r = polygon([[-51, 344], [-51, 352], [-43, 352]]) + polygon([[-51, 97], [-51, 89], [-43, 89]]) }
+  vat_mep = cut(vt, depth: 420, both: true)
+  sketch vh on xz { r = polygon([[189, 352], [193, 352], [193, 348]]) }
+  vat_hong = cut(vh, depth: 200, both: true)
   sketch lv on xz(30) { r = repeat(circle(d: 5.4), at: [[180, 115], [180, 216], [180, 317]]) }
   lo_vit = cut(lv, depth: 30, both: true)
   sketch lk on xz(50.5) { r = repeat(circle(d: 10.4), at: [[180, 115], [180, 216], [180, 317]]) }

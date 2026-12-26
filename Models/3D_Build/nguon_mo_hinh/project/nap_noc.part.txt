@@ -7,14 +7,17 @@ part "Nắp nóc" {
   or made by print(process: "MJF"), material "PA12"
   param day: length = 1.6 in 1.6..3 "Bề dày"
   // x, y theo robot, z = 0 là mặt trên nẹp nóc. Hai sườn và phía sau dốc 45 độ, phía trước hở cho càng đưa hàng vào
-  sketch v on xz(36) { r = polygon([[-167, 0], [167, 0], [167, 2], [148, 21], [-148, 21], [-167, 2]]) }
-  khoi = extrude(v, 305, down: true)
+  sketch v on xz(39) { r = polygon([[-167, 0], [167, 0], [167, 2], [148, 21], [-148, 21], [-167, 2]]) }
+  khoi = extrude(v, 308, down: true)
   sketch s on yz { r = polygon([[269, 2], [270, 2], [270, 22], [249, 22]]) }
   doc_sau = cut(s, depth: 360, both: true)
   // Chừa chỗ cho đế nút dừng khẩn ở góc sau bên phải
   sketch k on xy(-1) { r = rect(30, 50, center: [160, 250]) }
   khuyet = cut(k, depth: 60, both: true)
   rong = shell(open: khoi.start + khoi.side(r.edge[0]), wall: day)
+  // Đầu trước xiên 45 độ, đối xứng với dốc phía sau
+  sketch s2 on yz { r = polygon([[-39, 2], [-41, 2], [-41, 23], [-18, 23]]) }
+  doc_truoc = cut(s2, depth: 360, both: true)
   // Bốn trụ bắt vít M3 xuống tai của nẹp nóc, đặc tới mặt dốc để lỗ đầu vít có thành kín quanh
   sketch t on xz(-6) { r = polygon([[154, 0], [167, 0], [167, 2], [154, 15]]) + polygon([[-154, 0], [-167, 0], [-167, 2], [-154, 15]]) }
   tru_vit = extrude(t, 18, down: true)
@@ -26,7 +29,7 @@ part "Nắp nóc" {
   sketch lk on xy(22.2) { r = repeat(circle(d: 6.6), at: [[161, 15], [161, 200], [-161, 15], [-161, 200]]) }
   lo_dau_vit = cut(lk, depth: 20)
   // Bốn cửa sổ cắt góc 45 độ: nhẹ bớt, thoát nhiệt và nhìn hàng
-  sketch cs on xy(10) { r = repeat(polygon([[-50, -56], [50, -56], [62, -44], [62, 44], [50, 56], [-50, 56], [-62, 44], [-62, -44]]), at: [[-72, 36], [72, 36], [-72, 168], [72, 168]]) }
+  sketch cs on xy(10) { r = repeat(polygon([[-50, -56], [50, -56], [62, -44], [62, 44], [50, 56], [-50, 56], [-62, 44], [-62, -44]]), at: [[-72, 168], [72, 168]]) + repeat(polygon([[-50, -47.5], [50, -47.5], [62, -35.5], [62, 35.5], [50, 47.5], [-50, 47.5], [-62, 35.5], [-62, -35.5]]), at: [[-72, 44.5], [72, 44.5]]) }
   cua_so = cut(cs, depth: 40, both: true)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

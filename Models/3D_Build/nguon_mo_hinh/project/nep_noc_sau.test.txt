@@ -6,14 +6,14 @@
  "body": "khung.nep_sau_trai",
  "partMaterial": "PETG-CF",
  "madeFor": {
-  "loads": "source=d1b9b1v52166136261;axis=z;parts=01e7y,7,0 021mu,9,0 0438j,1,0 0lk1z,1,0 0lx4i,3,0 0ovco,4,0 0x1xg,1,0 17as2,3,0 1ba7m,4,0 28ipb,1,0 298fn,1,0 2goxd,1,0 32t38,4,0 3nxl1,4,0 4236z,2,0 45rx1,1,0 4mgcx,2,0 5nh61,4,0 5rm1c,1,0 7c1d4,22,0 7c97l,1,0 7f4x8,1,0 7iwz0,2,0 85t90,2,0 9dly4,1,0 9dr1v,2,0 9n9i4,4,0 9tu6z,2,0 a7llz,2,0 a9fwt,4,0 aux6b,1,0 axrmv,1,0 b1fog,1,0 bf10c,1,1 bmazg,1,0 bw8w9,6,0 cm0gs,2,0 d032v,4,0 dhgfk,2,0 dvidh,1,0 dz7d6,4,0 ebd0z,1,0 fbdts,1,0 fdta9,10,0 fdu5c,2,0 ff9km,1,0 fmn5t,1,0 g6p13,1,0 gbpj6,1,0 hh42l,2,0 hjqh3,10,0 hs2ug,1,0 i26s2,20,0 iveck,4,0 iw3o2,4,0 j5vm2,1,0 jgm2l,4,0 jy82d,12,0 kaofq,1,0 kbst6,2,0 kp5mt,1,0 kv6ys,4,0 kvf50,1,0 lc8ja,1,0 lcdej,2,0 m7l5v,1,0 mfwqf,16,2 n536x,10,0 n5l9z,1,0 nayfb,2,0 o6xdn,1,0 oly6a,8,0 oozbh,1,0 os578,4,0 p6wkx,4,0 pa5w5,1,0 qgw7x,1,0 qh42z,2,0 r8zyv,40,0 rdfa3,2,1 s1owl,4,0 sk27b,1,0 spq63,1,0 szc9e,1,0 td667,1,0 txxp5,5,0 u9jyu,4,0 uq4ci,4,0 uxr4d,2,1 w9ddu,1,0 ww0yh,2,0 xlvf9,1,0 xpmtq,1,0 yjceu,2,0 yzn02,4,0 zhnak,1,0 zt17e,1,1 zt1d8,1,0 zt7eo,1,0 zzwhl,2,0;bf10c:contact=-12,27,-12,-10 -41,270,-40,269.8 -20,18,-20,-0.5;mfwqf:contact=-12,27,-10,-10,10,10 -41,270,-40,250,-20,270 -20,18,-20,-20,0,0;rdfa3:contact=-12,27,-12,10 -41,270,-41,-40.3 -20,18,-20,-0.5;uxr4d:contact=-12,27,-12,27 -41,270,270,270 -20,18,-20,18;zt17e:contact=-12,27,13,27 -41,270,-36,269 -20,18,18,18;uxr4d:material=PETG-CF;01e7y:all=5ks4cj/1yhaxeb;021mu:all=od0hru/m31mhr;0438j:all=s5gpyc/1shl4zs;0lk1z:all=ia7znd/nz1pnb;0lx4i:all=1qwbes8/162lpil;0ovco:all=1v4nipv/zcy21n;0x1xg:all=1got6hp/13xekl2;17as2:all=jxrgfv/ct4ezd;1ba7m:all=1j2g0ye/14w3cw9;28ipb:all=1fghq8f/1x245ho;298fn:all=1hqjnw9/2bdwbi;2goxd:all=6lrprz/1g7egds;32t38:all=1vazwo/tpc0mt;3nxl1:all=g8nbob/m1v41a;4236z:all=6z225z/17e4ln9;45rx1:all=1nw5of7/1yvc80i;4mgcx:all=tmfd8s/1rmacv8;5nh61:all=kchxv4/1nhp28g;5rm1c:all=1iujigf/16acs9c;7c1d4:all=182lv37/oqnvlv;7c97l:all=f8qsmw/4evs8t;7f4x8:all=sqxlrp/11l2wcc;7iwz0:all=8nbswm/p1jo65;85t90:all=510ett/1bp11r0;9dly4:all=12uply5/ixp3u5;9dr1v:all=1jzabwm/1st4q9l;9n9i4:all=1rytiyz/v4pe5n;9tu6z:all=1akczeb/a6d1ig;a7llz:all=jfws13/12yiupo;a9fwt:all=10pfztr/66n0x1;aux6b:all=1eq4kvq/z5ac0q;axrmv:all=vi4dxf/fc1t3y;b1fog:all=1bso4dp/a5vi4b;bf10c:all=1peyik4/wp5lna;bmazg:all=1r7h0cn/wt28uj;bw8w9:all=3wd8op/9aorri;cm0gs:all=1fuesmp/1uh8m7s;d032v:all=pubbel/18ytpx2;dhgfk:all=1tw0ylb/4xb692;dvidh:all=frl4kt/dy2i7c;dz7d6:all=rvx8jp/cqk08u;ebd0z:all=epdpw9/1tgks8l;fbdts:all=1qpodwl/1b7uifi;fdta9:all=1hvtnez/1nxjwgo;fdu5c:all=8eehw1/11oaxg7;ff9km:all=f0xai0/1nlidaq;fmn5t:all=fuw2jb/1e69qmh;g6p13:all=icv8yx/tawvsm;gbpj6:all=3qrby0/14mc0dd;hh42l:all=1fj5e5a/e2yj7v;hjqh3:all=cl5mq/q3b5ha;hs2ug:all=1p5df3e/r7oyqz;i26s2:all=fkyorh/17b71r0;iveck:all=vacodv/qy0n0v;iw3o2:all=xoodf6/1ldffge;j5vm2:all=1ssmg7r/f010r;jgm2l:all=o3y247/km1m1t;jy82d:all=1eeqc6e/12ybizd;kaofq:all=137rqjq/277ime;kbst6:all=165itxc/1pxfjqb;kp5mt:all=2ojwia/1rue40;kv6ys:all=7dj59g/1ojoaph;kvf50:all=bw83fi/1e3kdg3;lc8ja:all=1wdg41j/7wnkhe;lcdej:all=163kql3/11jim87;m7l5v:all=100fu1x/c8znjx;mfwqf:all=q9l48y/1qfhvzo;n536x:all=elih43/vxgock;n5l9z:all=pyqhhu/1nd3gr8;nayfb:all=141zkum/1wsih3k;o6xdn:all=lehm1w/1azofe2;oly6a:all=1i6bb74/11mu0rq;oozbh:all=yl4l55/1p4v9d0;os578:all=dr15tv/159wk6w;p6wkx:all=1lmmh87/1wmqbns;pa5w5:all=sbc7lx/rgl395;qgw7x:all=1eyqpty/98zqzo;qh42z:all=nvmrm4/10sr730;r8zyv:all=1ng89u9/108jr7j;rdfa3:all=1mp2gxu/5ur04e;s1owl:all=iqm0zm/3ju2lm;sk27b:all=js60vt/1h2yge6;spq63:all=fokwnh/e1kyf4;szc9e:all=179dzq2/d5n2wb;td667:all=1efj7hh/1nr2hkh;txxp5:all=1v3geb/o0a6ma;u9jyu:all=5oztks/1dzel5b;uq4ci:all=hbmez3/bjrahe;uxr4d:all=pwnhxa/12i8efr;w9ddu:all=xaxr64/1ac37tw;ww0yh:all=1cw2sep/ii5y45;xlvf9:all=1i6m5fk/go66jq;xpmtq:all=jx2umi/vkio3y;yjceu:all=1ti5enr/ummpwx;yzn02:all=1m4zyqn/1an6vw3;zhnak:all=sbem7v/1jfg17n;zt17e:all=1k4ui4s/azcfot;zt1d8:all=1lpl1ju/a00zkf;zt7eo:all=w0910i/19z3ges;zzwhl:all=12l7k7h/bwlxte;#=nugb7v",
+  "loads": "source=d18p5oc82166136261;axis=z;parts=01e7y,7,0 021mu,9,0 0438j,1,0 0lk1z,1,0 0lx4i,3,0 0ovco,4,0 0x1xg,1,0 17as2,3,0 1ba7m,4,0 28ipb,1,0 298fn,1,0 2goxd,1,0 32t38,4,0 3nxl1,4,0 4236z,2,0 45rx1,1,0 4mgcx,2,0 5nh61,4,0 5rm1c,1,0 7c1d4,22,0 7c97l,1,0 7f4x8,1,0 7iwz0,2,0 85t90,2,0 9dly4,1,0 9dr1v,2,0 9n9i4,4,0 9tu6z,2,0 a7llz,2,0 a9fwt,4,0 aux6b,1,0 axrmv,1,0 b1fog,1,0 bf10c,1,1 bmazg,1,0 bw8w9,6,0 cm0gs,2,0 d032v,4,0 dhgfk,2,0 dvidh,1,0 dz7d6,4,0 ebd0z,1,0 fbdts,1,0 fdta9,10,0 fdu5c,2,0 ff9km,1,0 fmn5t,1,0 g6p13,1,0 gbpj6,1,0 hh42l,2,0 hjqh3,10,0 hs2ug,1,0 i26s2,20,0 iveck,4,0 iw3o2,4,0 j5vm2,1,0 jgm2l,4,0 jy82d,12,0 kaofq,1,0 kbst6,2,0 kp5mt,1,0 kv6ys,4,0 kvf50,1,0 lc8ja,1,0 lcdej,2,0 m7l5v,1,0 mfwqf,16,2 n536x,10,0 n5l9z,1,0 nayfb,2,0 o6xdn,1,0 oly6a,8,0 oozbh,1,0 os578,4,0 p6wkx,4,0 pa5w5,1,0 qgw7x,1,0 qh42z,2,0 r8zyv,40,0 rdfa3,2,1 s1owl,4,0 sk27b,1,0 spq63,1,0 szc9e,1,0 td667,1,0 txxp5,5,0 u9jyu,4,0 uq4ci,4,0 uxr4d,2,1 w9ddu,1,0 ww0yh,2,0 xlvf9,1,0 xpmtq,1,0 yjceu,2,0 yzn02,4,0 zhnak,1,0 zt17e,1,1 zt1d8,1,0 zt7eo,1,0 zzwhl,2,0;bf10c:contact=-12,27,-12,-10 -40,270,-40,269.8 -20,18,-20,-0.5;mfwqf:contact=-12,27,-10,-10,10,10 -40,270,-40,250,-20,270 -20,18,-20,-20,0,0;rdfa3:contact=-12,27,-12,10 -40,270,-40,-40 -20,18,-20,18;uxr4d:contact=-12,27,-12,27 -40,270,270,270 -20,18,-20,18;zt17e:contact=-12,27,13,27 -40,270,-39,269 -20,18,18,18;uxr4d:material=PETG-CF;01e7y:all=5ks4cj/1yhaxeb;021mu:all=od0hru/m31mhr;0438j:all=s5gpyc/1shl4zs;0lk1z:all=ia7znd/nz1pnb;0lx4i:all=1qwbes8/162lpil;0ovco:all=1v4nipv/zcy21n;0x1xg:all=1got6hp/13xekl2;17as2:all=jxrgfv/ct4ezd;1ba7m:all=1j2g0ye/14w3cw9;28ipb:all=1fghq8f/1x245ho;298fn:all=1hqjnw9/2bdwbi;2goxd:all=6lrprz/1g7egds;32t38:all=1vazwo/tpc0mt;3nxl1:all=g8nbob/m1v41a;4236z:all=6z225z/17e4ln9;45rx1:all=1nw5of7/1yvc80i;4mgcx:all=tmfd8s/1rmacv8;5nh61:all=kchxv4/1nhp28g;5rm1c:all=1iujigf/16acs9c;7c1d4:all=182lv37/oqnvlv;7c97l:all=f8qsmw/4evs8t;7f4x8:all=sqxlrp/11l2wcc;7iwz0:all=8nbswm/p1jo65;85t90:all=510ett/1bp11r0;9dly4:all=12uply5/ixp3u5;9dr1v:all=1jzabwm/1st4q9l;9n9i4:all=1rytiyz/v4pe5n;9tu6z:all=1akczeb/a6d1ig;a7llz:all=jfws13/12yiupo;a9fwt:all=10pfztr/66n0x1;aux6b:all=1eq4kvq/z5ac0q;axrmv:all=vi4dxf/fc1t3y;b1fog:all=1bso4dp/a5vi4b;bf10c:all=w536am/1u3oy3r;bmazg:all=1r7h0cn/wt28uj;bw8w9:all=3wd8op/9aorri;cm0gs:all=1fuesmp/1uh8m7s;d032v:all=pubbel/18ytpx2;dhgfk:all=1tw0ylb/4xb692;dvidh:all=frl4kt/dy2i7c;dz7d6:all=rvx8jp/cqk08u;ebd0z:all=epdpw9/1tgks8l;fbdts:all=1qpodwl/1b7uifi;fdta9:all=1hvtnez/1nxjwgo;fdu5c:all=8eehw1/11oaxg7;ff9km:all=f0xai0/1nlidaq;fmn5t:all=fuw2jb/1e69qmh;g6p13:all=icv8yx/tawvsm;gbpj6:all=3qrby0/14mc0dd;hh42l:all=1fj5e5a/e2yj7v;hjqh3:all=cl5mq/q3b5ha;hs2ug:all=1p5df3e/r7oyqz;i26s2:all=fkyorh/17b71r0;iveck:all=vacodv/qy0n0v;iw3o2:all=xoodf6/1ldffge;j5vm2:all=1ssmg7r/f010r;jgm2l:all=o3y247/km1m1t;jy82d:all=1eeqc6e/12ybizd;kaofq:all=137rqjq/277ime;kbst6:all=165itxc/1pxfjqb;kp5mt:all=2ojwia/1rue40;kv6ys:all=7dj59g/1ojoaph;kvf50:all=bw83fi/1e3kdg3;lc8ja:all=1wdg41j/7wnkhe;lcdej:all=163kql3/11jim87;m7l5v:all=100fu1x/c8znjx;mfwqf:all=q9l48y/1qfhvzo;n536x:all=elih43/vxgock;n5l9z:all=pyqhhu/1nd3gr8;nayfb:all=141zkum/1wsih3k;o6xdn:all=lehm1w/1azofe2;oly6a:all=1i6bb74/11mu0rq;oozbh:all=yl4l55/1p4v9d0;os578:all=dr15tv/159wk6w;p6wkx:all=1lmmh87/1wmqbns;pa5w5:all=107zj6z/4i0nxa;qgw7x:all=1eyqpty/98zqzo;qh42z:all=nvmrm4/10sr730;r8zyv:all=1ng89u9/108jr7j;rdfa3:all=196ajyv/1d28pme;s1owl:all=iqm0zm/3ju2lm;sk27b:all=1lygl7p/1p0lk7j;spq63:all=fokwnh/e1kyf4;szc9e:all=179dzq2/d5n2wb;td667:all=1efj7hh/1nr2hkh;txxp5:all=1v3geb/o0a6ma;u9jyu:all=5oztks/1dzel5b;uq4ci:all=hbmez3/bjrahe;uxr4d:all=pwnhxa/12i8efr;w9ddu:all=xaxr64/1ac37tw;ww0yh:all=1cw2sep/ii5y45;xlvf9:all=1i6m5fk/go66jq;xpmtq:all=jx2umi/vkio3y;yjceu:all=1ti5enr/ummpwx;yzn02:all=1m4zyqn/1an6vw3;zhnak:all=sbem7v/1jfg17n;zt17e:all=v0xnux/c5405b;zt1d8:all=1lpl1ju/a00zkf;zt7eo:all=w0910i/19z3ges;zzwhl:all=12l7k7h/bwlxte;#=1mgzoom",
   "touches": "0=0;1=0;2=1;2:bf10c=1;3=1;3:bf10c=1;4=1;4:bf10c=1",
   "strength": "formed=",
-  "answer": "source=d1b9b1v52166136261;axis=z;solid=2621046520;strength=951092148;up=[0,0,1];asked=3663180625;seconds=13",
-  "edges": "c1uaam=x -10~10 -10~27 middle min0:-2.7 max0:2.7,y 250~270 -39~270 middle min0:257.3 max0:262.7|lo_vit hole [0,0,-1] from [-2.7,257.3,0] to [2.7,262.7,18] 9jei-o4ff-314-4rd2-@5qon;lqw1mc=x -10~10 -10~27 middle min0:-2.7 max0:2.7,y -37~-20 -39~270 near max0:-27.3 min0:-32.7|lo_vit hole [0,0,-1] from [-2.7,-32.7,0] to [2.7,-27.3,18] 9jei-m3x4-314-jd22-@90ao;f3im8y=x -9.5~-9.5 -12~12 middle min:-12 min0:-7,y 90~90 -41~270 middle min1:-14 min2:246,z 0~0 0~0 near min:0 min:0|gan flat [-1,0,0] from [-7,-14,-20] to [-7,246,0] 9jei-lpm3-100-@5l9n|gan flat [0,-1,0] from [-7,-14,-20] to [7,-14,0] 9jei-lpm3-100-@5lvs|gan flat [0,1,0] from [-7,246,-20] to [7,246,0] 9jei-lpm3-100-@87es;177cxz8=x -9.5~-9.5 -12~12 middle min:-12 min0:-7,y 120~120 -41~270 middle min1:246 min2:-14,z 0~0 0~0 near min:0 min:0|gan flat [-1,0,0] from [-7,-14,-20] to [-7,246,0] 9jei-lpm3-100-@5l9n|gan flat [0,1,0] from [-7,246,-20] to [7,246,0] 9jei-lpm3-100-@87es|gan flat [0,-1,0] from [-7,-14,-20] to [7,-14,0] 9jei-lpm3-100-@5lvs;17fdljr=x -9.5~-9.5 -12~12 middle min:-12 min0:-7,y 150~150 -41~270 middle min1:246 min2:-14,z 0~0 0~0 near min:0 min:0|gan flat [-1,0,0] from [-7,-14,-20] to [-7,246,0] 9jei-lpm3-100-@5l9n|gan flat [0,1,0] from [-7,246,-20] to [7,246,0] 9jei-lpm3-100-@87es|gan flat [0,-1,0] from [-7,-14,-20] to [7,-14,0] 9jei-lpm3-100-@5lvs"
+  "answer": "source=d18p5oc82166136261;axis=z;solid=2392229759;strength=951092148;up=[0,0,1];asked=3962398084;seconds=14",
+  "edges": "1hep72a=x -10~10 -10~27 middle min0:-2.7 max0:2.7,y 250~270 -40~270 middle min0:257.3 max0:262.7|lo_vit hole [0,0,-1] from [-2.7,257.3,0] to [2.7,262.7,18] 9jei-o4ff-314-4rd2-@5qon;v8dcy8=x -10~10 -10~27 middle min0:-2.7 max0:2.7,y -37~-20 -40~270 near max0:-27.3 min0:-32.7|lo_vit hole [0,0,-1] from [-2.7,-32.7,0] to [2.7,-27.3,18] 9jei-m3x4-314-jd22-@90ao;1ubv6ra=x -9.5~-9.5 -12~12 middle min:-12 min0:-7,y 90~90 -40~270 middle min1:-14 min2:246,z 0~0 0~0 near min:0 min:0|gan flat [-1,0,0] from [-7,-14,-20] to [-7,246,0] 9jei-lpm3-100-@5l9n|gan flat [0,-1,0] from [-7,-14,-20] to [7,-14,0] 9jei-lpm3-100-@5lvs|gan flat [0,1,0] from [-7,246,-20] to [7,246,0] 9jei-lpm3-100-@87es;pp2zz4=x -9.5~-9.5 -12~12 middle min:-12 min0:-7,y 120~120 -40~270 middle min1:246 min2:-14,z 0~0 0~0 near min:0 min:0|gan flat [-1,0,0] from [-7,-14,-20] to [-7,246,0] 9jei-lpm3-100-@5l9n|gan flat [0,1,0] from [-7,246,-20] to [7,246,0] 9jei-lpm3-100-@87es|gan flat [0,-1,0] from [-7,-14,-20] to [7,-14,0] 9jei-lpm3-100-@5lvs;1diu8cb=x -9.5~-9.5 -12~12 middle min:-12 min0:-7,y 150~150 -40~270 middle min1:246 min2:-14,z 0~0 0~0 near min:0 min:0|gan flat [-1,0,0] from [-7,-14,-20] to [-7,246,0] 9jei-lpm3-100-@5l9n|gan flat [0,1,0] from [-7,246,-20] to [7,246,0] 9jei-lpm3-100-@87es|gan flat [0,-1,0] from [-7,-14,-20] to [7,-14,0] 9jei-lpm3-100-@5lvs"
  },
  "partBox": [
-  [-12,-41,-20],
+  [-12,-40,-20],
   [27,270,18]
  ],
  "partUp": [0,0,1],
@@ -23,7 +23,7 @@
   {
    "name": "Vít sau",
    "faces": [
-    "tai flat [0,0,1] from [-10,-39,18] to [27,270,18] 9jei-lpm3-64-@wmxe"
+    "tai flat [0,0,1] from [-10,-40,18] to [27,270,18] 9jei-lpm3-64-@wmxe"
    ],
    "between": {
     "x": ["-10 mm","10 mm"],
@@ -33,7 +33,7 @@
   {
    "name": "Vít giữa",
    "faces": [
-    "tai flat [0,0,1] from [-10,-39,18] to [27,270,18] 9jei-lpm3-64-@wmxe"
+    "tai flat [0,0,1] from [-10,-40,18] to [27,270,18] 9jei-lpm3-64-@wmxe"
    ],
    "between": {
     "x": ["-10 mm","10 mm"],
@@ -45,7 +45,7 @@
   {
    "name": "Tay nhấc",
    "faces": [
-    "nua_duoi flat [0,0,-1] from [-12,-41,0] to [12,270,0] 9jei-lpm3-51-@mwuh"
+    "nua_duoi flat [0,0,-1] from [-12,-40,0] to [12,270,0] 9jei-lpm3-50-@mwuh"
    ],
    "spot": ["-9.5 mm","90 mm",0],
    "force": [0,0,"51.5 N"]
@@ -53,7 +53,7 @@
   {
    "name": "Tay nhấc",
    "faces": [
-    "nua_duoi flat [0,0,-1] from [-12,-41,0] to [12,270,0] 9jei-lpm3-51-@mwuh"
+    "nua_duoi flat [0,0,-1] from [-12,-40,0] to [12,270,0] 9jei-lpm3-50-@mwuh"
    ],
    "spot": ["-9.5 mm","120 mm",0],
    "force": [0,0,"51.5 N"]
@@ -61,7 +61,7 @@
   {
    "name": "Tay nhấc",
    "faces": [
-    "nua_duoi flat [0,0,-1] from [-12,-41,0] to [12,270,0] 9jei-lpm3-51-@mwuh"
+    "nua_duoi flat [0,0,-1] from [-12,-40,0] to [12,270,0] 9jei-lpm3-50-@mwuh"
    ],
    "spot": ["-9.5 mm","150 mm",0],
    "force": [0,0,"51.5 N"]

@@ -98,11 +98,11 @@
   {
    "name": "Vít M5x8 và M5x10 đầu nấm",
    "note": "Tấm hông, tấm gá, gá in 3D",
-   "count": 96
+   "count": 98
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6, M5",
-   "count": 106
+   "count": 108
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6, M3",
@@ -152,7 +152,7 @@
   {
    "name": "Vít M5x20 và đai ốc M5 tự hãm",
    "note": "Gá puly căng trục ngang vào má hông",
-   "count": 2
+   "count": 4
   },
   {
    "name": "Tấm cao su dày 1 mm, 50 x 50 mm",
@@ -962,7 +962,7 @@
   },
   {
    "title": "Gắn động cơ khoang, cảm biến và ke",
-   "note": "Động cơ GA25 nằm thẳng hàng với trục sau, sát đuôi xe, không còn đai kéo riêng.\nBắt tấm treo vào mặt động cơ bằng hai vít M3x6 đầu chìm. Đặt hai ống đệm 3 mm và hai vòng silicone lên má khoang.\nĐút trục động cơ vào lỗ 4 mm của khớp, xoay cho mặt vát quay lên, siết vít hãm M3x3 từ phía trên, giữa puly và má khoang.\nSau cùng mới siết hai vít M3x12 có đệm silicone và long đen: thân động cơ phải nhúc nhích được một chút. Siết cứng thì hộp số phải gánh lệch tâm.\nTháo động cơ: nới vít hãm, gỡ hai vít M3x12, rút thẳng ra ngoài.\nCảm biến ở cửa và cuối làn dùng để dừng pallet đúng chỗ.",
+   "note": "Động cơ GA25 nằm thẳng hàng với trục sau, sát đuôi xe, không còn đai kéo riêng.\nBắt tấm treo vào mặt động cơ bằng hai vít M3x6 đầu chìm. Đặt hai ống đệm 3 mm và hai vòng silicone lên má khoang.\nĐút trục động cơ vào lỗ 4 mm của khớp, xoay cho mặt vát quay lên, siết vít hãm M3x3 từ phía trên, giữa puly và má khoang.\nSau cùng mới siết hai vít M3x12 có đệm silicone và long đen: thân động cơ phải nhúc nhích được một chút. Siết cứng thì hộp số phải gánh lệch tâm.\nTháo động cơ: nới vít hãm, gỡ hai vít M3x12, rút thẳng ra ngoài.\nCảm biến ở cửa và cuối làn dùng để dừng pallet đúng chỗ.\nMá giữa có hai ke sau kẹp hai mặt: một vít M5x20 xuyên qua ke, má, ke rồi siết đai ốc tự hãm. Cánh kia của mỗi ke bắt vào thanh ngang bằng vít M5x10 và đai ốc T.",
    "moves": [
     {
      "add": "tang_1.ga_dc",
@@ -1059,7 +1059,10 @@
      "by": "screw"
     },
     {
-     "add": "tang_1.ke_ma_doi[2]",
+     "add": [
+      "tang_1.ke_ma_doi[2]",
+      "tang_1.ke_ma[2]"
+     ],
      "on": "tang_1.giua",
      "from": "+y",
      "by": "screw"

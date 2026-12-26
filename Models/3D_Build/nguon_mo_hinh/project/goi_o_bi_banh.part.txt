@@ -5,9 +5,9 @@ part "Gối đỡ ổ bi bánh" {
   made by machine
 
   param d_o: length = 26 "Lỗ lắp ổ 6803, dung sai H7"
-  // Gốc ở trục bánh, cùng gốc với tấm gá. Mặt z = 4 tì vào tấm gá. Hai lỗ 26 H7 đồng tâm trong 0.03 mm
-  sketch de on xy(4) { r = rect(58, 24, center: [0, 1.5], corner: 4) - circle(d: d_o) }
-  mat_bich = extrude(de, 4)
+  // Gốc ở trục bánh, cùng gốc với tấm gá. Mặt z = 2 tì vào tấm gá, bích dày 6 mm, phủ tới hai ke và đường hàn của tấm gá để tấm 2 mm không bị võng. Hai lỗ 26 H7 đồng tâm trong 0.03 mm
+  sketch de on xy(2) { r = rect(68, 31, center: [0, 5], corner: 4) - circle(d: d_o) }
+  mat_bich = extrude(de, 6)
   sketch ong_1 on xy(4) { c = circle(d: 31) - circle(d: d_o) }
   o_trong = extrude(ong_1, 7.8)
   // Gờ giữa 6.1 mm chặn vòng ngoài của hai ổ bi

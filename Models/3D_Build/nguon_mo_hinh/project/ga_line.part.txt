@@ -1,20 +1,28 @@
 partdown 2
-part "Gá thanh dò line" {
+part "Gá thanh dò line sau" {
   material "PETG-CF" (density: 0.00125 g/mm3)
   color "#585b60"
   made by print(walls: 4, infill: 40)
   or made by print(process: "SLS"), material "PA12"
   or made by print(process: "MJF"), material "PA12"
-  // Bắt vào mặt thanh ngang đáy; z tính từ sàn, y = 0 là mặt thanh ngang
-  sketch v on xz { r = polygon([[-30, 15], [30, 15], [30, 84], [18, 84], [10, 60], [-10, 60], [-18, 84], [-30, 84]], corner: 2) - rect(30, 26, center: [0, 38], corner: 5) }
+  // Treo dưới thanh ngang sau của tầng một, lưng nằm sau đuôi tay trượt; z tính từ sàn, y = 0 là mép trước thanh ngang, y âm là về đuôi xe
+  sketch v on xz(19) { r = polygon([[-33, 15], [33, 15], [33, 97], [17, 97], [9, 72], [-9, 72], [-17, 97], [-33, 97]], corner: 1) - rect(34, 34, center: [0, 46], corner: 5) }
   tam = extrude(v, 4, down: true)
-  sketch c on xy(15) { r = rect(144, 16, center: [0, 8], corner: 1) + rect(8.5, 30, center: [-67.75, 15], corner: 1) + rect(8.5, 30, center: [67.75, 15], corner: 1) }
+  sketch m on xy(93) { r = rect(16, 18.5, center: [-25, -9.75], corner: 1) + rect(16, 18.5, center: [25, -9.75], corner: 1) }
+  tai = extrude(m, 4)
+  sketch c on xy(15) { r = rect(144, 16, center: [0, 8], corner: 1) + rect(66, 21, center: [0, -8.5], corner: 1) + rect(8.5, 30, center: [-67.75, 15], corner: 1) + rect(8.5, 30, center: [67.75, 15], corner: 1) }
   chan = extrude(c, 4)
+  // Hai gân mỗi bên giữ tai và chân vuông góc với lưng
+  sketch g on yz(30) { r = polygon([[-17, 94], [-1, 94], [-1, 91], [-15, 68], [-17, 68]]) + polygon([[-17, 18], [6, 18], [6, 20], [-15, 46], [-17, 46]]) }
+  gan = extrude(g, 3)
+  gan_doi = mirror(gan, across: yz)
   // Bốn chân đỡ sát lỗ mạch, chừa chỗ cho giắc và nút hiệu chỉnh
   sketch d on xy(15) { r = repeat(circle(d: 7), at: [[-67, 5], [67, 5], [-67, 25], [67, 25]]) }
   tru = extrude(d, 4.4, down: true)
   lo_mach = hole(chan.top, at: [[-67, 5], [67, 5], [-67, 25], [67, 25]], d: 3.4)
-  lo_khung = hole(tam.front, at: [[-24, 75], [24, 75]], d: 5.4)
+  // Vít M5x10 siết từ dưới lên, lục giác luồn qua hai lỗ ở chân
+  lo_khung = hole(tai.top, at: [[-23, -8.5], [23, -8.5]], d: 5.4)
+  lo_luc_giac = hole(chan.top, at: [[-23, -8.5], [23, -8.5]], d: 8)
   // Mặt đặt xuống bàn in
   frame print_bed = place(tam.front, at: [0, 0])
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])

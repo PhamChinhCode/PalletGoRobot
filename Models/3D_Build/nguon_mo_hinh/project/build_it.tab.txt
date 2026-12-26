@@ -21,7 +21,7 @@
      "note": "Ghi chiều dài lên từng đoạn bằng bút lông.\nNhiều cửa hàng nhận cắt sẵn; nếu đặt cắt thì yêu cầu sai số không quá 0,2 mm."
     },
     "title": "Cắt nhôm 2020",
-    "note": "Các thanh cùng loại phải dài bằng nhau: kẹp chung và cắt theo cữ chặn.\nDũa bavia. Taro M5 lỗ giữa ở hai đầu mọi thanh 340, cột 248, dầm 330, tay 380, dầm đuôi 380 và trụ 325 cả hai đầu. Hai đầu dầm trước và dầm đuôi taro sâu 20 mm.\nKhoan lỗ 5 mm xuyên thanh đối diện ở mỗi mối nối ngầm để luồn lục giác.",
+    "note": "Các thanh cùng loại phải dài bằng nhau: kẹp chung và cắt theo cữ chặn.\nDũa bavia. Taro M5 lỗ giữa ở hai đầu mọi thanh 340, cột 248, dầm 330, tay 380 và trụ 325 cả hai đầu. Hai đầu dầm trước taro sâu 20 mm.\nKhoan lỗ 5 mm xuyên thanh đối diện ở mỗi mối nối ngầm để luồn lục giác.",
     "with": "circular"
    }
   },
@@ -102,12 +102,12 @@
   },
   {
    "name": "Vít M5x8 và M5x10 đầu nấm",
-   "note": "Tấm hông, tấm gá, gá in 3D, đế pad đầu má khoang",
-   "count": 110
+   "note": "M5x8 kèm long đen cho tấm gá bánh và pad góc sau; còn lại cho tấm hông, gá in 3D, đế pad đầu má khoang",
+   "count": 114
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6, M5",
-   "count": 125
+   "count": 132
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6, M3",
@@ -170,9 +170,14 @@
    "count": 8
   },
   {
-   "name": "Bốn tấm gá bánh inox 304 dày 4 mm, cắt laser",
-   "note": "Hai tấm lỗ tai 37 mm, hai tấm lỗ tai 46 mm. Dùng inox để hạ trọng tâm, đừng đổi sang nhôm",
+   "name": "Inox 304 dày 2 mm: bốn tấm gá bánh hàn và hai pad chữ L, cắt laser",
+   "note": "Gửi file DXF của tấm, tai và ke. Hai tấm trước hàn đối xứng nhau, hai tấm sau giống nhau",
    "count": 1
+  },
+  {
+   "name": "Long đen M5 10 x 1 mm, inox",
+   "note": "Dưới đầu vít M5x8 của tấm gá bánh và pad góc sau, để vít không chạm đáy rãnh nhôm",
+   "count": 28
   },
   {
    "name": "Vít M4x20 đầu chìm",
@@ -210,11 +215,6 @@
    "count": 2
   },
   {
-   "name": "Vít M5x20 đầu nấm kèm long đen M5",
-   "note": "Tai tấm gá bánh sau vào hai đầu dầm đuôi",
-   "count": 2
-  },
-  {
    "name": "Tấm cao su dày 1 mm, 50 x 50 mm",
    "note": "Dán hai mặt ụ chặn tay",
    "count": 1
@@ -240,9 +240,14 @@
    "count": 16
   },
   {
+   "name": "Vít M3x10 kèm long đen dày 1 mm",
+   "note": "Treo động cơ bánh qua tấm gá 2 mm",
+   "count": 12
+  },
+  {
    "name": "Vít M3x12 kèm long đen dày 1 mm",
-   "note": "Treo động cơ bánh và động cơ băng tải",
-   "count": 20
+   "note": "Treo động cơ băng tải",
+   "count": 8
   },
   {
    "name": "Vít M3x25 đầu trụ",
@@ -418,6 +423,25 @@
  "making": [
   {
    "parts": [
+    "ga_dong_co_banh.part",
+    "ga_banh_sau.part"
+   ],
+   "inputs": [
+    "method = weld"
+   ],
+   "steps": [
+    {
+     "title": "Hàn tai và hai ke vào tấm",
+     "note": "Lấy một đoạn nhôm 2020 thừa làm dưỡng: bắt tấm vào mặt bên, bắt tai vào mặt dưới bằng vít M5, tai tì sát mặt trong tấm, rồi mới đặt hai ke.\nHàn TIG, đính từng điểm ở hai đầu trước, hàn từng đoạn ngắn so le cho đỡ vênh. Góc tai với tấm chỉ hàn phía dưới, chân mối hàn khoảng 2 mm: phía trên phải phẳng để ôm góc thanh nhôm. Hai ke hàn hết chiều dài, mối hàn nằm mặt ngoài.\nHai tấm trước là một cặp đối xứng, tai dưới của cả hai quay về đuôi xe."
+    },
+    {
+     "title": "Kiểm tra độ phẳng và độ vuông",
+     "note": "Áp lại vào thanh 2020: mặt tấm và mặt tai phải cùng sát nhôm, hở quá 0,2 mm thì nắn lại. Mặt áp gối ổ bi phải phẳng. Mài hết xỉ và cạnh sắc."
+    }
+   ]
+  },
+  {
+   "parts": [
     "tam_mui_tay.part"
    ],
    "inputs": [
@@ -500,23 +524,12 @@
  "steps": [
   {
    "title": "Lắp khung đáy",
-   "note": "Thanh 460 là thanh dọc, thanh 340 là thanh ngang. Đáy chỉ có một thanh ngang ở đuôi xe, bằng mép sau thanh dọc; phía trước để trống cho tay trượt.\nVặn hờ vít M5x12 đầu nấm vào hai đầu thanh ngang, luồn đầu vít vào rãnh trong của thanh dọc rồi siết qua lỗ 5 mm.\nKẹp tạm một thanh gỗ 340 mm ở đầu trước cho hai thanh dọc song song tới khi lắp cụm dầm ray.",
+   "note": "Đáy chỉ có hai thanh dọc 460 mm, không có thanh ngang ở đuôi xe, để nhẹ hơn và chừa chỗ cho đuôi tay trượt.\nKẹp tạm hai thanh gỗ 340 mm ở hai đầu cho hai thanh dọc song song, giữ tới khi lắp xong cụm dầm ray và thanh ngang tầng một.",
    "moves": [
     {
-     "add": "khung.ngang[0]",
+     "add": "khung.doc_day[0]",
      "on": "khung.doc_day[1]",
      "from": "+x"
-    },
-    {
-     "add": "khung.doc_day[0]",
-     "on": "khung.ngang[0]",
-     "from": "+x"
-    },
-    {
-     "add": "khung.nap_dau",
-     "on": "khung.doc_day[0]",
-     "from": "-y",
-     "by": "screw"
     }
    ],
    "show": [
@@ -547,7 +560,7 @@
   },
   {
    "title": "Bắt ke góc ở đáy",
-   "note": "Dùng bu lông M5x8 và đai ốc chữ T đi kèm ke.\nHai góc sau bắt thêm bản mã nhôm 4 mm từ dưới lên, mỗi bản bốn vít M5x8 và đai ốc T. Không bắt ke vào góc trong ở đó: đuôi tay sẽ lướt qua chỗ ấy.\nĐo hai đường chéo của đáy, lệch quá 1 mm thì nới ra chỉnh lại.",
+   "note": "Dùng bu lông M5x8 và đai ốc chữ T đi kèm ke.\nHai góc sau: áp pad chữ L inox 2 mm vào mặt trong, một vít vào chân cột và ba vít vào thanh dọc, M5x8 có long đen. Siết đều khoảng 3 N·m, vì pad này thay cho thanh ngang đuôi.\nĐo hai đường chéo của đáy, lệch quá 1 mm thì nới ra chỉnh lại.",
    "moves": [
     {
      "add": [
@@ -570,15 +583,15 @@
      "with": "hex_key"
     },
     {
-     "add": "khung.ban_ma",
+     "add": "khung.pad_sau",
      "on": "khung.doc_day[0]",
-     "from": "-z",
+     "from": "-x",
      "by": "screw"
     },
     {
-     "add": "khung.ban_ma_trai",
+     "add": "khung.pad_sau_trai",
      "on": "khung.doc_day[1]",
-     "from": "-z",
+     "from": "+x",
      "by": "screw"
     }
    ]
@@ -689,11 +702,11 @@
   },
   {
    "title": "Bắt gối ổ bi vào tấm gá",
-   "note": "Bốn vít M4x16 mỗi gối, đai ốc tự hãm ở phía động cơ. Siết đều theo đường chéo.\nGối này chịu tải của bánh nên phải áp sát mặt tấm gá, lau sạch bavia trước.",
+   "note": "Bốn vít M4x16 mỗi gối, đai ốc tự hãm ở phía động cơ. Siết đều theo đường chéo, kiểm tra lại sau vài giờ chạy đầu.\nBích gối vừa đỡ bánh vừa giữ cho tấm 2 mm khỏi võng, nên phải áp sát hết mặt tấm gá, lau sạch bavia trước.",
    "moves": [
     {
      "add": "gam.goi_bi[0]",
-     "on": "gam.ga_banh[0]",
+     "on": "gam.ga_banh",
      "from": "+x",
      "by": "screw"
     },
@@ -705,7 +718,7 @@
     },
     {
      "add": "gam.goi_bi[2]",
-     "on": "gam.ga_banh[1]",
+     "on": "gam.ga_banh_trai",
      "from": "-x",
      "by": "screw"
     },
@@ -717,15 +730,15 @@
     }
    ],
    "show": [
-    "gam.ga_banh[0]",
+    "gam.ga_banh",
     "gam.ga_banh_sau[0]",
-    "gam.ga_banh[1]",
+    "gam.ga_banh_trai",
     "gam.ga_banh_sau[1]"
    ]
   },
   {
    "title": "Treo động cơ bằng đệm cao su",
-   "note": "Mỗi động cơ chỉ dùng ba vít M3x12 phía dưới, một đệm cao su ở mỗi mặt tấm gá và long đen dày 1 mm dưới đầu vít.\nLuồn trục động cơ vào lỗ 6 mm của trục bánh trước, siết vít hãm M4x5 vào mặt vát qua lỗ bên hông gối, bôi keo khóa ren.\nSau cùng mới siết ba vít M3: chỉ tới khi cao su hơi ép, thân động cơ vẫn nhúc nhích được một chút. Siết cứng thì hộp số lại phải gánh tải. Bôi keo khóa ren để vít không lỏng.\nVít chỉ được ăn sâu 3 đến 3,5 mm vào mặt động cơ, dài hơn sẽ chạm bánh răng.\nQuay tay hết một vòng: chỗ nào nặng hơn là còn lệch tâm.",
+   "note": "Mỗi động cơ chỉ dùng ba vít M3x10 phía dưới, một đệm cao su ở mỗi mặt tấm gá và long đen dày 1 mm dưới đầu vít.\nLuồn trục động cơ vào lỗ 6 mm của trục bánh trước, siết vít hãm M4x5 vào mặt vát qua lỗ bên hông gối, bôi keo khóa ren.\nSau cùng mới siết ba vít M3: chỉ tới khi cao su hơi ép, thân động cơ vẫn nhúc nhích được một chút. Siết cứng thì hộp số lại phải gánh tải. Bôi keo khóa ren để vít không lỏng.\nVít chỉ được ăn sâu 3 đến 3,5 mm vào mặt động cơ, dài hơn sẽ chạm bánh răng.\nQuay tay hết một vòng: chỗ nào nặng hơn là còn lệch tâm.",
    "moves": [
     {
      "add": [
@@ -733,7 +746,7 @@
       "gam.dem_dc[4]",
       "gam.dem_dc[5]"
      ],
-     "on": "gam.ga_banh[0]",
+     "on": "gam.ga_banh",
      "from": "+x"
     },
     {
@@ -742,7 +755,7 @@
       "gam.dem_dc[1]",
       "gam.dem_dc[2]"
      ],
-     "on": "gam.ga_banh[0]",
+     "on": "gam.ga_banh",
      "from": "-x"
     },
     {
@@ -781,7 +794,7 @@
       "gam.dem_dc[16]",
       "gam.dem_dc[17]"
      ],
-     "on": "gam.ga_banh[1]",
+     "on": "gam.ga_banh_trai",
      "from": "-x"
     },
     {
@@ -790,7 +803,7 @@
       "gam.dem_dc[13]",
       "gam.dem_dc[14]"
      ],
-     "on": "gam.ga_banh[1]",
+     "on": "gam.ga_banh_trai",
      "from": "+x"
     },
     {
@@ -827,11 +840,11 @@
   },
   {
    "title": "Bắt cụm động cơ vào thanh dọc đáy",
-   "note": "Hai tấm gá trước có lỗ tai cách tim bánh 37 mm, hai tấm sau 46 mm. Tai nằm phía dưới và quay về đuôi xe ở cả bốn bánh; bên trái chỉ là lật tấm lại.\nBa vít M5x10 và đai ốc T vào rãnh ngoài của thanh dọc.\nTrục bánh trước cách đầu trước thanh dọc 38 mm, trục bánh sau cách đầu sau 55 mm; hai trục cách nhau 367 mm.\nGiữ bốn trục song song, nếu không robot sẽ tự trôi ngang.",
+   "note": "Tấm có tai dưới lắp bánh trước, tai quay về đuôi xe. Hai tấm sau giống nhau.\nMỗi tấm ôm góc ngoài thanh dọc: ba vít M5x8 có long đen vào rãnh ngoài và hai vít từ dưới lên vào rãnh dưới, tất cả dùng đai ốc T. Hai vít dưới nằm hai bên động cơ, luồn lục giác thẳng từ dưới lên.\nẤn cho cả hai mặt sát nhôm, siết hai vít dưới trước, ba vít ngoài sau. Bôi keo khóa ren.\nTrục bánh trước cách đầu trước thanh dọc 38 mm, trục bánh sau cách đầu sau 55 mm; hai trục cách nhau 367 mm.\nGiữ bốn trục song song, nếu không robot sẽ tự trôi ngang.",
    "moves": [
     {
      "add": [
-      "gam.ga_banh[0]",
+      "gam.ga_banh",
       "gam.ga_banh_sau[0]"
      ],
      "on": "khung.doc_day[0]",
@@ -840,7 +853,7 @@
     },
     {
      "add": [
-      "gam.ga_banh[1]",
+      "gam.ga_banh_trai",
       "gam.ga_banh_sau[1]"
      ],
      "on": "khung.doc_day[1]",
@@ -1167,8 +1180,8 @@
    "moves": [
     {
      "add": [
-      "khung.ngang[1]",
-      "khung.ngang[2]"
+      "khung.ngang[0]",
+      "khung.ngang[1]"
      ],
      "on": "khung.cot[0]",
      "from": "+z"
@@ -1180,7 +1193,7 @@
       "khung.ke[6]",
       "khung.ke[7]"
      ],
-     "on": "khung.ngang[1]",
+     "on": "khung.ngang[0]",
      "from": "+z",
      "by": "screw"
     }
@@ -1192,7 +1205,7 @@
    "moves": [
     {
      "add": "tang_1",
-     "on": "khung.ngang[1]",
+     "on": "khung.ngang[0]",
      "from": "+z",
      "by": "screw"
     }
@@ -1204,8 +1217,8 @@
    "moves": [
     {
      "add": [
-      "khung.ngang[3]",
-      "khung.ngang[4]"
+      "khung.ngang[2]",
+      "khung.ngang[3]"
      ],
      "on": "khung.cot[0]",
      "from": "+z"
@@ -1217,13 +1230,13 @@
       "khung.ke[8]",
       "khung.ke[9]"
      ],
-     "on": "khung.ngang[3]",
+     "on": "khung.ngang[2]",
      "from": "+z",
      "by": "screw"
     },
     {
      "add": "tang_2",
-     "on": "khung.ngang[3]",
+     "on": "khung.ngang[2]",
      "from": "+z",
      "by": "screw"
     }
@@ -1238,7 +1251,7 @@
       "khung.chan_sau[0]",
       "khung.chan_sau[1]"
      ],
-     "on": "khung.ngang[2]",
+     "on": "khung.ngang[1]",
      "from": "+y",
      "by": "screw"
     },
@@ -1247,7 +1260,7 @@
       "khung.chan_sau[2]",
       "khung.chan_sau[3]"
      ],
-     "on": "khung.ngang[4]",
+     "on": "khung.ngang[3]",
      "from": "+y",
      "by": "screw"
     }
@@ -1259,13 +1272,13 @@
    "moves": [
     {
      "add": "khung.gio_chan[0]",
-     "on": "khung.ngang[1]",
+     "on": "khung.ngang[0]",
      "from": "-y",
      "by": "screw"
     },
     {
      "add": "khung.gio_chan[1]",
-     "on": "khung.ngang[3]",
+     "on": "khung.ngang[2]",
      "from": "-y",
      "by": "screw"
     }
@@ -1561,8 +1574,8 @@
    ]
   },
   {
-   "title": "Nối tai dưới bốn tấm gá bánh",
-   "note": "Điểm giữ này chặn thanh dọc khỏi bị vặn, thiếu nó thì rãnh nhôm không chịu nổi khi vấp gờ.\nPhía trước, mỗi bên: gỡ vít M5x12 tạm ở đầu dầm trước, kẹp ống đệm 20 mm giữa má hông và tai tấm gá, rồi xuyên một vít M5x45 có long đen vào lỗ taro ở đầu dầm.\nPhía sau: đút dầm đuôi 380 mm từ dưới lên giữa hai tai, mỗi đầu một vít M5x20 có long đen.\nNới các vít M5x10 của tấm gá, siết bốn vít tai trước cho khít, rồi siết lại vít trên rãnh. Ống đệm hay đầu dầm còn hở thì chêm long đen, đừng dùng vít kéo cong tấm gá. Bôi keo khóa ren.",
+   "title": "Nối tai dưới hai tấm gá bánh trước",
+   "note": "Thanh dọc phía trước không có cột ở gần bánh, nên tai dưới nối thẳng tấm gá vào đầu dầm ray trước.\nMỗi bên: gỡ vít M5x12 tạm ở đầu dầm trước, kẹp ống đệm 20 mm giữa má hông và tai tấm gá, rồi xuyên một vít M5x45 có long đen vào lỗ taro ở đầu dầm.\nNới các vít M5 của tấm gá, siết vít tai cho khít, rồi siết lại. Vít dưới nằm sát ống đệm thì vặn bằng lục giác đầu bi. Ống đệm còn hở thì chêm long đen, đừng dùng vít kéo cong tấm gá. Bôi keo khóa ren.",
    "moves": [
     {
      "add": "ngang_tinh.dem_tai[0]",
@@ -1573,12 +1586,6 @@
     {
      "add": "ngang_tinh.dem_tai[1]",
      "on": "ngang_tinh.ma_treo[1]",
-     "from": "-z",
-     "by": "screw"
-    },
-    {
-     "add": "gam.dam_duoi",
-     "on": "gam.ga_banh_sau[0]",
      "from": "-z",
      "by": "screw"
     }
@@ -1620,7 +1627,7 @@
   },
   {
    "title": "Gắn bốn thanh dò line",
-   "note": "Mỗi cạnh một thanh. Thanh trước bắt vào rãnh dưới của dầm ray trước. Thanh sau bắt vào thanh ngang đáy. Hai thanh hông bắt vào mặt ngoài hai thanh dọc đáy, chân gá gập vào dưới gầm.\nMỗi gá hai vít M5x10 và đai ốc T. Hai gá hông giống nhau, đầu vít chìm trong lỗ khoét.\nTâm hai thanh hông cách đầu trước thanh dọc 221,5 mm, đúng giữa hai trục bánh. Đo hai bên cho bằng nhau.\nMỗi mạch bốn vít M3x12 và đai ốc. Mắt dò quay xuống, nằm sát mép ngoài, cách sàn khoảng 6 mm; chỉnh khi robot đã đứng trên bánh.\nGiắc quay vào giữa xe, cắm dây trước khi siết gá. Riêng thanh trước, đầu chân nạp chỉ cách dầm nhôm khoảng 0,4 mm: dán băng cách điện lên mặt dưới dầm ở chỗ đó, kẻo chập 3,3 V vào khung.\nThanh sau xoay ngược thanh trước, thanh trái xoay ngược thanh phải, nên thứ tự mắt bị đảo: sửa trong phần mềm.",
+   "note": "Mỗi cạnh một thanh. Thanh trước bắt vào rãnh dưới của dầm ray trước. Thanh sau treo dưới thanh ngang sau của tầng một: hai vít siết từ dưới lên, lục giác luồn qua hai lỗ ở chân gá. Hai thanh hông bắt vào mặt ngoài hai thanh dọc đáy, chân gá gập vào dưới gầm.\nMỗi gá hai vít M5x10 và đai ốc T. Hai gá hông giống nhau, đầu vít chìm trong lỗ khoét.\nTâm hai thanh hông cách đầu trước thanh dọc 221,5 mm, đúng giữa hai trục bánh. Đo hai bên cho bằng nhau.\nMỗi mạch bốn vít M3x12 và đai ốc. Mắt dò quay xuống, nằm sát mép ngoài, cách sàn khoảng 6 mm; chỉnh khi robot đã đứng trên bánh.\nGiắc quay vào giữa xe, cắm dây trước khi siết gá. Riêng thanh trước, đầu chân nạp chỉ cách dầm nhôm khoảng 0,4 mm: dán băng cách điện lên mặt dưới dầm ở chỗ đó, kẻo chập 3,3 V vào khung.\nThanh sau xoay ngược thanh trước, thanh trái xoay ngược thanh phải, nên thứ tự mắt bị đảo: sửa trong phần mềm.",
    "moves": [
     {
      "add": "gam.line[0]",
@@ -1642,7 +1649,7 @@
     },
     {
      "add": "gam.ga_line_sau",
-     "on": "khung.ngang[0]",
+     "on": "khung.ngang[1]",
      "from": "-z",
      "by": "screw"
     },
@@ -3257,7 +3264,7 @@
   },
   {
    "title": "Lắp vỏ in",
-   "note": "Bốn loại chi tiết in PETG-CF, cạnh ngoài đã vát 45 độ. In úp mặt ngoài xuống bàn, không cần giá đỡ. Nắp nóc rộng 334 x 308 mm, gần kín bàn máy H2S, nên đừng thêm viền.\nVỏ chỉ để che: không nhấc, không kéo robot bằng vỏ.\nỐp mũi: lồng hốc vào đầu thanh dọc, bắt một vít M5x10 và đai ốc T từ dưới lên, qua lỗ lớn ở đáy.\nNẹp góc trước: mỗi bên ba vít M5x10 vào rãnh trước của cột, mặt ngoài nằm ngang mặt tấm hông, đầu trên trùm lên đầu nẹp nóc.\nVỏ sau: mỗi nửa bốn vít M5x10 vào hai thanh ngang và một vít M3x8 vào ren đồng ở đuôi nẹp nóc. Lỗ tròn phải trùng công tắc nguồn. Muốn tới mạch từ phía sau thì tháo nửa bên đó.\nNắp nóc: bốn vít M3x8 vào ren đồng ở tai nẹp nóc. Góc khuyết ôm hộp nút dừng khẩn, không được chạm nút.\nSiết vừa tay để nhựa không nứt. Chạy thử tay càng thật chậm hết hành trình, xem có chạm ốp mũi không.",
+   "note": "Bốn loại chi tiết in PETG-CF, cạnh ngoài đã vát 45 độ. In úp mặt ngoài xuống bàn, không cần giá đỡ. Nắp nóc rộng 334 x 308 mm, gần kín bàn máy H2S, nên đừng thêm viền.\nVỏ chỉ để che: không nhấc, không kéo robot bằng vỏ.\nỐp mũi: lồng hốc vào đầu thanh dọc cho tì sát, bắt một vít M5x12 từ mặt trong vào đai ốc T đã luồn sẵn trong rãnh trong của thanh.\nNẹp góc trước: mỗi bên ba vít M5x10 vào rãnh trước của cột, mặt ngoài nằm ngang mặt tấm hông, đầu trên trùm lên đầu nẹp nóc.\nVỏ sau: mỗi nửa bốn vít M5x10 vào hai thanh ngang và một vít M3x8 vào ren đồng ở đuôi nẹp nóc. Lỗ tròn phải trùng công tắc nguồn. Muốn tới mạch từ phía sau thì tháo nửa bên đó.\nNắp nóc: bốn vít M3x8 vào ren đồng ở tai nẹp nóc. Góc khuyết ôm hộp nút dừng khẩn, không được chạm nút.\nSiết vừa tay để nhựa không nứt. Chạy thử tay càng thật chậm hết hành trình, xem có chạm ốp mũi không.",
    "moves": [
     {
      "add": "vo.mui_phai",

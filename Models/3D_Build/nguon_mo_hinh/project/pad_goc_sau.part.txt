@@ -1,0 +1,13 @@
+partdown 2
+part "Pad chữ L góc sau" {
+  material "304 stainless"
+  color "#c4c8cc"
+  made by laser
+  or made by waterjet
+  or made by machine
+  // Áp mặt trong góc sau, nối chân cột với thanh dọc đáy. x, y, z theo robot (bên phải); đỉnh cách thanh ngang tầng một 0,5 mm
+  sketch v on yz(168) { r = round(polygon([[204, 65], [270, 65], [270, 96.5], [250, 96.5], [250, 85], [204, 85]]), 2) }
+  tam = extrude(v, 2)
+  lo = hole(tam.right, at: [[212, 75], [235, 75], [260, 75], [260, 91]], d: 5.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

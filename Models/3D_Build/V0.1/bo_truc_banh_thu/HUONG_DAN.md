@@ -21,7 +21,7 @@ Cần kiểm tra:
 | Ba lỗ vít động cơ trên tấm gá | lỗ Ø4,5 mm cho vít M3 |
 | Bánh quay tự do, không cọ vào gối | |
 
-Tấm gá in thử là bản cũ, chỉ dùng để ướm động cơ và gối ổ bi; đừng lấy theo lỗ bắt khung của nó.
+Tấm gá và gối in thử là bản cũ (tấm 4 mm, bích gối 4 mm; bản kim loại là 2 mm và 6 mm, tổng vẫn 8 mm), chỉ dùng để ướm động cơ, trục và ổ bi; đừng lấy theo lỗ bắt khung của nó.
 
 ## 2. Gia công (`2_gia_cong`), chỉ đặt sau khi ướm vừa
 
@@ -31,8 +31,21 @@ File STEP không chứa dung sai, hãy gửi kèm bảng này. Đơn vị mm.
 |---|---|---|
 | `truc_banh_thep.step` | Thép C45 | Ngõng Ø17 **j6** (cả hai đoạn, đồng tâm với lỗ Ø6); lỗ Ø6 **H7**; lục giác 12 **h9**; rãnh phe Ø16,2 rộng 1,1 (DIN 471, cỡ 17); lỗ Ø2,5 taro **M3** sâu 10; lỗ ngang Ø3,3 taro **M4** |
 | `goi_o_bi_nhom.step` | Nhôm 6061-T6 | Hai lỗ Ø26 **H7**, đồng tâm trong 0,03 |
-| `tam_ga_truoc_inox304_4mm.dxf` / `.step` (hai bánh trước) | Inox 304 dày 4 | Cắt laser hoặc tia nước, khoan lại lỗ nếu cần. Lỗ bắt khung chỉ đúng với bánh 97 mm |
-| `tam_ga_sau_inox304_4mm.dxf` / `.step` (hai bánh sau) | Inox 304 dày 4 | Như trên |
+| `tam_ga_inox304_2mm/*.dxf` | Inox 304 dày 2 | Cắt laser phẳng rồi hàn, số lượng `SL` trong tên file là cho **cả robot**. Lỗ bắt khung chỉ đúng với bánh 97 mm |
+| `tam_ga_inox304_2mm/ga_truoc_da_han.step`, `ga_sau_da_han.step` | | Hình sau khi hàn, để thợ hàn đối chiếu |
+
+### Hàn tấm gá bánh
+
+| Cụm | Số cụm | Mỗi cụm gồm |
+|---|---|---|
+| Gá trước (có tai dưới) | 2, **đối xứng nhau** | 1 `tam_truoc`, 1 `tai_tren`, 1 `ke_dai`, 1 `ke_ngan` (ke ngắn ở phía tai dưới) |
+| Gá sau | 2, giống nhau | 1 `tam_sau`, 1 `tai_tren`, 2 `ke_dai` |
+
+- Bắt tấm và tai lên một đoạn nhôm 2020 thừa làm dưỡng rồi mới đính, để hai mặt ôm sát góc thanh nhôm.
+- Góc tai với tấm chỉ hàn phía dưới; phía trên áp vào nhôm nên phải phẳng. Mỗi ke hàn hết hai cạnh, hàn từng đoạn ngắn so le cho đỡ vênh.
+- Hàn xong mặt áp gối ổ bi phải phẳng, hở quá 0,2 mm thì nắn lại.
+- `pad_L_goc_sau` không cần hàn, bắt bằng vít M5x8 có long đen ở hai góc sau.
+- Không dùng các file tấm gá dày 4 mm của bản trước: gối ổ bi mới dày hơn, lắp lẫn thì bánh sẽ lệch 2 mm.
 
 Mua kèm cho 1 bánh: 2 ổ bi 6803-2RS (17x26x5), 1 phe ngoài DIN 471 17x1, 4 vít M4x16 và đai ốc tự hãm, 1 vít hãm M4x5, 1 vít M3x25.
 

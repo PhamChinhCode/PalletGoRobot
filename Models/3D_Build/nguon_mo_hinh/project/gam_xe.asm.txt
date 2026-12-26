@@ -3,15 +3,21 @@ assembly "Gầm xe và khoang điện" {
   frame goc = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 
   // Bốn động cơ JGB37-520 cũ trên tấm gá nhôm
-  use ga_banh = part("ga_dong_co_banh.part", copies: 4)
+  use ga_banh = part("ga_dong_co_banh.part", copies: 2)
   frame cho_ga_banh_0 = place(origin: [190, -152, 50.5], z: [1, 0, 0], x: [0, 1, 0])
   joint bat_ga_banh_0 = fixed(cho_ga_banh_0, ga_banh[0].o, same_way: true)
-  frame cho_ga_banh_1 = place(origin: [190, 215, 50.5], z: [1, 0, 0], x: [0, 1, 0])
+  // Bên trái lật tấm lại, nên mặt z = 0 nằm phía ngoài
+  frame cho_ga_banh_1 = place(origin: [-194, -152, 50.5], z: [1, 0, 0], x: [0, 1, 0])
   joint bat_ga_banh_1 = fixed(cho_ga_banh_1, ga_banh[1].o, same_way: true)
-  frame cho_ga_banh_2 = place(origin: [-190, -152, 50.5], z: [-1, 0, 0], x: [0, -1, 0])
-  joint bat_ga_banh_2 = fixed(cho_ga_banh_2, ga_banh[2].o, same_way: true)
-  frame cho_ga_banh_3 = place(origin: [-190, 215, 50.5], z: [-1, 0, 0], x: [0, -1, 0])
-  joint bat_ga_banh_3 = fixed(cho_ga_banh_3, ga_banh[3].o, same_way: true)
+  use ga_banh_sau = part("ga_dong_co_banh.part", tai: 46, copies: 2)
+  frame cho_ga_banh_sau_0 = place(origin: [190, 215, 50.5], z: [1, 0, 0], x: [0, 1, 0])
+  joint bat_ga_banh_sau_0 = fixed(cho_ga_banh_sau_0, ga_banh_sau[0].o, same_way: true)
+  frame cho_ga_banh_sau_1 = place(origin: [-194, 215, 50.5], z: [1, 0, 0], x: [0, 1, 0])
+  joint bat_ga_banh_sau_1 = fixed(cho_ga_banh_sau_1, ga_banh_sau[1].o, same_way: true)
+  // Dầm đuôi nối tai dưới của hai tấm gá sau; đầu mút tì thẳng vào mặt trong tấm gá
+  use dam_duoi = part("nhom_2020.part", dai: 380)
+  frame cho_dam_duoi = place(origin: [-190, 261, 30], z: [1, 0, 0], x: [0, 1, 0])
+  joint bat_dam_duoi = fixed(cho_dam_duoi, dam_duoi.o, same_way: true)
   use dc_banh = part("dong_co_jgb37.part", copies: 4)
   frame cho_dc_banh_0 = place(origin: [188.5, -152, 50.5], z: [1, 0, 0], x: [0, 1, 0])
   joint bat_dc_banh_0 = fixed(cho_dc_banh_0, dc_banh[0].o, same_way: true)

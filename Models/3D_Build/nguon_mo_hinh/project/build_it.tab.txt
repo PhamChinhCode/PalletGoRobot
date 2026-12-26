@@ -21,7 +21,7 @@
      "note": "Ghi chiều dài lên từng đoạn bằng bút lông.\nNhiều cửa hàng nhận cắt sẵn; nếu đặt cắt thì yêu cầu sai số không quá 0,2 mm."
     },
     "title": "Cắt nhôm 2020",
-    "note": "Các thanh cùng loại phải dài bằng nhau: kẹp chung và cắt theo cữ chặn.\nDũa bavia. Taro M5 lỗ giữa ở hai đầu mọi thanh 340, cột 248, dầm 330, tay 380 và trụ 330 cả hai đầu.\nKhoan lỗ 5 mm xuyên thanh đối diện ở mỗi mối nối ngầm để luồn lục giác.",
+    "note": "Các thanh cùng loại phải dài bằng nhau: kẹp chung và cắt theo cữ chặn.\nDũa bavia. Taro M5 lỗ giữa ở hai đầu mọi thanh 340, cột 248, dầm 330, tay 380, dầm đuôi 380 và trụ 330 cả hai đầu. Hai đầu dầm trước và dầm đuôi taro sâu 20 mm.\nKhoan lỗ 5 mm xuyên thanh đối diện ở mỗi mối nối ngầm để luồn lục giác.",
     "with": "circular"
    }
   },
@@ -153,6 +153,21 @@
    "name": "Vít M5x20 và đai ốc M5 tự hãm",
    "note": "Gá puly căng trục ngang vào má hông",
    "count": 4
+  },
+  {
+   "name": "Ống đệm nhôm 12 x 5,3 dài 20 mm",
+   "note": "Giữa má hông và tai tấm gá bánh trước. Tiện hoặc mua loại lỗ 5,2–5,5 mm, hai ống dài bằng nhau",
+   "count": 2
+  },
+  {
+   "name": "Vít M5x45 đầu nấm kèm long đen M5",
+   "note": "Tai tấm gá bánh trước, qua ống đệm vào đầu dầm",
+   "count": 2
+  },
+  {
+   "name": "Vít M5x20 đầu nấm kèm long đen M5",
+   "note": "Tai tấm gá bánh sau vào hai đầu dầm đuôi",
+   "count": 2
   },
   {
    "name": "Tấm cao su dày 1 mm, 50 x 50 mm",
@@ -639,28 +654,28 @@
     },
     {
      "add": "gam.goi_bi[1]",
-     "on": "gam.ga_banh[1]",
+     "on": "gam.ga_banh_sau[0]",
      "from": "+x",
      "by": "screw"
     },
     {
      "add": "gam.goi_bi[2]",
-     "on": "gam.ga_banh[2]",
+     "on": "gam.ga_banh[1]",
      "from": "-x",
      "by": "screw"
     },
     {
      "add": "gam.goi_bi[3]",
-     "on": "gam.ga_banh[3]",
+     "on": "gam.ga_banh_sau[1]",
      "from": "-x",
      "by": "screw"
     }
    ],
    "show": [
     "gam.ga_banh[0]",
+    "gam.ga_banh_sau[0]",
     "gam.ga_banh[1]",
-    "gam.ga_banh[2]",
-    "gam.ga_banh[3]"
+    "gam.ga_banh_sau[1]"
    ]
   },
   {
@@ -697,7 +712,7 @@
       "gam.dem_dc[10]",
       "gam.dem_dc[11]"
      ],
-     "on": "gam.ga_banh[1]",
+     "on": "gam.ga_banh_sau[0]",
      "from": "+x"
     },
     {
@@ -706,7 +721,7 @@
       "gam.dem_dc[7]",
       "gam.dem_dc[8]"
      ],
-     "on": "gam.ga_banh[1]",
+     "on": "gam.ga_banh_sau[0]",
      "from": "-x"
     },
     {
@@ -721,7 +736,7 @@
       "gam.dem_dc[16]",
       "gam.dem_dc[17]"
      ],
-     "on": "gam.ga_banh[2]",
+     "on": "gam.ga_banh[1]",
      "from": "-x"
     },
     {
@@ -730,7 +745,7 @@
       "gam.dem_dc[13]",
       "gam.dem_dc[14]"
      ],
-     "on": "gam.ga_banh[2]",
+     "on": "gam.ga_banh[1]",
      "from": "+x"
     },
     {
@@ -745,7 +760,7 @@
       "gam.dem_dc[22]",
       "gam.dem_dc[23]"
      ],
-     "on": "gam.ga_banh[3]",
+     "on": "gam.ga_banh_sau[1]",
      "from": "-x"
     },
     {
@@ -754,7 +769,7 @@
       "gam.dem_dc[19]",
       "gam.dem_dc[20]"
      ],
-     "on": "gam.ga_banh[3]",
+     "on": "gam.ga_banh_sau[1]",
      "from": "+x"
     },
     {
@@ -767,12 +782,12 @@
   },
   {
    "title": "Bắt cụm động cơ vào thanh dọc đáy",
-   "note": "Ba vít M5x10 và đai ốc T vào rãnh ngoài của thanh dọc.\nTrục bánh trước cách đầu trước thanh dọc 38 mm, trục bánh sau cách đầu sau 55 mm; hai trục cách nhau 367 mm.\nGiữ bốn trục song song, nếu không robot sẽ tự trôi ngang.",
+   "note": "Hai tấm gá trước có lỗ tai cách tim bánh 37 mm, hai tấm sau 46 mm. Tai nằm phía dưới và quay về đuôi xe ở cả bốn bánh; bên trái chỉ là lật tấm lại.\nBa vít M5x10 và đai ốc T vào rãnh ngoài của thanh dọc.\nTrục bánh trước cách đầu trước thanh dọc 38 mm, trục bánh sau cách đầu sau 55 mm; hai trục cách nhau 367 mm.\nGiữ bốn trục song song, nếu không robot sẽ tự trôi ngang.",
    "moves": [
     {
      "add": [
       "gam.ga_banh[0]",
-      "gam.ga_banh[1]"
+      "gam.ga_banh_sau[0]"
      ],
      "on": "khung.doc_day[0]",
      "from": "+x",
@@ -780,8 +795,8 @@
     },
     {
      "add": [
-      "gam.ga_banh[2]",
-      "gam.ga_banh[3]"
+      "gam.ga_banh[1]",
+      "gam.ga_banh_sau[1]"
      ],
      "on": "khung.doc_day[1]",
      "from": "-x",
@@ -1205,7 +1220,7 @@
   },
   {
    "title": "Lắp cụm dầm ray trên bàn",
-   "note": "Hai dầm 330 mm nối hai má hông: vít M5x12 xuyên má vào lỗ taro ở đầu dầm. Bắt hai ray MGN12 dài 300 lên dầm bằng vít M3x8 và đai ốc T M3.\nLùa hai con trượt vào mỗi ray trước khi bắt má trái, giữ thanh nhựa đi kèm sát đầu ray để bi không rơi ra.\nTim hai ray cách nhau 169 mm và phải song song, lệch không quá 0,1 mm.",
+   "note": "Hai dầm 330 mm nối hai má hông: vít M5x12 xuyên má vào lỗ taro ở đầu dầm; hai vít ở dầm trước chỉ vặn tạm, sau sẽ thay bằng M5x45. Bắt hai ray MGN12 dài 300 lên dầm bằng vít M3x8 và đai ốc T M3.\nLùa hai con trượt vào mỗi ray trước khi bắt má trái, giữ thanh nhựa đi kèm sát đầu ray để bi không rơi ra.\nTim hai ray cách nhau 169 mm và phải song song, lệch không quá 0,1 mm.",
    "moves": [
     {
      "add": "ngang_tinh.ma_treo[0]",
@@ -1469,6 +1484,30 @@
     {
      "add": "ngang_tinh.ma_treo[0]",
      "on": "khung.doc_day[0]",
+     "from": "-z",
+     "by": "screw"
+    }
+   ]
+  },
+  {
+   "title": "Nối tai dưới bốn tấm gá bánh",
+   "note": "Điểm giữ này chặn thanh dọc khỏi bị vặn, thiếu nó thì rãnh nhôm không chịu nổi khi vấp gờ.\nPhía trước, mỗi bên: gỡ vít M5x12 tạm ở đầu dầm trước, kẹp ống đệm 20 mm giữa má hông và tai tấm gá, rồi xuyên một vít M5x45 có long đen vào lỗ taro ở đầu dầm.\nPhía sau: đút dầm đuôi 380 mm từ dưới lên giữa hai tai, mỗi đầu một vít M5x20 có long đen.\nNới các vít M5x10 của tấm gá, siết bốn vít tai trước cho khít, rồi siết lại vít trên rãnh. Ống đệm hay đầu dầm còn hở thì chêm long đen, đừng dùng vít kéo cong tấm gá. Bôi keo khóa ren.",
+   "moves": [
+    {
+     "add": "ngang_tinh.dem_tai[0]",
+     "on": "ngang_tinh.ma_treo[0]",
+     "from": "-z",
+     "by": "screw"
+    },
+    {
+     "add": "ngang_tinh.dem_tai[1]",
+     "on": "ngang_tinh.ma_treo[1]",
+     "from": "-z",
+     "by": "screw"
+    },
+    {
+     "add": "gam.dam_duoi",
+     "on": "gam.ga_banh_sau[0]",
      "from": "-z",
      "by": "screw"
     }

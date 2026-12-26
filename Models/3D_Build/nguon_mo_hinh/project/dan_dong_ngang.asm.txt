@@ -13,12 +13,6 @@ assembly "Dẫn động trục ngang" {
   joint bat_dam_0 = fixed(cho_dam_0, dam[0].o, same_way: true)
   frame cho_dam_1 = place(origin: [-165, 54, 30], z: [1, 0, 0], x: [0, 1, 0])
   joint bat_dam_1 = fixed(cho_dam_1, dam[1].o, same_way: true)
-  // Ống đệm nối tai dưới của hai tấm gá bánh trước vào đầu dầm trước, vít M5x45 xuyên qua má
-  use dem_tai = part("ong_dem.part", d_trong: 5.3, d_ngoai: 12, dai: 20, copies: 2)
-  frame cho_dem_tai_0 = place(origin: [170, -115, 30], z: [1, 0, 0], x: [0, 1, 0])
-  joint bat_dem_tai_0 = fixed(cho_dem_tai_0, dem_tai[0].o, same_way: true)
-  frame cho_dem_tai_1 = place(origin: [-190, -115, 30], z: [1, 0, 0], x: [0, 1, 0])
-  joint bat_dem_tai_1 = fixed(cho_dem_tai_1, dem_tai[1].o, same_way: true)
   use ray = part("ray_mgn.part", rong: 12, cao: 8, dai: 300, buoc: 25, so_lo: 12, copies: 2)
   frame cho_ray_0 = place(origin: [0, -115, 40], z: [0, 0, 1], x: [1, 0, 0])
   joint bat_ray_0 = fixed(cho_ray_0, ray[0].o, same_way: true)

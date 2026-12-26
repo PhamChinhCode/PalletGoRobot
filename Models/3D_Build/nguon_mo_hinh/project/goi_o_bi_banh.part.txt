@@ -18,6 +18,6 @@ part "Gối đỡ ổ bi bánh" {
   // Lỗ luồn lục giác 2 mm để siết vít hãm M4 trên trục
   sketch lo_4 on yz(17) { c = circle(d: 5, center: [0, 14.85]) }
   lo_luc_giac = cut(lo_4, depth: 7)
-  lo_vit = hole(mat_bich.top, at: [[-24, -5.5], [24, -5.5], [-24, 7.5], [24, 7.5]], d: 4.3)
+  lo_vit = hole(mat_bich.top, at: [[-24, -5.5], [24, -5.5], [-24, 6.5], [24, 6.5]], d: 4.3)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

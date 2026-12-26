@@ -21,7 +21,7 @@ Cần kiểm tra:
 | Ba lỗ vít động cơ trên tấm gá | lỗ Ø4,5 mm cho vít M3 |
 | Bánh quay tự do, không cọ vào gối | |
 
-Tấm gá và gối in thử là bản cũ (tấm 4 mm, bích gối 4 mm; bản kim loại là 2 mm và 6 mm, tổng vẫn 8 mm), chỉ dùng để ướm động cơ, trục và ổ bi; đừng lấy theo lỗ bắt khung của nó.
+Tấm gá và gối in thử là bản cũ (tấm 4 mm, bích gối 4 mm; bản kim loại là 2 mm và 6 mm, tổng vẫn 8 mm; hai lỗ M4 trên của bản kim loại thấp hơn 1 mm), chỉ dùng để ướm động cơ, trục và ổ bi; đừng lấy theo lỗ bắt khung của nó.
 
 ## 2. Gia công (`2_gia_cong`), chỉ đặt sau khi ướm vừa
 
@@ -38,11 +38,12 @@ File STEP không chứa dung sai, hãy gửi kèm bảng này. Đơn vị mm.
 
 | Cụm | Số cụm | Mỗi cụm gồm |
 |---|---|---|
-| Gá trước (có tai dưới) | 2, **đối xứng nhau** | 1 `tam_truoc`, 1 `tai_tren`, 1 `ke_dai`, 1 `ke_ngan` (ke ngắn ở phía tai dưới) |
-| Gá sau | 2, giống nhau | 1 `tam_sau`, 1 `tai_tren`, 2 `ke_dai` |
+| Gá trước | 2, **đối xứng nhau** | 1 `tam_truoc`, 1 `tai_tren_truoc`, 1 `ke_dai` (phía mũi xe), 1 `vach_truoc` (phía đuôi xe), 1 `bich_truoc` ở đầu vách |
+| Gá sau | 2, giống nhau | 1 `tam_sau`, 1 `tai_tren_sau`, 2 `ke_dai` |
 
 - Bắt tấm và tai lên một đoạn nhôm 2020 thừa làm dưỡng rồi mới đính, để hai mặt ôm sát góc thanh nhôm.
-- Góc tai với tấm chỉ hàn phía dưới; phía trên áp vào nhôm nên phải phẳng. Mỗi ke hàn hết hai cạnh, hàn từng đoạn ngắn so le cho đỡ vênh.
+- Góc tai với tấm chỉ hàn phía dưới; phía trên áp vào nhôm nên phải phẳng. Ke và vách hàn hết hai cạnh, mối hàn ở mặt ngoài, hàn từng đoạn ngắn so le cho đỡ vênh.
+- Bích của tấm trước hàn sau cùng, song song với tấm và cách mặt trong tấm 19,5 mm. Khi lắp còn hở khoảng 0,5 mm tới má hông, chêm bằng long đen lá.
 - Hàn xong mặt áp gối ổ bi phải phẳng, hở quá 0,2 mm thì nắn lại.
 - `pad_L_goc_sau` không cần hàn, bắt bằng vít M5x8 có long đen ở hai góc sau.
 - Không dùng các file tấm gá dày 4 mm của bản trước: gối ổ bi mới dày hơn, lắp lẫn thì bánh sẽ lệch 2 mm.

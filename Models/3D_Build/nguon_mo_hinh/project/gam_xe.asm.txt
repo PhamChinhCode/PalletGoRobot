@@ -2,7 +2,7 @@ partdown 2
 assembly "Gầm xe và khoang điện" {
   frame goc = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 
-  // Bốn động cơ JGB37-520 cũ trên tấm gá inox 2 mm hàn. Bánh trước có thêm tai dưới bắt vào đầu dầm ray
+  // Bốn động cơ JGB37-520 cũ trên tấm gá inox 2 mm hàn. Tấm trước có vách bắt thẳng vào đầu dầm ray
   use ga_banh = part("ga_dong_co_banh.part")
   frame cho_ga_banh = place(origin: [190, -152, 48.8], z: [1, 0, 0], x: [0, 1, 0])
   joint bat_ga_banh = fixed(cho_ga_banh, ga_banh.o, same_way: true)

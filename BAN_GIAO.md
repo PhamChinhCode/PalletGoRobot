@@ -26,8 +26,9 @@
 - Má khoang nhôm dày 5 mm. Mỗi đầu má có pad chữ L bắt lên thanh ngang; riêng đầu trước má giữa bắt vào lưỡi của gờ chặn bằng hai vít M3x12 và đai ốc vuông, vì hai bên chỉ hở pallet 2,5 mm.
 - Máng đỡ đai trái và phải **không giống nhau**: ba lỗ phía má giữa của máng phải là 4 mm (ép ốc cấy M3), của máng trái là 6 mm để lồng qua đầu ba vít M3x10 của máng phải.
 - Bánh mecanum 97 x 48 mm, lấy từ file CAD người dùng đưa (đo được 97,6 mm ngoài con lăn, 9 con lăn, hốc lục giác 12 mm). Tâm trục cao 48,8 mm. Phần mềm tính quãng đường theo đường kính 97 mm, đo lại trên bánh thật. Khối lượng 190 g mỗi bánh là ước tính.
-- Tấm gá bánh là inox 304 dày 2 mm cắt laser rồi hàn: tấm đứng, tai trên bắt vào mặt dưới thanh dọc (2 vít M5) và hai ke. Mỗi tấm giữ thanh dọc ở hai mặt: ba vít rãnh ngoài, hai vít rãnh dưới, M5x8 có long đen. Hai tấm trước đối xứng nhau và **vẫn có tai dưới** nối vào đầu dầm ray trước qua ống đệm 20 mm và vít M5x45; hai tấm sau giống nhau, không có tai dưới.
-- Gối ổ bi bích dày 6 mm, rộng 68, cao 31 mm, phủ tới đường hàn để tấm 2 mm không võng. **Không lắp lẫn với tấm 4 mm cũ**, bánh sẽ lệch 2 mm. Ước tính trên mô hình ghép liền: kênh một bánh (127 N đứng, 60 N ngang) hệ số khoảng 6, vấp gờ (250 N đứng, 100 N ngang, 100 N dọc) khoảng 3,3–3,7; bài thử lưu trên trang bỏ qua mặt tì vào nhôm nên chỉ ra 2,24; mối hàn và lực siết vít chưa tính, chưa thử thật.
+- Tấm gá bánh là inox 304 dày 2 mm cắt laser rồi hàn: tấm đứng, tai trên bắt vào mặt dưới thanh dọc (2 vít M5) và hai ke. Mỗi tấm giữ thanh dọc ở hai mặt: ba vít rãnh ngoài, hai vít rãnh dưới, M5x8 có long đen. Hai tấm trước đối xứng nhau, ke phía đuôi là một vách cao hết tấm có bích bắt thẳng vào đầu dầm ray trước (vít M5x20 đầu trụ, chêm khe 0,5 mm): **không được bỏ mối này**, thiếu nó mũi thanh dọc bị xoắn gấp hai tới ba lần. Hai tấm sau giống nhau.
+- Má hông đỡ tay có vấu bắt vào chân cột trước, làm việc như pad chữ L ở góc sau. Tấm hông làm nhiệm vụ thanh chéo của khung, đừng cho robot chạy hay nhấc khi đang tháo tấm hông.
+- Gối ổ bi bích dày 6 mm, rộng 68, cao 31 mm, phủ tới đường hàn để tấm 2 mm không võng. **Không lắp lẫn với tấm 4 mm cũ**, bánh sẽ lệch 2 mm. Ước tính trên mô hình ghép liền: kênh một bánh (127 N đứng, 60 N ngang) hệ số khoảng 7, vấp gờ (250 N đứng, 100 N ngang, 100 N dọc) khoảng 3,3–4,3; bài thử lưu trên trang bỏ qua mặt tì vào nhôm nên chỉ ra 2,24; mối hàn và lực siết vít chưa tính, chưa thử thật.
 - Đuôi xe **không còn** thanh ngang đáy và dầm đuôi. Hai góc sau có pad chữ L inox 2 mm ở mặt trong, nối chân cột với thanh dọc: **không được bỏ**, thiếu pad thì thanh dọc vặn gấp khoảng hai lần. Thanh dò line sau treo dưới thanh ngang sau của tầng một.
 - Va chạm, dây điện và 30 phép thử độ bền đạt **trên máy tính**. Chưa có gì được lắp thật.
 - Bộ trục bánh thử: `Models/3D_Build/V0.1/bo_truc_banh_thu`, xem `HUONG_DAN.md`.
@@ -35,7 +36,7 @@
 - Vỏ in PETG-CF, cạnh ngoài vát 45°: vỏ sau hai nửa, nắp nóc, hai nẹp góc trước, hai ốp mũi. Vỏ chỉ để che, không nhấc robot bằng vỏ; chưa thử độ bền riêng. **Ốp mũi in đặc để bù trọng lượng, đừng in rỗng**; thêm đồ nặng ở nóc hoặc đuôi xe thì phải tính lại độ lật.
 
 ## Giới hạn khi vận hành
-- Phanh khi lùi, đầy hàng, càng cao chỉ vừa đạt (bắt đầu lật ở 9,89–10,03 m/s² tùy độ cao trọng tâm hàng; mức cần đạt 9,75. Tính tay từ trọng tâm mô hình, thay cho các số ghi trước đây): hạ càng trước rồi mới lùi, giới hạn tốc độ lùi.
+- Phanh khi lùi, đầy hàng, càng cao chỉ vừa đạt (bắt đầu lật ở 9,91–10,05 m/s² tùy độ cao trọng tâm hàng; mức cần đạt 9,75. Tính tay từ trọng tâm mô hình, thay cho các số ghi trước đây): hạ càng trước rồi mới lùi, giới hạn tốc độ lùi.
 - Chạy khi tay thò ra: dưới 0,3 m/s.
 - Khóa liên động: trụ quay trong -180..180°, chỉ khi x = 0, càng ≥ 156,5 và tay thò ≥ 122 mm (không tải) hoặc ≥ 132 mm (có tải); càng dưới 45 mm chỉ khi hướng thẳng trước; nâng tối đa 297 mm.
 

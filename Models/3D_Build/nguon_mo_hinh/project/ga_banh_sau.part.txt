@@ -19,7 +19,7 @@ part "Tấm gá động cơ bánh sau" {
   lo_truc = hole(tam.top, at: [0, 0], d: 13)
   lo_dong_co = hole(tam.top, at: [[-13.42, -14.75], [13.42, -14.75], [0, -22.5]], d: 4.5)
   // Bốn vít M4x16 giữ gối đỡ ổ bi, đai ốc tự hãm phía động cơ
-  lo_goi = hole(tam.top, at: [[-24, -5.5], [24, -5.5], [-24, 7.5], [24, 7.5]], d: 4.3)
+  lo_goi = hole(tam.top, at: [[-24, -5.5], [24, -5.5], [-24, 6.5], [24, 6.5]], d: 4.3)
   lo_khung = hole(tam.top, at: [[-22, 26.2], [0, 26.2], [22, 26.2]], d: 5.4)
   lo_tren = hole(tai_tren.back, at: [[27.5, -10], [-27.5, -10]], d: 5.4)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])

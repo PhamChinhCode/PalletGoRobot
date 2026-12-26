@@ -13,7 +13,7 @@ assembly "Một tầng khoang hai làn băng tải" {
   use mang_phai = part("do_dai.part")
   frame cho_mang_phai = place(origin: [55, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
   joint bat_mang_phai = fixed(cho_mang_phai, mang_phai.o, same_way: true)
-  use mang_trai = part("do_dai.part", mirror: yz)
+  use mang_trai = part("do_dai.part", mirror: yz, lo_ma_giua: 6)
   frame cho_mang_trai = place(origin: [-55, 0, 0], z: [0, 0, 1], x: [-1, 0, 0])
   joint bat_mang_trai = fixed(cho_mang_trai, mang_trai.o, same_way: true)
 

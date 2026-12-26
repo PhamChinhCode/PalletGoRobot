@@ -872,7 +872,7 @@
   },
   {
    "title": "Lắp máng và hai đai của làn phải",
-   "note": "Ấn vòng bi MR105 vào gối in 3D rồi áp gối cạnh máng.\nLồng hai đai 10 mm quanh máng, mặt răng vào trong, rồi đặt bốn puly vào lòng đai. Hai puly đầu trước là loại có vòng bi, quay trơn trên trục.\nMáng bắt vào má dày 5 mm bằng ba vít M3x10 kèm long đen 0,5 mm, ăn vào máng gần 5 mm; vít dài hơn sẽ chạm đáy lỗ.\nDán băng PTFE lên hai đường trượt trước khi lồng đai.",
+   "note": "Ấn vòng bi MR105 vào gối in 3D rồi áp gối cạnh máng.\nLồng hai đai 10 mm quanh máng, mặt răng vào trong, rồi đặt bốn puly vào lòng đai. Hai puly đầu trước là loại có vòng bi, quay trơn trên trục.\nMáng bắt vào má dày 5 mm bằng ba vít M3x10 kèm long đen 0,5 mm, ăn vào ốc cấy của máng gần 5 mm; vít dài hơn sẽ ló vào lòng máng.\nMáng phải ép ốc cấy M3 ở cả sáu lỗ. Máng trái chỉ ép ba lỗ phía má ngoài, ba lỗ 6 mm phía má giữa để trống.\nDán băng PTFE lên hai đường trượt trước khi lồng đai.",
    "moves": [
     {
      "add": "tang_1.mang_phai",
@@ -908,7 +908,7 @@
   },
   {
    "title": "Úp má giữa và xỏ trục sau",
-   "note": "Dán khớp thép vào trục sau 101 mm trước, làm trên bàn: lau sạch bằng cồn, bôi keo Loctite 638, đẩy trục vào lỗ 5 mm hết cỡ và để đủ giờ ghi trên chai. Đừng để keo tràn sang lỗ 4 mm.\nGối trục sau có vòng bi MR105 áp vào mặt trong của má giữa, mỗi làn một gối.\nÚp má giữa, bắt vào máng rồi xỏ trục từ phía ngoài qua ổ MR128, qua hai puly vào vòng bi của gối. Đầu trục nằm đúng tâm lỗ 8 mm của má giữa và không được chạm má.\nMỗi làn có trục và vòng bi riêng nên hai làn chạy độc lập. Quay tay phải nhẹ.",
+   "note": "Dán khớp thép vào trục sau 101 mm trước, làm trên bàn: lau sạch bằng cồn, bôi keo Loctite 638, đẩy trục vào lỗ 5 mm hết cỡ và để đủ giờ ghi trên chai. Đừng để keo tràn sang lỗ 4 mm.\nGối trục sau có vòng bi MR105 áp vào mặt trong của má giữa, mỗi làn một gối.\nÚp má giữa, bắt vào máng phải bằng ba vít M3x10 đầu trụ, không long đen, đầu vít nằm bên làn trái: chúng còn làm chốt đỡ máng trái. Rồi xỏ trục từ phía ngoài qua ổ MR128, qua hai puly vào vòng bi của gối. Đầu trục nằm đúng tâm lỗ 8 mm của má giữa và không được chạm má.\nMỗi làn có trục và vòng bi riêng nên hai làn chạy độc lập. Quay tay phải nhẹ.",
    "moves": [
     {
      "add": "tang_1.bi_giua",
@@ -942,7 +942,7 @@
   },
   {
    "title": "Lắp làn trái và khép má ngoài",
-   "note": "Làm giống làn phải: máng, hai đai, bốn puly.\nẤn vòng bi và bắt ke sau vào mặt trong má ngoài trái, úp vào, rồi xỏ trục sau và trục trước dài 227 mm.\nHai vít M3x14 xuyên qua má giữa bắt chung hai gối trục sau.\nSiết vít hãm puly khi đai đã thẳng.",
+   "note": "Đẩy máng trái áp sát má giữa cho ba đầu vít M3 lọt vào ba lỗ 6 mm. Bên này không có vít riêng: má giữa đỡ, ba vít M3x10 ở má ngoài giữ chặt. Máng cấn đầu vít thì doa nhẹ lỗ.\nHai đai, bốn puly làm giống làn phải.\nẤn vòng bi và bắt ke sau vào mặt trong má ngoài trái, úp vào, rồi xỏ trục sau và trục trước dài 227 mm.\nHai vít M3x14 xuyên qua má giữa bắt chung hai gối trục sau.\nSiết vít hãm puly khi đai đã thẳng.",
    "moves": [
     {
      "add": "tang_1.bi_giua_trai",
@@ -959,8 +959,7 @@
     {
      "add": "tang_1.mang_trai",
      "on": "tang_1.giua",
-     "from": "-x",
-     "by": "screw"
+     "from": "-x"
     },
     {
      "add": [

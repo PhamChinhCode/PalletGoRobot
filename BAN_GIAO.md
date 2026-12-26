@@ -24,6 +24,7 @@
 - Chân trụ nằm trong đế ôm phay liền khối từ nhôm 6061 (`chan_tru`), cao 90 mm, bắt bốn vít M4x20 xuyên tấm đế xuống moay ơ; thay hai ke chấn 3 mm. Mô phỏng gần đúng: đỉnh trụ lắc ít đi khoảng một nửa.
 - Gối trên vít me phay từ nhôm 6061, úp lên đỉnh trụ như chữ U: hai vít M5x8 mỗi bên và một vít M5x16 từ trên xuống. Trụ nhôm dài 325 mm để đỉnh vẫn cao 432 mm.
 - Má khoang nhôm dày 5 mm. Mỗi đầu má có pad chữ L bắt lên thanh ngang; riêng đầu trước má giữa bắt vào lưỡi của gờ chặn bằng hai vít M3x12 và đai ốc vuông, vì hai bên chỉ hở pallet 2,5 mm.
+- Máng đỡ đai trái và phải **không giống nhau**: ba lỗ phía má giữa của máng phải là 4 mm (ép ốc cấy M3), của máng trái là 6 mm để lồng qua đầu ba vít M3x10 của máng phải.
 - Tấm gá bánh là inox 304 dày 4 mm (nằm thấp để bù phần má khoang nặng thêm, **đừng đổi về nhôm**), có tai dưới: hai tấm trước nối vào đầu dầm trước qua ống đệm 20 mm và vít M5x45, hai tấm sau nối nhau bằng dầm đuôi 2020 dài 380 mm và vít M5x20. **Không được bỏ điểm giữ này**: chỉ ba vít trên rãnh thì rãnh nhôm 2020 bắt đầu biến dạng khi kênh một bánh (127 N đứng, 60 N ngang). Có tai, tính gần đúng trên mô hình ghép liền thì phần nhôm còn hệ số khoảng 2 khi vấp gờ (250 N đứng, 100 N ngang, 100 N dọc); chưa thử thật.
 - Va chạm, dây điện và 30 phép thử độ bền đạt **trên máy tính**. Chưa có gì được lắp thật.
 - Bộ trục bánh thử: `Models/3D_Build/V0.1/bo_truc_banh_thu`, xem `HUONG_DAN.md`.

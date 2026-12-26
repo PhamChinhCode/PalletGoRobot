@@ -98,11 +98,11 @@
   {
    "name": "Vít M5x8 và M5x10 đầu nấm",
    "note": "Tấm hông, tấm gá, gá in 3D",
-   "count": 98
+   "count": 96
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6, M5",
-   "count": 108
+   "count": 106
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6, M3",
@@ -141,8 +141,8 @@
   },
   {
    "name": "Vít M3x8 đầu trụ và ren đồng ép M3 (lỗ 4 mm)",
-   "note": "Bắt nắp nóc vào bốn tai của nẹp nóc",
-   "count": 4
+   "note": "Bắt nắp nóc vào bốn tai và vỏ sau vào đuôi hai nẹp nóc",
+   "count": 6
   },
   {
    "name": "Vít M5x10 và M5x16 đầu chìm",
@@ -1184,7 +1184,7 @@
   },
   {
    "title": "Lắp nẹp nóc",
-   "note": "Nóc không dùng nhôm: mỗi bên một nẹp in PETG-CF dài 311 mm, bắt hai vít M5x35 có long đen rộng 20 mm vào lỗ taro ở đỉnh cột. Vít sau bên phải là M5x30 đầu nấm với long đen rộng 15 mm, chìm dưới hộp nút dừng.\nMặt ngoài hai nẹp nằm ngang mặt tấm hông. Nẹp mang nút dừng và nắp nóc, không phải tay nắm. Khi nhấc robot hãy nắm hai thanh dọc đáy, cần hai người.\nTrước khi bắt nẹp, ép hai ren đồng M3 vào hai tai phía trong bằng mỏ hàn, để sau này bắt nắp nóc.",
+   "note": "Nóc không dùng nhôm: mỗi bên một nẹp in PETG-CF dài 311 mm, bắt hai vít M5x35 có long đen rộng 20 mm vào lỗ taro ở đỉnh cột. Vít sau bên phải là M5x30 đầu nấm với long đen rộng 15 mm, chìm dưới hộp nút dừng.\nMặt ngoài hai nẹp nằm ngang mặt tấm hông. Nẹp mang nút dừng và nắp nóc, không phải tay nắm. Khi nhấc robot hãy nắm hai thanh dọc đáy, cần hai người.\nTrước khi bắt nẹp, ép ba ren đồng M3 bằng mỏ hàn: hai vào hai tai phía trong để bắt nắp nóc, một vào đuôi nẹp để bắt vỏ sau.",
    "moves": [
     {
      "add": "khung.nep_sau",
@@ -3150,7 +3150,7 @@
   },
   {
    "title": "Lắp vỏ in",
-   "note": "Bốn loại chi tiết in PETG-CF, cạnh ngoài đã vát 45 độ. In úp mặt ngoài xuống bàn, không cần giá đỡ. Nắp nóc rộng 334 x 305 mm, gần kín bàn máy H2S, nên đừng thêm viền.\nVỏ chỉ để che: không nhấc, không kéo robot bằng vỏ.\nỐp mũi: lồng hốc vào đầu thanh dọc, bắt một vít M5x10 và đai ốc T từ dưới lên, qua lỗ lớn ở đáy.\nNẹp góc trước: mỗi bên ba vít M5x10 vào rãnh trước của cột, mặt ngoài nằm ngang mặt tấm hông.\nVỏ sau: mỗi nửa năm vít M5x10, ba vào cột, hai vào thanh ngang. Lỗ tròn phải trùng công tắc nguồn. Muốn tới mạch từ phía sau thì tháo nửa bên đó.\nNắp nóc: bốn vít M3x8 vào ren đồng ở tai nẹp nóc. Góc khuyết ôm hộp nút dừng khẩn, không được chạm nút.\nSiết vừa tay để nhựa không nứt. Chạy thử tay càng thật chậm hết hành trình, xem có chạm ốp mũi không.",
+   "note": "Bốn loại chi tiết in PETG-CF, cạnh ngoài đã vát 45 độ. In úp mặt ngoài xuống bàn, không cần giá đỡ. Nắp nóc rộng 334 x 305 mm, gần kín bàn máy H2S, nên đừng thêm viền.\nVỏ chỉ để che: không nhấc, không kéo robot bằng vỏ.\nỐp mũi: lồng hốc vào đầu thanh dọc, bắt một vít M5x10 và đai ốc T từ dưới lên, qua lỗ lớn ở đáy.\nNẹp góc trước: mỗi bên ba vít M5x10 vào rãnh trước của cột, mặt ngoài nằm ngang mặt tấm hông.\nVỏ sau: mỗi nửa bốn vít M5x10 vào hai thanh ngang và một vít M3x8 vào ren đồng ở đuôi nẹp nóc. Lỗ tròn phải trùng công tắc nguồn. Muốn tới mạch từ phía sau thì tháo nửa bên đó.\nNắp nóc: bốn vít M3x8 vào ren đồng ở tai nẹp nóc. Góc khuyết ôm hộp nút dừng khẩn, không được chạm nút.\nSiết vừa tay để nhựa không nứt. Chạy thử tay càng thật chậm hết hành trình, xem có chạm ốp mũi không.",
    "moves": [
     {
      "add": "vo.mui_phai",

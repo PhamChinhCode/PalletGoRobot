@@ -8,8 +8,8 @@ part "Tấm hông trái, có cửa pin" {
   param day: length = 2 in 1.5..3 "Bề dày"
   // Góc dưới phía trước vát 45 độ. Tấm chịu cắt thay thanh chéo. x = chiều dọc robot, y = chiều cao. Mép dưới khoét theo bánh để tháo tấm mà không phải tháo bánh
   // Cửa pin 97 x 113 để nắp nằm lọt vào trong; trên và dưới cửa có bốn lỗ M3 đầu chìm bắt hai thanh đỡ nắp ở mặt trong
-  // Mép trên và mép sau cách nẹp nóc, vỏ sau 0,5 mm để sườn xe liền một mặt phẳng
-  sketch v on xy { r = rect(309.8, 242.5, center: [143.9, 121.25], corner: 2) - polygon([[-12, 7], [-12, -1], [-4, -1]]) - circle(d: 106, center: [244, -39.5]) - rect(97, 113, center: [166.5, 70.25], corner: 4) }
+  // Mép trên và mép sau cách nẹp nóc, vỏ sau 0,5 mm để sườn xe liền một mặt phẳng; hai góc trên để vuông cho khít góc nẹp
+  sketch v on xy { r = rect(309.8, 242.5, center: [143.9, 121.25], corner: 2) + repeat(rect(4, 4), at: [[-9, 240.5], [296.8, 240.5]]) - polygon([[-12, 7], [-12, -1], [-4, -1]]) - circle(d: 106, center: [244, -39.5]) - rect(97, 113, center: [166.5, 70.25], corner: 4) }
   tam = extrude(v, day)
   // Khe gió dưới và trên cho mạch đặt bên trong. Tháo tấm này là tới được mọi mạch
   sketch thong_gio on tam.top { r = repeat(slot(from: [0, 0], to: [10, 22], width: 5), at: [[36, 46], [53.33, 46], [70.67, 46], [88, 46], [226.67, 46], [244, 46], [36, 190], [53.33, 190], [70.67, 190], [88, 190], [105.33, 190], [122.67, 190], [140, 190], [157.33, 190], [174.67, 190], [192, 190], [209.33, 190], [226.67, 190], [244, 190]]) }

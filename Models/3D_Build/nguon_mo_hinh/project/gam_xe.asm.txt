@@ -130,6 +130,6 @@ assembly "Gầm xe và khoang điện" {
 
   // Nút dừng khẩn trên nẹp nóc sau bên phải, ngay trên cột
   use dung_khan = part("nut_dung_khan.part")
-  frame cho_dung_khan = place(origin: [170, 248, 351], z: [0, 0, 1], x: [1, 0, 0])
+  frame cho_dung_khan = place(origin: [168, 248, 351], z: [0, 0, 1], x: [1, 0, 0])
   joint bat_dung_khan = fixed(cho_dung_khan, dung_khan.o, same_way: true)
 }

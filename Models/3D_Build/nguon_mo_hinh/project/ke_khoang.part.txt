@@ -5,7 +5,7 @@ part "Ke bắt má khoang" {
   made by laser then bend
 
   // Gốc ở góc má - thanh ngang, z = 0 là mặt đai. Lỗ cánh thanh ngang trúng tâm rãnh 2020
-  sketch a on xz { r = rect(22, 27, center: [11, -16.5], corner: 1) }
+  sketch a on xz { r = rect(20, 27, center: [10, -16.5], corner: 1) }
   canh_ngang = extrude(a, 3, down: true)
   sketch b on yz { r = rect(22, 15.5, center: [11, -22.25], corner: 1) }
   canh_ma = extrude(b, 3)

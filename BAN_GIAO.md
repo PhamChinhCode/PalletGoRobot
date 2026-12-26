@@ -16,19 +16,22 @@
 - Ảnh người dùng gửi chỉ là mẫu, thiết kế sao cho hợp với robot.
 
 ## Trạng thái
-- Kích thước thu gọn 508×493 mm (551 tính cả càng), nặng khoảng 17,4 kg.
+- Kích thước thu gọn 508×493 mm (551 tính cả càng), nặng khoảng 18 kg.
 - Pin: hai khối 4S2P BAK INR21700-45D, mỗi hộp bên hông một khối, thân tối đa 94×52×78 mm kể cả BMS, rút ngang qua cửa hông. Khối phải nuôi động cơ và bo, khối trái nuôi Jetson. **Không nối song song.**
 - Nắp cửa pin phẳng với tấm hông, tì lên hai thanh đỡ thép ở mặt trong, giữ bằng hai vít M3 đầu chìm (cần lục giác 2 mm để thay pin).
 - Trụ càng quay từ -180 tới 180°, vào khoang bằng cả hai chiều. Đai 260 mm ăn răng quanh puly vành 107 răng, cữ cứng ở khoảng 183°, công tắc gốc loại con lăn ở 0°: công tắc nằm úp dưới tấm đế trụ, quay cùng trụ; vấu in đứng yên trên nhôm tay trái. Ổ xoay là hàng mua RU42 (20×70×12 mm), vành ngoài lỗ trơn: sáu vít M3x25 từ trên xuống, xuyên puly vành và ổ, ăn ren M3 ở tấm mũi tay.
 - Bốn động cơ băng tải GA25 nối thẳng trục sau, sát đuôi xe.
-- Tấm gá bánh là nhôm 6061-T6 dày 4 mm, có tai dưới: hai tấm trước nối vào đầu dầm trước qua ống đệm 20 mm và vít M5x45, hai tấm sau nối nhau bằng dầm đuôi 2020 dài 380 mm và vít M5x20. **Không được bỏ điểm giữ này**: chỉ ba vít trên rãnh thì rãnh nhôm 2020 bắt đầu biến dạng khi kênh một bánh (127 N đứng, 60 N ngang). Có tai, tính gần đúng trên mô hình ghép liền thì phần nhôm còn hệ số khoảng 2 khi vấp gờ (250 N đứng, 100 N ngang, 100 N dọc); chưa thử thật.
+- Chân trụ nằm trong đế ôm phay liền khối từ nhôm 6061 (`chan_tru`), cao 90 mm, bắt bốn vít M4x20 xuyên tấm đế xuống moay ơ; thay hai ke chấn 3 mm. Mô phỏng gần đúng: đỉnh trụ lắc ít đi khoảng một nửa.
+- Gối trên vít me phay từ nhôm 6061, úp lên đỉnh trụ như chữ U: hai vít M5x8 mỗi bên và một vít M5x16 từ trên xuống. Trụ nhôm dài 325 mm để đỉnh vẫn cao 432 mm.
+- Má khoang nhôm dày 5 mm. Mỗi đầu má có pad chữ L bắt lên thanh ngang; riêng đầu trước má giữa bắt vào lưỡi của gờ chặn bằng hai vít M3x12 và đai ốc vuông, vì hai bên chỉ hở pallet 2,5 mm.
+- Tấm gá bánh là inox 304 dày 4 mm (nằm thấp để bù phần má khoang nặng thêm, **đừng đổi về nhôm**), có tai dưới: hai tấm trước nối vào đầu dầm trước qua ống đệm 20 mm và vít M5x45, hai tấm sau nối nhau bằng dầm đuôi 2020 dài 380 mm và vít M5x20. **Không được bỏ điểm giữ này**: chỉ ba vít trên rãnh thì rãnh nhôm 2020 bắt đầu biến dạng khi kênh một bánh (127 N đứng, 60 N ngang). Có tai, tính gần đúng trên mô hình ghép liền thì phần nhôm còn hệ số khoảng 2 khi vấp gờ (250 N đứng, 100 N ngang, 100 N dọc); chưa thử thật.
 - Va chạm, dây điện và 30 phép thử độ bền đạt **trên máy tính**. Chưa có gì được lắp thật.
 - Bộ trục bánh thử: `Models/3D_Build/V0.1/bo_truc_banh_thu`, xem `HUONG_DAN.md`.
 - Bốn thanh dò line ở bốn cạnh gầm; hai thanh hông nằm giữa hai trục bánh. Mạch: `RobotControl/Hardware/LineSensor`, chưa thử mạch thật. Địa chỉ I2C: trước 0x10, sau 0x11, phải 0x12, trái 0x13.
 - Vỏ in PETG-CF, cạnh ngoài vát 45°: vỏ sau hai nửa, nắp nóc, hai nẹp góc trước, hai ốp mũi. Vỏ chỉ để che, không nhấc robot bằng vỏ; chưa thử độ bền riêng. **Ốp mũi in đặc để bù trọng lượng, đừng in rỗng**; thêm đồ nặng ở nóc hoặc đuôi xe thì phải tính lại độ lật.
 
 ## Giới hạn khi vận hành
-- Phanh khi lùi, đầy hàng, càng cao chỉ vừa đạt (bắt đầu lật ở khoảng 9,77 m/s², ước tính sau khi thêm dầm đuôi, trước đó 9,80; mức cần đạt 9,75; trước khi có vỏ là 9,86): hạ càng trước rồi mới lùi, giới hạn tốc độ lùi.
+- Phanh khi lùi, đầy hàng, càng cao chỉ vừa đạt (bắt đầu lật ở 9,83–9,96 m/s² tùy độ cao trọng tâm hàng; mức cần đạt 9,75. Tính tay từ trọng tâm mô hình, thay cho các số 9,80 và 9,86 ghi trước đây): hạ càng trước rồi mới lùi, giới hạn tốc độ lùi.
 - Chạy khi tay thò ra: dưới 0,3 m/s.
 - Khóa liên động: trụ quay trong -180..180°, chỉ khi x = 0, càng ≥ 156,5 và tay thò ≥ 122 mm (không tải) hoặc ≥ 132 mm (có tải); càng dưới 45 mm chỉ khi hướng thẳng trước; nâng tối đa 297 mm.
 

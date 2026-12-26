@@ -21,13 +21,18 @@
      "note": "Ghi chiều dài lên từng đoạn bằng bút lông.\nNhiều cửa hàng nhận cắt sẵn; nếu đặt cắt thì yêu cầu sai số không quá 0,2 mm."
     },
     "title": "Cắt nhôm 2020",
-    "note": "Các thanh cùng loại phải dài bằng nhau: kẹp chung và cắt theo cữ chặn.\nDũa bavia. Taro M5 lỗ giữa ở hai đầu mọi thanh 340, cột 248, dầm 330, tay 380, dầm đuôi 380 và trụ 330 cả hai đầu. Hai đầu dầm trước và dầm đuôi taro sâu 20 mm.\nKhoan lỗ 5 mm xuyên thanh đối diện ở mỗi mối nối ngầm để luồn lục giác.",
+    "note": "Các thanh cùng loại phải dài bằng nhau: kẹp chung và cắt theo cữ chặn.\nDũa bavia. Taro M5 lỗ giữa ở hai đầu mọi thanh 340, cột 248, dầm 330, tay 380, dầm đuôi 380 và trụ 325 cả hai đầu. Hai đầu dầm trước và dầm đuôi taro sâu 20 mm.\nKhoan lỗ 5 mm xuyên thanh đối diện ở mỗi mối nối ngầm để luồn lục giác.",
     "with": "circular"
    }
   },
   {
    "name": "Nhôm tấm cắt laser theo file",
-   "note": "Tấm gá, má khoang, tấm xe, tấm hông, má hông, khay mạch, tấm mũi tay. Tải file ở mục Parts. Tấm có hốc hoặc bẻ góc thì gửi file STEP.",
+   "note": "Má khoang (dày 5 mm), tấm xe, tấm hông, má hông, khay mạch, tấm mũi tay, ke và pad chữ L của má khoang. Tải file ở mục Parts. Tấm có hốc hoặc bẻ góc thì gửi file STEP.",
+   "count": 1
+  },
+  {
+   "name": "Đế ôm chân trụ, phay CNC từ khối nhôm 6061 khoảng 50 x 60 x 95 mm",
+   "note": "Gửi file STEP. Lòng ôm trụ rộng 20,1 mm, mặt đáy và mặt áp trụ phải vuông góc",
    "count": 1
   },
   {
@@ -72,7 +77,7 @@
    ],
    "step": {
     "title": "Cắt nhôm góc cho ke chặn sau",
-    "note": "Bốn đoạn 90 mm. Dũa bavia, khoan hai lỗ 5,4 mm.",
+    "note": "Bốn đoạn 60 mm. Dũa bavia, khoan hai lỗ 5,4 mm.",
     "with": "hand"
    }
   },
@@ -93,16 +98,16 @@
   {
    "name": "Vít M5x12 đầu nấm lục giác",
    "note": "Cho các mối nối ngầm",
-   "count": 40
+   "count": 43
   },
   {
    "name": "Vít M5x8 và M5x10 đầu nấm",
-   "note": "Tấm hông, tấm gá, gá in 3D",
-   "count": 98
+   "note": "Tấm hông, tấm gá, gá in 3D, đế pad đầu má khoang",
+   "count": 110
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6, M5",
-   "count": 108
+   "count": 125
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6, M3",
@@ -145,13 +150,53 @@
    "count": 6
   },
   {
-   "name": "Vít M5x10 và M5x16 đầu chìm",
-   "note": "Tấm mũi tay, chân trụ, gối trên vít me",
-   "count": 18
+   "name": "Vít M5x8, M5x10 và M5x16 đầu chìm",
+   "note": "Tấm mũi tay, chân trụ; gối trên vít me: bốn M5x8 và một M5x16",
+   "count": 21
   },
   {
    "name": "Vít M5x20 và đai ốc M5 tự hãm",
    "note": "Gá puly căng trục ngang vào má hông",
+   "count": 4
+  },
+  {
+   "name": "Đai ốc M3 vuông 5,5 x 1,8 (DIN 562) và vít M3x12",
+   "note": "Đầu trước má khoang giữa bắt vào gờ chặn",
+   "count": 4
+  },
+  {
+   "name": "Long đen M3 7 x 1 mm",
+   "note": "Giữa má khoang và đệm silicone của động cơ băng tải",
+   "count": 8
+  },
+  {
+   "name": "Bốn tấm gá bánh inox 304 dày 4 mm, cắt laser",
+   "note": "Hai tấm lỗ tai 37 mm, hai tấm lỗ tai 46 mm. Dùng inox để hạ trọng tâm, đừng đổi sang nhôm",
+   "count": 1
+  },
+  {
+   "name": "Vít M4x20 đầu chìm",
+   "note": "Đế ôm chân trụ xuống moay ơ",
+   "count": 4
+  },
+  {
+   "name": "Vít M4x16 đầu chìm và đai ốc M4 tự hãm",
+   "note": "Pad đầu má khoang ngoài, đầu vít chìm ở mặt trong làn",
+   "count": 8
+  },
+  {
+   "name": "Vít M4x20 đầu nấm và đai ốc M4 tự hãm",
+   "note": "Hai pad sau kẹp má khoang giữa, mỗi tầng một vít",
+   "count": 2
+  },
+  {
+   "name": "Vít M5x16 đầu nấm và đai ốc M5 tự hãm",
+   "note": "Ke dưới của má khoang ngoài",
+   "count": 8
+  },
+  {
+   "name": "Vít M3x14 và đai ốc M3",
+   "note": "Hai gối trục sau kẹp má khoang giữa",
    "count": 4
   },
   {
@@ -827,7 +872,7 @@
   },
   {
    "title": "Lắp máng và hai đai của làn phải",
-   "note": "Ấn vòng bi MR105 vào gối in 3D rồi áp gối cạnh máng.\nLồng hai đai 10 mm quanh máng, mặt răng vào trong, rồi đặt bốn puly vào lòng đai. Hai puly đầu trước là loại có vòng bi, quay trơn trên trục.\nMáng bắt vào má bằng ba vít M3x10.\nDán băng PTFE lên hai đường trượt trước khi lồng đai.",
+   "note": "Ấn vòng bi MR105 vào gối in 3D rồi áp gối cạnh máng.\nLồng hai đai 10 mm quanh máng, mặt răng vào trong, rồi đặt bốn puly vào lòng đai. Hai puly đầu trước là loại có vòng bi, quay trơn trên trục.\nMáng bắt vào má dày 5 mm bằng ba vít M3x10 kèm long đen 0,5 mm, ăn vào máng gần 5 mm; vít dài hơn sẽ chạm đáy lỗ.\nDán băng PTFE lên hai đường trượt trước khi lồng đai.",
    "moves": [
     {
      "add": "tang_1.mang_phai",
@@ -863,7 +908,7 @@
   },
   {
    "title": "Úp má giữa và xỏ trục sau",
-   "note": "Dán khớp thép vào trục sau 102 mm trước, làm trên bàn: lau sạch bằng cồn, bôi keo Loctite 638, đẩy trục vào lỗ 5 mm hết cỡ và để đủ giờ ghi trên chai. Đừng để keo tràn sang lỗ 4 mm.\nGối trục sau có vòng bi MR105 áp vào mặt trong của má giữa, mỗi làn một gối.\nÚp má giữa, bắt vào máng rồi xỏ trục từ phía ngoài qua ổ MR128, qua hai puly vào vòng bi của gối. Đầu trục nằm đúng tâm lỗ 8 mm của má giữa và không được chạm má.\nMỗi làn có trục và vòng bi riêng nên hai làn chạy độc lập. Quay tay phải nhẹ.",
+   "note": "Dán khớp thép vào trục sau 101 mm trước, làm trên bàn: lau sạch bằng cồn, bôi keo Loctite 638, đẩy trục vào lỗ 5 mm hết cỡ và để đủ giờ ghi trên chai. Đừng để keo tràn sang lỗ 4 mm.\nGối trục sau có vòng bi MR105 áp vào mặt trong của má giữa, mỗi làn một gối.\nÚp má giữa, bắt vào máng rồi xỏ trục từ phía ngoài qua ổ MR128, qua hai puly vào vòng bi của gối. Đầu trục nằm đúng tâm lỗ 8 mm của má giữa và không được chạm má.\nMỗi làn có trục và vòng bi riêng nên hai làn chạy độc lập. Quay tay phải nhẹ.",
    "moves": [
     {
      "add": "tang_1.bi_giua",
@@ -897,7 +942,7 @@
   },
   {
    "title": "Lắp làn trái và khép má ngoài",
-   "note": "Làm giống làn phải: máng, hai đai, bốn puly.\nẤn vòng bi và bắt ke sau vào mặt trong má ngoài trái, úp vào, rồi xỏ trục sau và trục trước dài 223 mm.\nHai vít M3 xuyên qua má giữa bắt chung hai gối trục sau.\nSiết vít hãm puly khi đai đã thẳng.",
+   "note": "Làm giống làn phải: máng, hai đai, bốn puly.\nẤn vòng bi và bắt ke sau vào mặt trong má ngoài trái, úp vào, rồi xỏ trục sau và trục trước dài 227 mm.\nHai vít M3x14 xuyên qua má giữa bắt chung hai gối trục sau.\nSiết vít hãm puly khi đai đã thẳng.",
    "moves": [
     {
      "add": "tang_1.bi_giua_trai",
@@ -977,7 +1022,7 @@
   },
   {
    "title": "Gắn động cơ khoang, cảm biến và ke",
-   "note": "Động cơ GA25 nằm thẳng hàng với trục sau, sát đuôi xe, không còn đai kéo riêng.\nBắt tấm treo vào mặt động cơ bằng hai vít M3x6 đầu chìm. Đặt hai ống đệm 3 mm và hai vòng silicone lên má khoang.\nĐút trục động cơ vào lỗ 4 mm của khớp, xoay cho mặt vát quay lên, siết vít hãm M3x3 từ phía trên, giữa puly và má khoang.\nSau cùng mới siết hai vít M3x12 có đệm silicone và long đen: thân động cơ phải nhúc nhích được một chút. Siết cứng thì hộp số phải gánh lệch tâm.\nTháo động cơ: nới vít hãm, gỡ hai vít M3x12, rút thẳng ra ngoài.\nCảm biến ở cửa và cuối làn dùng để dừng pallet đúng chỗ.\nMá giữa có hai ke sau kẹp hai mặt: một vít M5x20 xuyên qua ke, má, ke rồi siết đai ốc tự hãm. Cánh kia của mỗi ke bắt vào thanh ngang bằng vít M5x10 và đai ốc T.",
+   "note": "Động cơ GA25 nằm thẳng hàng với trục sau, sát đuôi xe, không còn đai kéo riêng.\nBắt tấm treo vào mặt động cơ bằng hai vít M3x6 đầu chìm. Đặt hai long đen M3 dày 1 mm và hai vòng silicone lên má khoang.\nĐút trục động cơ vào lỗ 4 mm của khớp, xoay cho mặt vát quay lên, siết vít hãm M3x3 từ phía trên, giữa puly và má khoang.\nSau cùng mới siết hai vít M3x12 có đệm silicone và long đen: thân động cơ phải nhúc nhích được một chút. Siết cứng thì hộp số phải gánh lệch tâm.\nTháo động cơ: nới vít hãm, gỡ hai vít M3x12, rút thẳng ra ngoài.\nCảm biến ở cửa và cuối làn dùng để dừng pallet đúng chỗ.\nKe dưới của má ngoài: vít M5x16 và đai ốc tự hãm.\nPad chữ L ở đầu má, đế nằm trên thanh ngang: má ngoài có một pad trước và một pad sau ở mặt ngoài, vít M4x16 đầu chìm từ mặt trong làn ra, đai ốc tự hãm phía ngoài. Đầu sau má giữa có hai pad kẹp hai mặt, chung một vít M4x20. Đầu trước má giữa không có pad, bắt vào gờ chặn ở bước sau. Vít M4 mới chỉ vặn tay.\nMá giữa có hai ke sau kẹp hai mặt: một vít M5x20 xuyên qua ke, má, ke rồi vặn đai ốc tự hãm vừa chạm. Cánh kia của mỗi ke bắt vào thanh ngang bằng vít M5x10 và đai ốc T.",
    "moves": [
     {
      "add": "tang_1.ga_dc",
@@ -1087,6 +1132,33 @@
      "on": "tang_1.ngoai_trai",
      "from": "-x",
      "by": "screw"
+    },
+    {
+     "add": [
+      "tang_1.ke_dau[0]",
+      "tang_1.ke_dau_doi[1]"
+     ],
+     "on": "tang_1.ngoai_phai",
+     "from": "+x",
+     "by": "screw"
+    },
+    {
+     "add": [
+      "tang_1.ke_dau_doi[0]",
+      "tang_1.ke_dau[1]"
+     ],
+     "on": "tang_1.ngoai_trai",
+     "from": "-x",
+     "by": "screw"
+    },
+    {
+     "add": [
+      "tang_1.ke_dau_doi[2]",
+      "tang_1.ke_dau[2]"
+     ],
+     "on": "tang_1.giua",
+     "from": "+y",
+     "by": "screw"
     }
    ]
   },
@@ -1117,7 +1189,7 @@
   },
   {
    "title": "Đặt tầng khoang thứ nhất",
-   "note": "Thả tầng khoang xuống hai thanh ngang và bắt các ke.\nPhải lắp tầng này trước khi lắp hai thanh ngang bên trên.\nQuay tay từng làn: đai phải chạy nhẹ và đều.",
+   "note": "Bỏ sẵn sáu đai ốc T M5 vào rãnh trên của hai thanh ngang rồi thả tầng khoang xuống.\nẤn cho cả ba má tì sát mặt thanh, rồi siết theo thứ tự: sáu vít M5x8 ở đế pad, vít M5x10 của ke vào mặt bên thanh ngang, sau cùng mới tới vít M4 của pad và vít M5 của ke xuyên qua má. Đế hay ke còn hở thì chêm long đen, đừng dùng vít kéo cong má.\nPhải lắp tầng này trước khi lắp hai thanh ngang bên trên.\nQuay tay từng làn: đai phải chạy nhẹ và đều.",
    "moves": [
     {
      "add": "tang_1",
@@ -1129,7 +1201,7 @@
   },
   {
    "title": "Lắp thanh ngang và tầng khoang thứ hai",
-   "note": "Lắp hai thanh ngang, cao hơn tầng một 140 mm.\nLàm tầng khoang thứ hai giống hệt tầng một rồi thả xuống.",
+   "note": "Lắp hai thanh ngang, cao hơn tầng một 140 mm.\nLàm tầng khoang thứ hai giống hệt tầng một, có đủ sáu pad đầu má, rồi thả xuống và siết theo cùng thứ tự.",
    "moves": [
     {
      "add": [
@@ -1160,7 +1232,7 @@
   },
   {
    "title": "Bắt ke chặn sau",
-   "note": "Ở cuối mỗi làn bắt một ke nhôm góc lên thanh ngang sau, giữ pallet khi robot phanh lúc lùi.\nThử tay: đẩy pallet ra sau, chân pallet phải tựa vào ke.",
+   "note": "Ở cuối mỗi làn bắt một ke nhôm góc dài 60 mm lên thanh ngang sau, nằm giữa hai pad và không chạm pad, giữ pallet khi robot phanh lúc lùi.\nThử tay: đẩy pallet ra sau, chân pallet phải tựa vào ke.",
    "moves": [
     {
      "add": [
@@ -1184,7 +1256,7 @@
   },
   {
    "title": "Bắt hai gờ chặn ở cửa khoang",
-   "note": "Mỗi gờ bắt ba vít M5x10 và đai ốc T vào rãnh trước của thanh ngang, dưới cửa mỗi tầng.\nChỉnh đỉnh răng cao hơn mặt đai 16 mm rồi siết; lá càng đi lọt giữa các răng.\nThử tay: đẩy pallet ra trước, chân pallet phải tựa vào răng.",
+   "note": "Mỗi gờ bắt ba vít M5x10 và đai ốc T vào rãnh trước của thanh ngang, dưới cửa mỗi tầng.\nBa vít này để lỏng trước. Nhét hai đai ốc M3 vuông vào khe ở đầu má giữa, bắt hai vít M3x12 từ lưỡi gờ vào, kiểm tra đỉnh răng cao hơn mặt đai 16 mm, rồi siết ba vít M5 trước, hai vít M3 sau; lá càng đi lọt giữa các răng.\nThử tay: đẩy pallet ra trước, chân pallet phải tựa vào răng.",
    "moves": [
     {
      "add": "khung.gio_chan[0]",
@@ -1603,7 +1675,7 @@
   },
   {
    "title": "Ráp trụ lên tấm đế",
-   "note": "Kéo tay ra hết cỡ trước để có chỗ làm.\nTrụ 330 mm: vít M5x16 đầu chìm từ dưới tấm đế vào lỗ taro giữa trụ, thêm hai ke thấp ở bên trái và phía sau.\nẤn một vòng bi 688 vào hốc trên tấm đế. Bắt ray MGN12 dài 333 lên mặt trước trụ.\nKiểm tra vuông bằng ê ke: sai ở đây sẽ nhân lên ở mũi càng.",
+   "note": "Kéo tay ra hết cỡ trước để có chỗ làm.\nTrụ 325 mm: vít M5x16 đầu chìm từ dưới tấm đế vào lỗ taro giữa trụ, vặn vừa chạm.\nBỏ sẵn ba đai ốc T vào rãnh sau và hai vào rãnh trái của trụ, rồi ốp đế ôm chân trụ từ phía sau. Trình tự siết: hai vít M4x12 đầu chìm từ dưới tấm đế lên, vít M5x16 giữa, ba vít M5x12 phía sau, sau cùng hai vít M5x10 bên trái. Bôi keo khóa ren loại vừa.\nBốn lỗ chìm trên đế ôm để trống: chúng bắt xuống moay ơ khi đặt trụ lên ổ xoay.\nẤn một vòng bi 688 vào hốc trên tấm đế. Bắt ray MGN12 dài 333 lên mặt trước trụ.\nKiểm tra vuông bằng ê ke: sai ở đây sẽ nhân lên ở mũi càng.",
    "moves": [
     {
      "add": "tru.tru",
@@ -1612,13 +1684,7 @@
      "by": "screw"
     },
     {
-     "add": "tru.ke[0]",
-     "on": "tru.de",
-     "from": "-x",
-     "by": "screw"
-    },
-    {
-     "add": "tru.ke[1]",
+     "add": "tru.chan",
      "on": "tru.de",
      "from": "+y",
      "by": "screw"
@@ -1706,7 +1772,7 @@
   },
   {
    "title": "Đặt trụ lên ổ xoay",
-   "note": "Bắt vấu công tắc gốc (in 3D) lên nhôm trái bằng một vít M3x8 đầu nấm và đai ốc T, gờ dưới lọt vào rãnh nhôm để vấu không xoay. Chưa siết chặt.\nLồng đai kín 260 mm quanh vành răng của puly trên tay. Puly này đứng yên, đai không kẹp vào đâu cả: chỉ ăn răng, nhờ vậy trụ quay được trọn vòng.\nHạ tấm đế cùng trụ xuống moay ơ, cho puly động cơ lọt vào vòng đai, rồi siết bốn vít M4x12 đầu chìm từ trên.\nKéo động cơ quay ra ngoài khoảng 0,3 mm cho đai căng rồi siết bốn vít. Đai chùng sẽ nhảy răng và mất vị trí.\nQuay càng thẳng ra trước, trượt vấu dọc rãnh tới khi công tắc kêu tách rồi siết. Vít nằm sau mép tấm đế nên vặn được từ trên.\nThử xoay tay từ 0 tới 180 độ về cả hai phía: puly nhỏ và đai phải lướt trên nhôm tay, hở khoảng 1 mm, con lăn phải trèo qua vấu êm từ cả hai phía.",
+   "note": "Bắt vấu công tắc gốc (in 3D) lên nhôm trái bằng một vít M3x8 đầu nấm và đai ốc T, gờ dưới lọt vào rãnh nhôm để vấu không xoay. Chưa siết chặt.\nLồng đai kín 260 mm quanh vành răng của puly trên tay. Puly này đứng yên, đai không kẹp vào đâu cả: chỉ ăn răng, nhờ vậy trụ quay được trọn vòng.\nHạ tấm đế cùng trụ xuống moay ơ, cho puly động cơ lọt vào vòng đai, rồi siết bốn vít M4x20 đầu chìm từ trên, xuyên đế ôm chân trụ và tấm đế xuống ren moay ơ. Siết chéo, bôi keo khóa ren loại vừa.\nKéo động cơ quay ra ngoài khoảng 0,3 mm cho đai căng rồi siết bốn vít. Đai chùng sẽ nhảy răng và mất vị trí.\nQuay càng thẳng ra trước, trượt vấu dọc rãnh tới khi công tắc kêu tách rồi siết. Vít nằm sau mép tấm đế nên vặn được từ trên.\nThử xoay tay từ 0 tới 180 độ về cả hai phía: puly nhỏ và đai phải lướt trên nhôm tay, hở khoảng 1 mm, con lăn phải trèo qua vấu êm từ cả hai phía.",
    "moves": [
     {
      "add": "tay.vau_goc",
@@ -1782,7 +1848,7 @@
   },
   {
    "title": "Vặn vít me và lắp gối trên",
-   "note": "Cắt vít me còn 336 mm, dũa vát đầu ren.\nẤn vòng bi 688 vào gối trên, bắt gối vào rãnh phải của trụ bằng hai vít M5x8 đầu chìm.\nVặn vít me từ trên xuống qua vòng bi trên và đai ốc đồng. Trước khi cắm vào vòng bi ở đế, xỏ puly 20 răng đã lồng đai kín 160 mm.\nLồng đai qua puly động cơ, kéo động cơ cho căng rồi siết ba vít.\nVít me phải là loại T8 bước 2, một đầu mối. Loại bước 8 thường gặp sẽ để xe tụt khi mất điện.",
+   "note": "Cắt vít me còn 336 mm, dũa vát đầu ren.\nẤn vòng bi 688 vào gối trên, rồi úp gối lên đỉnh trụ như chữ U lộn ngược.\nBỏ sẵn hai đai ốc T vào rãnh phải và hai vào rãnh trái. Vặn lỏng hai vít M5x8 đầu chìm mỗi bên, siết vít M5x16 đầu chìm từ trên xuống lỗ ren ở đầu trụ cho gối ngồi sát, siết hai vít bên phải, sau cùng mới siết bên trái. Bên trái còn hở thì chêm lá mỏng, đừng kéo cong tai.\nVặn vít me từ trên xuống qua vòng bi trên và đai ốc đồng. Trước khi cắm vào vòng bi ở đế, xỏ puly 20 răng đã lồng đai kín 160 mm.\nLồng đai qua puly động cơ, kéo động cơ cho căng rồi siết ba vít.\nVít me phải là loại T8 bước 2, một đầu mối. Loại bước 8 thường gặp sẽ để xe tụt khi mất điện.",
    "moves": [
     {
      "add": "tru.bi[1]",
@@ -1793,13 +1859,13 @@
     {
      "add": "tru.goi_tren",
      "on": "tru.tru",
-     "from": "+x",
+     "from": "+z",
      "by": "screw"
     },
     {
      "add": "tru.puly_vit",
      "on": "tru.bi[0]",
-     "from": "+z"
+     "from": "+x"
     },
     {
      "add": "tru.dai_nang",

@@ -5,8 +5,8 @@ part "Ke chặn cuối làn" {
   made by saw then drill
 
   // Nhôm góc L 40x20x2; gốc ở mặt trên thanh ngang sau, mép trước của thanh
-  sketch v on yz(-45) { r = polygon([[0, 0], [20, 0], [20, 2], [2, 2], [2, 40], [0, 40]]) }
-  than = extrude(v, 90)
-  lo = hole(than.bottom, at: [[-30, -11], [30, -11]], d: 5.4)
+  sketch v on yz(-30) { r = polygon([[0, 0], [20, 0], [20, 2], [2, 2], [2, 40], [0, 40]]) }
+  than = extrude(v, 60)
+  lo = hole(than.bottom, at: [[-20, -11], [20, -11]], d: 5.4)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

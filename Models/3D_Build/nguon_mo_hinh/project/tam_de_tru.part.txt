@@ -10,7 +10,7 @@ part "Tấm đế trụ" {
   let vien = [[-38.5, -40.5], [-16, -40.5], [-16, -36], [16, -36], [16, -40.5], [38.5, -40.5], [77, 5], [77, 49], [-77, 49], [-77, 5]]
   sketch v on xy { r = round(polygon(vien) & circle(r: 86), 2) - rect(44, 14, center: [0, 33.5], corner: 5) }
   tam = extrude(v, day)
-  lo_moay_o = hole(tam.top, at: [[15.000, 0.000], [7.500, 12.990], [-7.500, 12.990], [-15.000, 0.000]], d: 4.4, countersink_d: 8.6)
+  lo_moay_o = hole(tam.top, at: [[15.000, 0.000], [7.500, 12.990], [-7.500, 12.990], [-15.000, 0.000]], d: 4.4)
   lo_tru = hole(tam.bottom, at: [0, 26], d: 5.4, countersink_d: 10.5)
   lo_ke = hole(tam.bottom, at: [[-20, 26], [0, 6]], d: 4.4, countersink_d: 8.6)
   lo_bi = hole(tam.top, at: [26, -28], d: 10, counterbore_d: 16, counterbore_depth: 5)
@@ -20,6 +20,6 @@ part "Tấm đế trụ" {
   lo_cot = cut(l)
   // Công tắc gốc trục quay nằm úp dưới tấm
   lo_goc = hole(tam.bottom, at: [[-39.58, -37.46], [-33.48, -44.73]], thread: "M2")
-  lo_cong_tac = hole(tam.top, at: [-23.5, -8], thread: "M3")
+  lo_cong_tac = hole(tam.top, at: [-23.5, -10], thread: "M3")
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

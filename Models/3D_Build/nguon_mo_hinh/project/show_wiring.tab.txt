@@ -338,7 +338,7 @@
   {
    "name": "Dò line",
    "value": "4 thanh, I2C",
-   "note": "Bốn thanh tự làm ở bốn cạnh, mỗi thanh một STM32F103, 9 mắt, slave I2C 400 kHz trên I2C2 của F4 (PB10, PB11). Nối móc xích: F4, phải, trước, trái, sau. Địa chỉ: trước 0x10, sau 0x11, phải 0x12, trái 0x13. Thanh cần 5 V, khoảng 0,4 A cho cả bốn (ước tính): lấy từ 5V_HOST của bo nguồn, không lấy chân 3,3 V của cổng I2C2. Không lắp điện trở kéo lên trên thanh.",
+   "note": "Bốn thanh tự làm ở bốn cạnh, mỗi thanh một STM32F103, 9 mắt, slave I2C 100 kHz trên I2C2 của F4 (PB10, PB11). Nối móc xích: F4, phải, trước, trái, sau. Địa chỉ: trước 0x10, sau 0x11, phải 0x12, trái 0x13. Thanh cần 5 V, khoảng 0,4 A cho cả bốn (ước tính): lấy từ 5V_HOST của bo nguồn, không lấy chân 3,3 V của cổng I2C2. Không lắp điện trở kéo lên trên thanh.",
    "parts": [
     "gam.line",
     "gam.line_hong"

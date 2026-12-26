@@ -1,1 +1,1 @@
-{"title": "Bánh mecanum 97 mm theo file thật", "reason": "Thay bánh 101 mm vẽ gần đúng bằng bánh 97 x 48 mm từ file người dùng; hạ tâm trục 1,7 mm trên tấm gá để xe giữ nguyên độ cao so với sàn."}
+{"title": "Chốt I2C 100 kHz", "reason": "Dây nối bốn thanh dò line dài, nên bus chạy ở 100 kHz; sơ đồ dây và hướng dẫn lắp ghi khớp nhau."}

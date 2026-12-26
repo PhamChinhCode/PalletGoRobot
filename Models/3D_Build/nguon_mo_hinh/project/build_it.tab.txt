@@ -3152,7 +3152,7 @@
   },
   {
    "title": "Nối bốn thanh dò line",
-   "note": "Tín hiệu lấy ở cổng I2C2 của F4 (PB10, PB11), bo này đã có điện trở kéo lên. Không lắp thêm trên thanh.\nMỗi thanh có hai giắc song song, nên nối móc xích: F4, phải, trước, trái, sau. Không cần cáp chia.\nThứ tự chân trên thanh: 1 GND, 2 +5V, 3 SDA, 4 SCL.\nChân 2 của cổng I2C2 trên F4 là 3,3 V: đừng nối vào thanh, thanh cần 5 V.\nBốn thanh ăn khoảng 0,4 A (ước tính). Nhánh +5V_IO của F4 chỉ có cầu chì 0,5 A dùng chung, nên lấy 5 V từ ngõ 5V_HOST của bo nguồn, qua cầu chì 1 A. Nối chung GND. Đo dòng thật trước khi chốt.\nHàn cầu A0, A1 để mỗi thanh một địa chỉ: trước 0x10 hàn cả hai; sau 0x11 chỉ hàn A1; phải 0x12 chỉ hàn A0; trái 0x13 để hở cả hai.\nDây dài hơn trước, nếu bus lỗi ở 400 kHz thì hạ xuống 100 kHz.",
+   "note": "Tín hiệu lấy ở cổng I2C2 của F4 (PB10, PB11), bo này đã có điện trở kéo lên. Không lắp thêm trên thanh.\nMỗi thanh có hai giắc song song, nên nối móc xích: F4, phải, trước, trái, sau. Không cần cáp chia.\nThứ tự chân trên thanh: 1 GND, 2 +5V, 3 SDA, 4 SCL.\nChân 2 của cổng I2C2 trên F4 là 3,3 V: đừng nối vào thanh, thanh cần 5 V.\nBốn thanh ăn khoảng 0,4 A (ước tính). Nhánh +5V_IO của F4 chỉ có cầu chì 0,5 A dùng chung, nên lấy 5 V từ ngõ 5V_HOST của bo nguồn, qua cầu chì 1 A. Nối chung GND. Đo dòng thật trước khi chốt.\nHàn cầu A0, A1 để mỗi thanh một địa chỉ: trước 0x10 hàn cả hai; sau 0x11 chỉ hàn A1; phải 0x12 chỉ hàn A0; trái 0x13 để hở cả hai.\nDây dài hơn trước nên bus chạy ở 100 kHz.",
    "wires": [
     {
      "color": [

@@ -8,7 +8,7 @@ Mạch 144 × 30 mm, 2 lớp, vi điều khiển STM32F103C8T6 nằm chung. Châ
 | Một mắt | Quang trở GL5516 xuống GND, trở kéo 2.2k lên 3V3 analog, tụ lọc 100 nF. Nền trắng → ADC thấp, vạch đen → ADC cao |
 | LED | 9 LED trắng 3528 ở mặt dưới, mỗi LED một trở 330 Ω từ 5 V (khoảng 6 mA), sáng thường trực |
 | Nguồn | 5 V vào → AMS1117-3.3 → 3V3; 3V3 analog lọc qua ferrite |
-| Giao tiếp | I2C 400 kHz, 2 cổng XH-4P nối song song để móc tiếp 4 thanh |
+| Giao tiếp | I2C 100 kHz, 2 cổng XH-4P nối song song để móc tiếp 4 thanh |
 
 ## Dây nối
 Thứ tự chân J1/J2: **1 GND, 2 +5V, 3 SDA, 4 SCL**.

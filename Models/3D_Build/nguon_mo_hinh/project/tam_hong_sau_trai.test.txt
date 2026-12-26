@@ -1,21 +1,21 @@
 {
  "title": "Tấm hông trái, xô dọc 100 N",
- "format": "5.156",
+ "format": "5.159",
  "target": 2,
  "maxDeflection": "1 mm",
  "body": "vo.hong_sau_trai",
  "inputs": [],
  "partMaterial": "5052-H32",
  "madeFor": {
-  "loads": "source=d1fq3x9l2166136261;axis=z;parts=01e7y,7,0 021mu,9,0 0438j,1,0 0lk1z,1,0 0lx4i,3,0 0ovco,4,2 0x1xg,1,0 17as2,3,0 1ba7m,4,0 28ipb,1,0 298fn,1,0 2goxd,1,0 32t38,4,0 3nxl1,4,2 4236z,2,0 45rx1,1,0 4mgcx,2,0 5nh61,4,0 5rm1c,1,0 7c1d4,22,0 7c97l,1,0 7f4x8,1,0 7iwz0,2,0 85t90,2,0 9dly4,1,0 9dr1v,2,0 9n9i4,4,0 9tu6z,2,1 a7llz,2,0 a9fwt,4,0 aux6b,1,0 axrmv,1,0 b1fog,1,0 bmazg,1,0 bw8w9,6,0 c0nza,1,1 cm0gs,2,1 d032v,4,0 dhgfk,2,0 dvidh,1,0 dz7d6,4,0 ebd0z,1,0 fbdts,1,0 fdta9,10,0 fdu5c,2,0 ff9km,1,0 fmn5t,1,0 g6p13,1,0 gbpj6,1,0 hh42l,2,1 hjqh3,10,0 hs2ug,1,0 i26s2,20,0 iveck,4,1 iw3o2,4,0 j5vm2,1,0 jgm2l,4,0 jy82d,12,2 kaofq,1,0 kbst6,2,0 kp5mt,1,0 kv6ys,4,0 kvf50,1,0 lc8ja,1,0 lcdej,2,0 m7l5v,1,0 mfwqf,16,2 n536x,10,0 n5l9z,1,0 nayfb,2,1 o6xdn,1,0 oly6a,8,0 oozbh,1,0 os578,4,0 p6wkx,4,0 pa5w5,1,0 qgw7x,1,0 qh42z,2,0 r8zyv,40,0 rdfa3,2,1 s1owl,4,0 sk27b,1,0 spq63,1,0 szc9e,1,0 td667,1,0 txxp5,5,0 u9jyu,4,0 uq4ci,4,0 uxr4d,2,0 w9ddu,1,0 ww0yh,2,0 xlvf9,1,0 xpmtq,1,0 yjceu,2,0 yzn02,4,0 zhnak,1,1 zt17e,1,0 zt1d8,1,0 zt7eo,1,0 zzwhl,2,0;0ovco:contact=-297,11,-169.5,-169.5,-163.5,-163.5 0,241,17.8,116.8,23.8,122.8 0,2,0,0,2,2;3nxl1:contact=-297,11,-196.5,-196.5,-136.5,-136.5 0,241,0.8,113.3,27.3,139.8 0,2,0,0,0,0;9tu6z:contact=-297,11,-214.5,-118.5 0,241,14.3,126.3 0,2,0,2;c0nza:contact=-297,11,-297,11 0,241,223,241 0,2,0,2;cm0gs:contact=-297,11,-216.9,-116.1 0,241,28,112.9 0,2,0,0;hh42l:contact=-297,11,-213.5,-119.5 0,241,31,109 0,2,0,0;iveck:contact=-297,11,-297,-190.6 0,241,0,35.5 0,2,2,2;jy82d:contact=-297,11,-279,-29,-259,-9 0,241,0,0,15,15 0,2,0,0,0,0;mfwqf:contact=-297,11,-297,-9,-279,11 0,241,0,0,241,241 0,2,0,0,0,0;nayfb:contact=-297,11,-168.5,-146.5 0,241,87,103 0,2,0,0;rdfa3:contact=-297,11,11,11 0,241,10,241 0,2,0,2;zhnak:contact=-297,11,-279,-9 0,241,28,221 0,2,0,0;mfwqf:material=6063-T5;mfwqf:layout=107000,184.4,-102.3,50.6,-190,308,241,2;c0nza:layout=13100,0,-143.5,242,-16,308,241,2;#=15wd0po",
+  "loads": "source=d1t45ze52166136261;axis=z;parts=01e7y,7,0 021mu,9,0 0438j,1,0 0lk1z,1,0 0lx4i,3,0 0ovco,4,2 0x1xg,1,0 17as2,3,0 1ba7m,4,0 28ipb,1,0 298fn,1,0 2goxd,1,0 32t38,4,0 3nxl1,4,2 4236z,2,0 45rx1,1,0 4mgcx,2,0 5nh61,4,0 5rm1c,1,0 7c1d4,22,0 7c97l,1,0 7f4x8,1,0 7iwz0,2,0 85t90,2,0 9dly4,1,0 9dr1v,2,0 9n9i4,4,0 9tu6z,2,1 a7llz,2,0 a9fwt,4,0 aux6b,1,0 axrmv,1,0 b1fog,1,0 bmazg,1,0 bw8w9,6,0 c0nza,1,1 cm0gs,2,1 d032v,4,0 dhgfk,2,0 dvidh,1,0 dz7d6,4,0 ebd0z,1,0 fbdts,1,0 fdta9,10,0 fdu5c,2,0 ff9km,1,0 fmn5t,1,0 g6p13,1,0 gbpj6,1,0 hh42l,2,1 hjqh3,10,0 hs2ug,1,0 i26s2,20,0 iveck,4,1 iw3o2,4,0 j5vm2,1,0 jgm2l,4,0 jy82d,12,2 kaofq,1,0 kbst6,2,0 kp5mt,1,0 kv6ys,4,0 kvf50,1,0 lc8ja,1,0 lcdej,2,0 m7l5v,1,0 mfwqf,16,2 n536x,10,0 n5l9z,1,0 nayfb,2,1 o6xdn,1,0 oly6a,8,0 oozbh,1,0 os578,4,0 p6wkx,4,0 pa5w5,1,0 qgw7x,1,0 qh42z,2,0 r8zyv,40,0 rdfa3,2,1 s1owl,4,0 sk27b,1,0 spq63,1,0 szc9e,1,0 td667,1,0 txxp5,5,0 u9jyu,4,0 uq4ci,4,0 uxr4d,2,1 w9ddu,1,0 ww0yh,2,0 xlvf9,1,0 xpmtq,1,0 yjceu,2,0 yzn02,4,0 zhnak,1,1 zt17e,1,0 zt1d8,1,0 zt7eo,1,0 zzwhl,2,0;0ovco:contact=-298.8,11,-169.5,-169.5,-163.5,-163.5 0,242.5,17.8,116.8,23.8,122.8 0,2,0,0,2,2;3nxl1:contact=-298.8,11,-196.5,-196.5,-136.5,-136.5 0,242.5,0.8,113.3,27.3,139.8 0,2,0,0,0,0;9tu6z:contact=-298.8,11,-214.5,-118.5 0,242.5,14.3,126.3 0,2,0,2;c0nza:contact=-298.8,11,-298.8,11 0,242.5,223,242.5 0,2,0,2;cm0gs:contact=-298.8,11,-216.9,-116.1 0,242.5,28,112.9 0,2,0,0;hh42l:contact=-298.8,11,-213.5,-119.5 0,242.5,31,109 0,2,0,0;iveck:contact=-298.8,11,-297.4,-190.6 0,242.5,0,35.5 0,2,2,2;jy82d:contact=-298.8,11,-279,-29,-259,-9 0,242.5,0,0,15,15 0,2,0,0,0,0;mfwqf:contact=-298.8,11,-298.8,-9,-279,11 0,242.5,0,0,242.5,242.5 0,2,0,0,0,0;nayfb:contact=-298.8,11,-168.5,-146.5 0,242.5,87,103 0,2,0,0;rdfa3:contact=-298.8,11,11,11 0,242.5,10,242.5 0,2,0,2;uxr4d:contact=-298.8,11,-298.8,-298.8 0,242.5,0,242.5 0,2,0,2;zhnak:contact=-298.8,11,-279,-9 0,242.5,28,221 0,2,0,0;mfwqf:material=6063-T5;mfwqf:layout=107000,184.4,-102.3,50.6,-190,309.8,242.5,2;c0nza:layout=12100,0,-143.5,242,-17.5,309.8,242.5,2;#=7alnkd",
   "touches": "0=1;0:mfwqf=1;1=1;1:mfwqf=1;2=1;2:mfwqf=1;3=1;3:mfwqf=1;4=1;4:mfwqf=0.98;4:c0nza=1",
   "strength": "formed=;settings=1o5yncp;layers=;figures=933731968;yield=193",
-  "answer": "source=d1v62y4m2166136261;axis=z;solid=846254421;strength=724905594;up=[0,1,0];asked=4036892399;seconds=3",
-  "edges": "y7xfb1=x -6~8 -297~11 middle min0:-1.7 max0:3.7,y 7~21 0~241 middle min0:11.3 max0:16.7|lo_vit hole [0,0,-1] from [-1.7,11.3,0] to [3.7,16.7,2] 9jei-6bge-116-3lbz-izbn-@90ao;ard6cv=x -6~8 -297~11 middle min0:-1.7 max0:3.7,y 79~93 0~241 middle min0:83.3 max0:88.7|lo_vit hole [0,0,-1] from [-1.7,83.3,0] to [3.7,88.7,2] 9jei-ns0o-116-3dfh-izbn-@5qon;1bmfq97=x -296~-282 -297~11 middle min0:-291.7 max0:-286.3,y 7~21 0~241 middle min0:11.3 max0:16.7|lo_vit hole [0,0,-1] from [-291.7,11.3,0] to [-286.3,16.7,2] 9jei-jq2y-116-8xnu-qq5m-@gnec;jx4rw1=x -296~-282 -297~11 middle min0:-291.7 max0:-286.3,y 79~93 0~241 middle min0:83.3 max0:88.7|lo_vit hole [0,0,-1] from [-291.7,83.3,0] to [-286.3,88.7,2] 9jei-9zj8-116-9x0q-qq5m-@7o2j"
+  "answer": "source=d1t45ze52166136261;axis=z;solid=2747270735;strength=724905594;up=[0,1,0];asked=1177122998;seconds=10",
+  "edges": "ur9lt=x -6~8 -298.8~11 middle min0:-1.7 max0:3.7,y 7~21 0~242.5 middle min0:11.3 max0:16.7|lo_vit hole [0,0,-1] from [-1.7,11.3,0] to [3.7,16.7,2] 9jei-6bge-116-3lbz-izbn-@90ao;1ehgsjf=x -6~8 -298.8~11 middle min0:-1.7 max0:3.7,y 79~93 0~242.5 middle min0:83.3 max0:88.7|lo_vit hole [0,0,-1] from [-1.7,83.3,0] to [3.7,88.7,2] 9jei-ns0o-116-3dfh-izbn-@5qon;1yru89b=x -296~-282 -298.8~11 middle min0:-291.7 max0:-286.3,y 7~21 0~242.5 middle min0:11.3 max0:16.7|lo_vit hole [0,0,-1] from [-291.7,11.3,0] to [-286.3,16.7,2] 9jei-jq2y-116-8xnu-qq5m-@gnec;13ogrrx=x -296~-282 -298.8~11 middle min0:-291.7 max0:-286.3,y 79~93 0~242.5 middle min0:83.3 max0:88.7|lo_vit hole [0,0,-1] from [-291.7,83.3,0] to [-286.3,88.7,2] 9jei-9zj8-116-9x0q-qq5m-@7o2j"
  },
  "partBox": [
-  [-297,0,0],
-  [11,241,2]
+  [-298.8,0,0],
+  [11,242.5,2]
  ],
  "partUp": [0,1,0],
  "down": [0,-1,0],
@@ -23,7 +23,7 @@
   {
    "name": "Vít cột 1",
    "faces": [
-    "tam flat [0,0,-1] from [-297,0,0] to [11,241,0] 9jei-lpm3-80-@u67r"
+    "tam flat [0,0,-1] from [-298.8,0,0] to [11,242.5,0] 9jei-lpm3-81-@u67r"
    ],
    "between": {
     "x": ["-6 mm","8 mm"],
@@ -33,7 +33,7 @@
   {
    "name": "Vít cột 2",
    "faces": [
-    "tam flat [0,0,-1] from [-297,0,0] to [11,241,0] 9jei-lpm3-80-@u67r"
+    "tam flat [0,0,-1] from [-298.8,0,0] to [11,242.5,0] 9jei-lpm3-81-@u67r"
    ],
    "between": {
     "x": ["-6 mm","8 mm"],
@@ -43,7 +43,7 @@
   {
    "name": "Vít cột 3",
    "faces": [
-    "tam flat [0,0,-1] from [-297,0,0] to [11,241,0] 9jei-lpm3-80-@u67r"
+    "tam flat [0,0,-1] from [-298.8,0,0] to [11,242.5,0] 9jei-lpm3-81-@u67r"
    ],
    "between": {
     "x": ["-296 mm","-282 mm"],
@@ -53,7 +53,7 @@
   {
    "name": "Vít cột 4",
    "faces": [
-    "tam flat [0,0,-1] from [-297,0,0] to [11,241,0] 9jei-lpm3-80-@u67r"
+    "tam flat [0,0,-1] from [-298.8,0,0] to [11,242.5,0] 9jei-lpm3-81-@u67r"
    ],
    "between": {
     "x": ["-296 mm","-282 mm"],

@@ -5,9 +5,9 @@ part "Nẹp góc trước" {
   made by print(walls: 4, infill: 40)
   or made by print(process: "SLS"), material "PA12"
   or made by print(process: "MJF"), material "PA12"
-  // Bên phải, bên trái là bản đối xứng. x, y, z theo robot; ốp trước cột, che mép đứng của tấm hông bằng góc vát 45 độ, mép ngoài x = 195 bằng mép nẹp nóc
-  sketch v on xy(100) { r = polygon([[173, -50], [186, -50], [195, -41], [195, -40.3], [170, -40.3], [170, -47]]) }
-  than = extrude(v, 232)
+  // Bên phải, bên trái là bản đối xứng. x, y, z theo robot; ốp trước cột, góc ngoài vát 45 độ, mặt ngoài x = 192 nằm ngang mặt ngoài tấm hông
+  sketch v on xy(100) { r = polygon([[173, -50], [186, -50], [192, -44], [192, -40.3], [170, -40.3], [170, -47]]) }
+  than = extrude(v, 232.5)
   sketch lv on xz(30) { r = repeat(circle(d: 5.4), at: [[180, 115], [180, 216], [180, 317]]) }
   lo_vit = cut(lv, depth: 30, both: true)
   sketch lk on xz(50.5) { r = repeat(circle(d: 10.4), at: [[180, 115], [180, 216], [180, 317]]) }

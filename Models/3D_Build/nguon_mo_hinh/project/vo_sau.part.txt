@@ -7,8 +7,8 @@ part "Tấm vỏ sau" {
   or made by print(process: "MJF"), material "PA12"
   param day: length = 1.6 in 1.6..3 "Bề dày"
   // Nửa phải của vỏ sau, nửa trái là bản đối xứng. x, y, z theo robot; ốp ngoài mặt sau khung ở y = 270
-  // Góc đứng ngoài vát 45 độ, mép ngoài x = 195 bằng mép nẹp nóc
-  sketch v on xy(62) { r = polygon([[0.2, 270.3], [195, 270.3], [195, 275], [186, 284], [0.2, 284]]) }
+  // Góc đứng ngoài vát 45 độ, mặt ngoài x = 192 nằm ngang mặt ngoài tấm hông
+  sketch v on xy(62) { r = polygon([[0.2, 270.3], [192, 270.3], [192, 278], [186, 284], [0.2, 284]]) }
   khoi = extrude(v, 289)
   // Mép trên và mép dưới vát 45 độ
   sketch vm on yz(-5) { r = polygon([[285, 340], [285, 352], [273, 352]]) + polygon([[285, 73], [285, 61], [273, 61]]) }

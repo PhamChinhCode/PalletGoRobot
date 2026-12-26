@@ -5,10 +5,10 @@ part "Tấm treo động cơ GA25" {
   made by laser then drill
   or made by waterjet then drill
   or made by machine
-  // z = 0 quay về má khoang, động cơ áp mặt z = 3. Hai tai treo bằng vít M3 và đệm silicone, động cơ chỉ truyền mô men
-  sketch v on xy { r = circle(d: 25) + slot(from: [-12, -12], to: [12, 12], width: 9) - circle(d: 7.4) }
+  // z = 0 quay về má khoang, động cơ áp mặt z = 3. Hai tai đều chếch lên để chừa đáy má khoang, treo bằng vít M3 và đệm silicone, động cơ chỉ truyền mô men
+  sketch v on xy { r = circle(d: 25) + slot(from: [-12, 12], to: [0, 0], width: 9) + slot(from: [0, 0], to: [12, 12], width: 9) - circle(d: 7.4) }
   tam = extrude(v, 3)
   lo_dc = hole(tam.bottom, at: [[-6.01, -6.01], [6.01, 6.01]], d: 3.2, countersink_d: 6)
-  lo_tai = hole(tam.top, at: [[-12, -12], [12, 12]], d: 3.4)
+  lo_tai = hole(tam.top, at: [[-12, 12], [12, 12]], d: 3.4)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

@@ -6,7 +6,8 @@ part "Má khoang ngoài" {
   or made by waterjet
   or made by cnc_router
   // Giống má giữa, thêm ổ MR128 và hai lỗ ren M3 treo động cơ GA25 đồng trục với trục sau
-  sketch v on yz(-1.5) { r = polygon([[-38, -2], [-19, -2], [-19, -30], [249, -30], [249, -2], [268, -2], [268, 14], [-28, 14], [-38, 4]], corner: 1) }
+  // Đáy nâng lên z = -15 giữa hai chân bắt ke, chừa khe luồn dây từ khay mạch vào giữa xe
+  sketch v on yz(-1.5) { r = polygon([[-38, -2], [-19, -2], [-19, -30], [4, -30], [4, -15], [224, -15], [224, -30], [249, -30], [249, -2], [268, -2], [268, 14], [-28, 14], [-38, 4]], corner: 1) }
   tam = extrude(v, 3)
   lo_truc_truoc = hole(tam.right, at: [-10, -7], d: 5.1)
   lo_bi_sau = hole(tam.right, at: [230, -7], d: 12)
@@ -14,6 +15,6 @@ part "Má khoang ngoài" {
   lo_ke = hole(tam.right, at: [[-8, -23], [238, -23]], d: 5.4)
   lo_mat = hole(tam.right, at: [[8, 6], [196, 6]], d: 6)
   // Khoan 2.5 rồi taro M3
-  lo_dc = hole(tam.right, at: [[218, -19], [242, 5]], d: 2.5)
+  lo_dc = hole(tam.right, at: [[218, 5], [242, 5]], d: 2.5)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

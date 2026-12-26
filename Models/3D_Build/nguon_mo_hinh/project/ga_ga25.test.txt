@@ -1,37 +1,38 @@
 {
  "title": "Tấm treo GA25, kẹt 1 Nm",
- "format": "5.156",
+ "format": "5.159",
  "target": 2,
  "maxDeflection": "0.5 mm",
  "body": "tang_2.ga_dc",
  "partMaterial": "6061-T6",
  "madeFor": {
-  "loads": "source=d1fsid0l2166136261;axis=z;parts=01e7y,7,0 021mu,9,0 0438j,1,0 0lk1z,1,0 0lx4i,3,0 0ovco,4,0 0x1xg,1,0 17as2,3,0 1ba7m,4,0 28ipb,1,0 298fn,1,0 2goxd,1,0 32t38,4,0 3nxl1,4,0 4236z,2,0 45rx1,1,0 4mgcx,2,0 5nh61,4,0 5rm1c,1,0 7c1d4,22,0 7c97l,1,0 7f4x8,1,0 7iwz0,2,0 85t90,2,0 9dly4,1,0 9dr1v,2,0 9n9i4,4,0 9tu6z,2,0 a7llz,2,0 a9fwt,4,0 aux6b,1,0 axrmv,1,0 b1fog,1,0 bf10c,1,0 bmazg,1,0 bw8w9,6,0 c0nza,1,0 cm0gs,2,0 d032v,4,0 dhgfk,2,0 dvidh,1,0 dz7d6,3,0 ebd0z,1,0 fbdts,1,0 fdta9,12,0 fdu5c,2,0 ff9km,1,0 fmn5t,1,0 g6p13,1,0 gbpj6,1,0 hh42l,2,0 hjqh3,10,0 hs2ug,1,0 i26s2,20,0 iveck,4,0 iw3o2,4,0 j5vm2,1,0 jgm2l,4,1 jy82d,12,0 kaofq,1,0 kbst6,2,0 kp5mt,1,0 kv6ys,4,0 kvf50,1,0 lc8ja,1,0 lcdej,2,0 m7l5v,1,0 mfwqf,16,0 n536x,10,0 n5l9z,1,0 nayfb,2,0 o6xdn,1,0 oly6a,8,0 oozbh,1,0 os578,4,0 p6wkx,4,0 pa5w5,1,0 qgw7x,1,0 qh42z,2,0 r8zyv,40,4 rdfa3,2,0 s1owl,4,0 sk27b,1,0 spq63,1,0 szc9e,1,0 td667,1,0 txxp5,5,0 u9jyu,4,0 uq4ci,4,0 uxr4d,2,0 w9ddu,1,0 ww0yh,2,0 xlvf9,1,0 xpmtq,1,0 yjceu,2,0 yzn02,4,0 zhnak,1,0 zt17e,1,0 zt1d8,1,0 zt7eo,1,0 zzwhl,2,0;jgm2l:contact=-16.5,16.5,-12.474,12.5 -16.485,16.485,-12.494,12.494 0,3,0,3;r8zyv:contact=-16.5,16.5,-15.497,-15.497,8.503,8.503,-8.5,-8.5,15.5,15.5 -16.485,16.485,-15.499,-15.499,8.501,8.501,-8.501,-8.501,15.499,15.499 0,3,0,0,3,3,0,0,3,3;r8zyv:material=Silicone rubber;jgm2l:material=1018 steel;01e7y:all=3670gf/2g7mqn;021mu:all=1a8yjcu/1yidpt1;0438j:all=kuuctp/ktz089;0lk1z:all=1n8bxeo/1rm01em;0lx4i:all=10tmcf4/1f3u249;0ovco:all=19b4p7t/1jrzyox;0x1xg:all=9l87s/uw8no5;17as2:all=1lrnjtg/1cypvwy;1ba7m:all=ktyuxf/y4nh4s;28ipb:all=50dms/46qrrz;298fn:all=1qi8kr6/1ot03yf;2goxd:all=mhd1jr/1hz8k2u;32t38:all=1aejzgx/1w8ejhg;3nxl1:all=k5126y/1xpk8lv;4236z:all=m9dvg1/6xhq1z;45rx1:all=p8iip4/dw6kkj;4mgcx:all=9gj8ta/1xv2cdr;5nh61:all=uu5dxe/16saiea;5rm1c:all=sozxhw/1dnn98n;7c1d4:all=192x4px/q3cpmt;7c97l:all=kgpcsj/1448fs4;7f4x8:all=qhmuo4/147tep3;7iwz0:all=ra43wj/170xjpw;85t90:all=1uucqc8/acq01d;9dly4:all=lftppf/1r1aqer;9dr1v:all=15by6dp/lmg6tc;9n9i4:all=akjjl9/1037dot;9tu6z:all=eiuf42/15bkiwr;a7llz:all=ow56g5/17adc8c;a9fwt:all=1dlycq2/tjunzs;aux6b:all=9ephwu/dtlwma;axrmv:all=15i9z60/ubg5wf;b1fog:all=1u2kux7/5srk2l;bf10c:all=wkor7q/vrgd1v;bmazg:all=196pzer/1k0w5cf;bw8w9:all=1li7311/bdwbk0;c0nza:all=1thcxir/6lh8ac;cm0gs:all=5vnae4/thts0n;d032v:all=1sozrp4/1w9bdoj;dhgfk:all=13bhxfq/gbe6c3;dvidh:all=8sfhfi/tv0qrt;dz7d6:all=18trc4u/1r09a85;ebd0z:all=k36k3e/tnkz8e;fbdts:all=8rsck4/h83pe1;fdta9:all=1o8466x/1x5p2ly;fdu5c:all=1dwom0a/5rbbek;ff9km:all=16xm1yw/13nql42;fmn5t:all=xcjlpl/jtffov;g6p13:all=126ljdc/1iaylw1;gbpj6:all=464w4d/7kyycc;hh42l:all=1q53l82/fxrghn;hjqh3:all=17u6nof/667uj7;hs2ug:all=6f88aa/14d8xih;i26s2:all=8sq23x/1d5np3a;iveck:all=3ndfpw/7pu56g;iw3o2:all=1ozz52o/1w4hui4;j5vm2:all=16iclao/8vaap8;jgm2l:all=1895l84/as7xam;jy82d:all=1d7ih9/hvggpc;kaofq:all=1313qjy/h1bor2;kbst6:all=ua2419/1n4y4cw;kp5mt:all=4phu0e/1wi1g0o;kv6ys:all=e2twfk/1bxi52p;kvf50:all=50bz1a/rhbdll;lc8ja:all=o1phfa/z1vfnx;lcdej:all=d6vwer/dch88z;m7l5v:all=1w271cq/1tvy776;mfwqf:all=1hudq2d/1lzpmm3;n536x:all=xrk5ua/98waqx;n5l9z:all=16f9jc3/1fgqvh5;nayfb:all=16y51lj/nhidqd;o6xdn:all=11a6fa1/2y1g9z;oly6a:all=h6ofnq/14y24j0;oozbh:all=4mtw8y/1jmiy5l;os578:all=yy3vvq/juw20r;p6wkx:all=1y9irjj/2k87o8;pa5w5:all=1cq3r0s/1gp2v3d;qgw7x:all=xmk6bi/1ob7kxc;qh42z:all=z54orw/mlr324;r8zyv:all=1j1t6vh/2taod7;rdfa3:all=7j55ov/15no0au;s1owl:all=vnvtop/1sz4uep;sk27b:all=11ohywj/1n72721;spq63:all=l5krpl/1rk894k;szc9e:all=13bpsoq/xoocip;td667:all=v97ayj/13a1nif;txxp5:all=1c696su/u3d23t;u9jyu:all=1qeop26/1869ee5;uq4ci:all=1qxhm4o/1nz7stb;uxr4d:all=fwgtri/v305r;w9ddu:all=uji7da/uvfj86;ww0yh:all=11zc812/120azbm;xlvf9:all=8homiv/zq4lil;xpmtq:all=hmcwhq/1qd5c82;yjceu:all=1wpi51z/1d483v9;yzn02:all=qc1ran/i5ahcj;zhnak:all=1qcee6u/1bt1mwu;zt17e:all=anw1yh/1wmt1dz;zt1d8:all=yjhavb/am0u70;zt7eo:all=16lbbea/1xavmec;zzwhl:all=1wqvcy8/1d7labl;#=k8pfxk",
-  "touches": "0=1;0:r8zyv=1;0:jgm2l=0.34;1=1;1:r8zyv=1;1:jgm2l=0.36;2=1;2:jgm2l=0.89",
+  "loads": "source=drfre6f2166136261;axis=z;parts=01e7y,7,0 021mu,9,0 0438j,1,0 0lk1z,1,0 0lx4i,3,0 0ovco,4,0 0x1xg,1,0 17as2,3,0 1ba7m,4,0 28ipb,1,0 298fn,1,0 2goxd,1,0 32t38,4,0 3nxl1,4,0 4236z,2,0 45rx1,1,0 4mgcx,2,0 5nh61,4,0 5rm1c,1,0 7c1d4,22,0 7c97l,1,0 7f4x8,1,0 7iwz0,2,0 85t90,2,0 9dly4,1,0 9dr1v,2,0 9n9i4,4,0 9tu6z,2,0 a7llz,2,0 a9fwt,4,0 aux6b,1,0 axrmv,1,0 b1fog,1,0 bf10c,1,0 bmazg,1,0 bw8w9,6,0 c0nza,1,0 cm0gs,2,0 d032v,4,0 dhgfk,2,0 dvidh,1,0 dz7d6,3,0 ebd0z,1,0 fbdts,1,0 fdta9,12,0 fdu5c,2,0 ff9km,1,0 fmn5t,1,0 g6p13,1,0 gbpj6,1,0 hh42l,2,0 hjqh3,10,0 hs2ug,1,0 i26s2,20,0 iveck,4,0 iw3o2,4,0 j5vm2,1,0 jgm2l,4,1 jy82d,12,0 kaofq,1,0 kbst6,2,0 kp5mt,1,0 kv6ys,4,0 kvf50,1,0 lc8ja,1,0 lcdej,2,0 m7l5v,1,0 mfwqf,16,0 n536x,10,0 n5l9z,1,0 nayfb,2,0 o6xdn,1,0 oly6a,8,0 oozbh,1,0 os578,4,0 p6wkx,4,0 pa5w5,1,0 qgw7x,1,0 qh42z,2,0 r8zyv,40,4 rdfa3,2,0 s1owl,4,0 sk27b,1,0 spq63,1,0 szc9e,1,0 td667,1,0 txxp5,5,0 u9jyu,4,0 uq4ci,4,0 uxr4d,2,0 w9ddu,1,0 ww0yh,2,0 xlvf9,1,0 xpmtq,1,0 yjceu,2,0 yzn02,4,0 zhnak,1,0 zt17e,1,0 zt1d8,1,0 zt7eo,1,0 zzwhl,2,0;jgm2l:contact=-16.485,16.5,-12.474,12.5 -12.496,16.496,-12.494,12.494 0,3,0,3;r8zyv:contact=-16.485,16.5,-15.497,-15.497,8.503,8.503,-8.5,-8.5,15.5,15.5 -12.496,16.496,8.501,8.501,8.501,8.501,15.499,15.499,15.499,15.499 0,3,0,0,3,3,0,0,3,3;r8zyv:material=Silicone rubber;jgm2l:material=1018 steel;01e7y:all=3670gf/2g7mqn;021mu:all=1a8yjcu/1yidpt1;0438j:all=kuuctp/ktz089;0lk1z:all=1n8bxeo/1rm01em;0lx4i:all=10tmcf4/1f3u249;0ovco:all=19b4p7t/1jrzyox;0x1xg:all=9l87s/uw8no5;17as2:all=1lrnjtg/1cypvwy;1ba7m:all=ktyuxf/y4nh4s;28ipb:all=50dms/46qrrz;298fn:all=1qi8kr6/1ot03yf;2goxd:all=mhd1jr/1hz8k2u;32t38:all=1aejzgx/1w8ejhg;3nxl1:all=k5126y/1xpk8lv;4236z:all=m9dvg1/6xhq1z;45rx1:all=p8iip4/dw6kkj;4mgcx:all=9gj8ta/1xv2cdr;5nh61:all=uu5dxe/16saiea;5rm1c:all=sozxhw/1dnn98n;7c1d4:all=192x4px/q3cpmt;7c97l:all=kgpcsj/1448fs4;7f4x8:all=qhmuo4/147tep3;7iwz0:all=ra43wj/170xjpw;85t90:all=1uucqc8/acq01d;9dly4:all=lftppf/1r1aqer;9dr1v:all=15by6dp/lmg6tc;9n9i4:all=akjjl9/1037dot;9tu6z:all=eiuf42/15bkiwr;a7llz:all=ow56g5/17adc8c;a9fwt:all=1dlycq2/tjunzs;aux6b:all=9ephwu/dtlwma;axrmv:all=15i9z60/ubg5wf;b1fog:all=1u2kux7/5srk2l;bf10c:all=wkor7q/vrgd1v;bmazg:all=196pzer/1k0w5cf;bw8w9:all=1li7311/bdwbk0;c0nza:all=1thcxir/6lh8ac;cm0gs:all=5vnae4/thts0n;d032v:all=1sozrp4/1w9bdoj;dhgfk:all=13bhxfq/gbe6c3;dvidh:all=8sfhfi/tv0qrt;dz7d6:all=1lauy26/107tt3a;ebd0z:all=k36k3e/tnkz8e;fbdts:all=8rsck4/h83pe1;fdta9:all=1o8466x/1x5p2ly;fdu5c:all=1dwom0a/5rbbek;ff9km:all=16xm1yw/13nql42;fmn5t:all=xcjlpl/jtffov;g6p13:all=126ljdc/1iaylw1;gbpj6:all=464w4d/7kyycc;hh42l:all=1q53l82/fxrghn;hjqh3:all=1p1parz/yqeusz;hs2ug:all=6f88aa/14d8xih;i26s2:all=8sq23x/1d5np3a;iveck:all=3ndfpw/7pu56g;iw3o2:all=1ozz52o/1w4hui4;j5vm2:all=16iclao/8vaap8;jgm2l:all=1895l84/as7xam;jy82d:all=1d7ih9/hvggpc;kaofq:all=1313qjy/h1bor2;kbst6:all=ua2419/1n4y4cw;kp5mt:all=4phu0e/1wi1g0o;kv6ys:all=e2twfk/1bxi52p;kvf50:all=50bz1a/rhbdll;lc8ja:all=o1phfa/z1vfnx;lcdej:all=d6vwer/dch88z;m7l5v:all=1w271cq/1tvy776;mfwqf:all=1hudq2d/1lzpmm3;n536x:all=xrk5ua/98waqx;n5l9z:all=16f9jc3/1fgqvh5;nayfb:all=16y51lj/nhidqd;o6xdn:all=11a6fa1/2y1g9z;oly6a:all=h6ofnq/14y24j0;oozbh:all=4mtw8y/1jmiy5l;os578:all=yy3vvq/juw20r;p6wkx:all=d6lgkj/1sqfl38;pa5w5:all=1cq3r0s/1gp2v3d;qgw7x:all=xmk6bi/1ob7kxc;qh42z:all=z54orw/mlr324;r8zyv:all=1yxtelt/hq9g6f;rdfa3:all=7j55ov/15no0au;s1owl:all=vnvtop/1sz4uep;sk27b:all=11ohywj/1n72721;spq63:all=l5krpl/1rk894k;szc9e:all=13bpsoq/xoocip;td667:all=v97ayj/13a1nif;txxp5:all=1c696su/u3d23t;u9jyu:all=1qeop26/1869ee5;uq4ci:all=1qxhm4o/1nz7stb;uxr4d:all=fwgtri/v305r;w9ddu:all=uji7da/uvfj86;ww0yh:all=11zc812/120azbm;xlvf9:all=8homiv/zq4lil;xpmtq:all=hmcwhq/1qd5c82;yjceu:all=1wpi51z/1d483v9;yzn02:all=qc1ran/i5ahcj;zhnak:all=1qcee6u/1bt1mwu;zt17e:all=anw1yh/1wmt1dz;zt1d8:all=yjhavb/am0u70;zt7eo:all=16lbbea/1xavmec;zzwhl:all=1wqvcy8/1d7labl;#=1mbvdgs",
+  "touches": "0=1;0:r8zyv=1;0:jgm2l=0.35;1=1;1:r8zyv=1;1:jgm2l=0.34;2=1;2:jgm2l=0.89",
   "strength": "formed=;settings=1o5yncp;layers=",
-  "answer": "source=d1v62y4m2166136261;axis=z;solid=3422029992;strength=3673184331;up=[0,1,0];asked=69408169;seconds=2"
+  "answer": "source=drfre6f2166136261;axis=z;solid=3477297847;strength=3673184331;up=[0,1,0];asked=3149954538;seconds=5",
+  "edges": "1ykdcvg=x -16.5~-8.5 -16.5~16.5 near min0:-13.7 max0:-10.3,y 8.5~16.5 -12.5~16.5 near max0:13.7 min0:10.3|lo_tai hole [0,0,-1] from [-13.7,10.3,0] to [-10.3,13.7,3] 0t7z-m3x4-277-oa7z-@yibt;1bdrxde=x 8.5~16.5 -16.5~16.5 near max0:13.7 min0:10.3,y 8.5~16.5 -12.5~16.5 near max0:13.7 min0:10.3|lo_tai hole [0,0,-1] from [10.3,10.3,0] to [13.7,13.7,3] 0t7z-s0yb-277-ofmc-@qmk2"
  },
  "partBox": [
-  [-16.5,-16.5,0],
+  [-16.5,-12.5,0],
   [16.5,16.5,3]
  ],
  "partUp": [0,1,0],
  "down": [0,0,-1],
  "clamps": [
   {
-   "name": "Tai dưới",
+   "name": "Tai trái",
    "faces": [
-    "tam flat [0,0,-1] from [-16.5,-16.5,0] to [16.5,16.5,0] 0t7z-lpm3-48-@u67r"
+    "tam flat [0,0,-1] from [-16.5,-12.5,0] to [16.5,16.5,0] 0t7z-lpm3-55-@u67r"
    ],
    "between": {
     "x": ["-16.5 mm","-8.5 mm"],
-    "y": ["-16.5 mm","-8.5 mm"]
+    "y": ["8.5 mm","16.5 mm"]
    }
   },
   {
-   "name": "Tai trên",
+   "name": "Tai phải",
    "faces": [
-    "tam flat [0,0,-1] from [-16.5,-16.5,0] to [16.5,16.5,0] 0t7z-lpm3-48-@u67r"
+    "tam flat [0,0,-1] from [-16.5,-12.5,0] to [16.5,16.5,0] 0t7z-lpm3-55-@u67r"
    ],
    "between": {
     "x": ["8.5 mm","16.5 mm"],
@@ -43,7 +44,7 @@
   {
    "name": "Động cơ kẹt, 1 Nm",
    "faces": [
-    "tam flat [0,0,1] from [-16.5,-16.5,3] to [16.5,16.5,3] 0t7z-lpm3-52-@o76a"
+    "tam flat [0,0,1] from [-16.5,-12.5,3] to [16.5,16.5,3] 0t7z-lpm3-59-@o76a"
    ],
    "torque": [0,0,"1000 N·mm"],
    "supports": false

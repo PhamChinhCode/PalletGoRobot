@@ -190,6 +190,11 @@
    "count": 4
   },
   {
+   "name": "Vít M3x25 đầu trụ cho ổ xoay",
+   "note": "Xuyên puly vành và ổ xoay vào ren tấm mũi tay",
+   "count": 6
+  },
+  {
    "name": "Vít hãm M4x5 đầu bằng",
    "note": "Khóa trục động cơ vào trục bánh",
    "count": 4
@@ -351,6 +356,33 @@
   }
  ],
  "making": [
+  {
+   "parts": [
+    "tam_mui_tay.part"
+   ],
+   "inputs": [
+    "method = laser"
+   ],
+   "steps": [
+    {
+     "title": "Khoan sáu lỗ cho ren M3",
+     "note": "Mũi khoan 2,5 mm, sáu lỗ trên vòng tròn 57 mm quanh lỗ giữa. Nếu đã cắt laser lỗ nhỏ thì khoan lại cho sạch mép cứng.",
+     "by": "drill",
+     "with": "machine"
+    },
+    {
+     "title": "Taro ren M3 suốt bề dày",
+     "note": "Nhỏ dầu hoặc cồn, quay tới nửa vòng thì lùi lại để bẻ phoi. Giữ thật thẳng, vì vít còn phải xuyên qua ổ xoay và puly vành.",
+     "by": "thread"
+    },
+    {
+     "title": "Khoét côn 14 lỗ ở mặt dưới",
+     "note": "12 lỗ M5 dọc hai nhôm và 2 lỗ M3 của kẹp đai trước. Đầu vít phải chìm hẳn, vì mặt dưới tấm chỉ cách tấm xe ngang 2 mm.",
+     "by": "drill",
+     "with": "machine"
+    }
+   ]
+  },
   {
    "parts": [
     "la_cang.part"
@@ -1365,13 +1397,12 @@
   },
   {
    "title": "Lắp ổ xoay và puly vành lên mũi tay",
-   "note": "Ổ con lăn chéo RU42 đặt giữa hai nhôm, sáu vít M3x10 đầu chìm từ dưới lên vào vành ngoài.\nBắt moay ơ vào vành trong bằng sáu vít M3x12 đầu trụ, vấu nhỏ hướng sang phải.\nĐặt cữ trôi chữ C quanh moay ơ, miệng quay về phía vấu, chấm ít mỡ. Cữ này nằm lỏng, không bắt vít.\nChụp puly vành lên, vấu trong hốc cũng hướng sang phải, sáu vít M3x12 vào vành ngoài.\nQuay moay ơ bằng tay: từ vị trí vấu sang phải, mỗi chiều phải đi quá nửa vòng một chút, khoảng 183 độ, rồi mới chạm cữ.",
+   "note": "Đo ổ con lăn chéo RU42 trước: vành ngoài phải là sáu lỗ trơn 3,4 mm trên vòng 57 mm, vành trong sáu lỗ ren M3 trên vòng 28 mm.\nĐặt ổ giữa hai nhôm, hốc đầu vít quay xuống, sáu lỗ vành ngoài trùng sáu lỗ ren M3 của tấm mũi. Chưa bắt vít vành ngoài.\nBắt moay ơ vào vành trong bằng sáu vít M3x12 đầu trụ, vấu nhỏ hướng sang phải.\nĐặt cữ trôi chữ C quanh moay ơ, miệng quay về phía vấu, chấm ít mỡ. Cữ này nằm lỏng, không bắt vít.\nChụp puly vành lên, vấu trong hốc cũng hướng sang phải. Sáu vít M3x25 đầu trụ từ trên xuống, xuyên puly và vành ngoài rồi vào ren của tấm mũi. Bôi keo khóa ren loại vừa, siết đều theo hình sao. Đầu dưới vít không được lòi khỏi mặt dưới tấm.\nQuay moay ơ bằng tay: từ vị trí vấu sang phải, mỗi chiều phải đi quá nửa vòng một chút, khoảng 183 độ, rồi mới chạm cữ.",
    "moves": [
     {
      "add": "tay.o_xoay",
      "on": "tay.mui",
-     "from": "+z",
-     "by": "screw"
+     "from": "+z"
     },
     {
      "add": "tru.moay_o",

@@ -19,7 +19,7 @@
 - Kích thước thu gọn 508×493 mm (551 tính cả càng), nặng khoảng 17,4 kg.
 - Pin: hai khối 4S2P BAK INR21700-45D, mỗi hộp bên hông một khối, thân tối đa 94×52×78 mm kể cả BMS, rút ngang qua cửa hông. Khối phải nuôi động cơ và bo, khối trái nuôi Jetson. **Không nối song song.**
 - Nắp cửa pin phẳng với tấm hông, tì lên hai thanh đỡ thép ở mặt trong, giữ bằng hai vít M3 đầu chìm (cần lục giác 2 mm để thay pin).
-- Trụ càng quay từ -180 tới 180°, vào khoang bằng cả hai chiều. Đai 260 mm ăn răng quanh puly vành 107 răng, cữ cứng ở khoảng 183°, công tắc gốc loại con lăn ở 0°: công tắc nằm úp dưới tấm đế trụ, quay cùng trụ; vấu in đứng yên trên nhôm tay trái.
+- Trụ càng quay từ -180 tới 180°, vào khoang bằng cả hai chiều. Đai 260 mm ăn răng quanh puly vành 107 răng, cữ cứng ở khoảng 183°, công tắc gốc loại con lăn ở 0°: công tắc nằm úp dưới tấm đế trụ, quay cùng trụ; vấu in đứng yên trên nhôm tay trái. Ổ xoay là hàng mua RU42 (20×70×12 mm), vành ngoài lỗ trơn: sáu vít M3x25 từ trên xuống, xuyên puly vành và ổ, ăn ren M3 ở tấm mũi tay.
 - Bốn động cơ băng tải GA25 nối thẳng trục sau, sát đuôi xe.
 - Va chạm, dây điện và 30 phép thử độ bền đạt **trên máy tính**. Chưa có gì được lắp thật.
 - Bộ trục bánh thử: `Models/3D_Build/V0.1/bo_truc_banh_thu`, xem `HUONG_DAN.md`.
@@ -36,7 +36,7 @@
 2. Xem số vòng/phút trên nhãn JGA37-520 (nên dùng loại 107–178 vòng/phút, mô-men định mức từ 5 kg·cm).
 3. Đo cell và BMS thật trước khi chốt khối pin, đo dòng để chọn cầu chì, theo dõi nhiệt trong hộp.
 4. Thử vòng dây quanh chân trụ bằng sợi dây thật: mỗi phía cần dư khoảng 290 mm (ước tính), thử cả ở 180 và -180° khi tay thụt về 27 mm. Dây chưa có trong mô hình.
-5. Đo công tắc con lăn thật (mô hình vẽ thân 20×6×10, đỉnh con lăn khi ấn 16,9 mm) trước khi in vấu và gia công tấm đế trụ. Đầu vít bắt động cơ dưới tấm đế không cao quá 2,2 mm kể cả long đen.
+5. Đo công tắc con lăn thật (mô hình vẽ thân 20×6×10, đỉnh con lăn khi ấn 16,9 mm) trước khi in vấu và gia công tấm đế trụ. Đo cả lỗ của ổ RU42 thật trước khi gia công tấm mũi tay, puly vành và moay ơ. Đầu vít bắt động cơ dưới tấm đế không cao quá 2,2 mm kể cả long đen.
 6. Đo dòng bốn thanh dò line (ước tính 0,4 A) và thử lấy 5 V từ ngõ 5V_HOST của bo nguồn; nhánh `+5V_IO` của bo F4 chỉ có cầu chì 0,5 A dùng chung.
 7. Nhờ người có chuyên môn xem lại phần pin và cơ khí trước khi gia công.
 

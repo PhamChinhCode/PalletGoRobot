@@ -1912,7 +1912,7 @@
   },
   {
    "title": "Đưa hai khay mạch vào bên hông",
-   "note": "Đẩy khay từ ngoài vào giữa hai cột; động cơ băng tải hai tầng lọt qua hai góc khoét phía đuôi.\nMỗi khay sáu vít M5x8 và đai ốc T vào rãnh cột. Khay không được chạm má khoang. Sau đó mới lắp nút nguồn 19 mm (phải) và công tắc Jetson (trái) vào cánh sau, đút từ phía đuôi xe.\nLuồn dây động cơ, cảm biến dưới mép khay. Dây đi vào giữa xe thì luồn qua khe dưới má khoang ngoài: khe dài 220 mm, cao 17 mm tính từ mặt trên tay trượt. Bọc viền cao su vào mép nhôm và buộc dây sát mép dưới má, đừng để dây võng xuống chạm tay. Chưa đậy tấm hông sau.",
+   "note": "Đẩy khay từ ngoài vào giữa hai cột; động cơ băng tải hai tầng lọt qua hai góc khoét phía đuôi.\nMỗi khay sáu vít M5x8 và đai ốc T vào rãnh cột. Khay không được chạm má khoang. Sau đó mới lắp nút nguồn 19 mm (phải) và công tắc Jetson (trái) vào cánh sau, đút từ phía đuôi xe.\nLuồn dây động cơ, cảm biến dưới mép khay. Dây đi vào giữa xe thì luồn qua khe dưới má khoang: khe cao 17 mm tính từ mặt trên tay trượt, thông qua cả má giữa nên dây sang được khay bên kia. Bọc viền cao su vào mép nhôm và buộc dây sát mép dưới má, đừng để dây võng xuống chạm tay. Chưa đậy tấm hông sau.",
    "moves": [
     {
      "add": "hop_phai.de",

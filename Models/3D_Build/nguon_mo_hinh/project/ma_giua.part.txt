@@ -6,7 +6,8 @@ part "Má khoang giữa" {
   or made by waterjet
   or made by cnc_router
   // Trục x = 0 ở giữa bề dày, y theo robot, z = 0 là mặt đai
-  sketch v on yz(-1.5) { r = polygon([[-38, -2], [-19, -2], [-19, -30], [249, -30], [249, -2], [268, -2], [268, 14], [-28, 14], [-38, 4]], corner: 1) }
+  // Đáy nâng lên z = -15 như má ngoài để dây đi xuyên ngang xe; chân sau giữ ke và hai vít gối trục
+  sketch v on yz(-1.5) { r = polygon([[-38, -2], [-19, -2], [-19, -15], [214, -15], [214, -30], [249, -30], [249, -2], [268, -2], [268, 14], [-28, 14], [-38, 4]], corner: 1) }
   tam = extrude(v, 3)
   lo_truc_truoc = hole(tam.right, at: [-10, -7], d: 5.1)
   // Lỗ thoát đầu hai trục sau: rộng hơn trục 5 và vòng trong ổ MR105, nhỏ hơn vòng ngoài 10 để má vẫn chặn vòng bi

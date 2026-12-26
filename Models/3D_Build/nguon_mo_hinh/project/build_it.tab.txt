@@ -404,7 +404,7 @@
  "before": [
   {
    "title": "Đo bánh cũ trước khi đặt tiện trục",
-   "note": "Trục bánh và gối ổ bi vẽ theo file CAD cũ, chưa đo trên bánh thật.\nTháo một bánh và đo: hốc lục giác (12 mm, sâu khoảng 5 mm), hốc tròn quanh nó ở phía động cơ (đường kính ít nhất 42 mm, sâu ít nhất 10 mm), trục động cơ 6 mm dài 21,5 mm.\nLệch thì sửa mô hình rồi mới đặt gia công. Nên tiện thử một bộ, lắp vừa rồi mới làm ba bộ còn lại."
+   "note": "Trục bánh và gối ổ bi vẽ theo file CAD của bánh 97 x 48 mm, chưa đo trên bánh thật.\nTháo một bánh và đo: đường kính (khoảng 97 mm, tấm gá đã khoan cho cỡ này), hốc lục giác (12 mm, sâu khoảng 5 mm), hốc tròn quanh nó ở phía động cơ (đường kính ít nhất 42 mm, sâu ít nhất 10 mm), trục động cơ 6 mm dài 21,5 mm.\nLệch thì sửa mô hình rồi mới đặt gia công. Nên tiện thử một bộ, lắp vừa rồi mới làm ba bộ còn lại."
   },
   {
    "title": "Đo lại pallet và động cơ cũ",

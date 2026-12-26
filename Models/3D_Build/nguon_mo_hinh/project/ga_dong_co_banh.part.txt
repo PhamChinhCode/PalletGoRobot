@@ -9,14 +9,14 @@ part "Tấm gá động cơ bánh" {
   param day: length = 4 in 2..6 "Bề dày"
   param tai: length = 37 in 37..46 "Lỗ tai tới tim bánh: 37 cho bánh trước, 46 cho bánh sau"
   // Gốc ở trục bánh, mặt z = 0 tì vào nhôm khung. Tai dưới bắt vào đầu dầm 2020 nối hai bên, để thanh dọc không bị vặn
-  sketch v on xy { r = round(rect(64, 62, center: [0, 4.2]) + rect(tai + 9 mm, 20, center: [(tai + 9 mm) / 2, -16.8]), 5) }
+  sketch v on xy { r = round(rect(64, 63.7, center: [0, 5.05]) + rect(tai + 9 mm, 21.7, center: [(tai + 9 mm) / 2, -15.95]), 5) }
   tam = extrude(v, day)
   // Trục lệch 7 mm so với hộp số. Chỉ dùng 3 vít M3 phía dưới của động cơ, lỗ rộng vì động cơ treo mềm trên đệm cao su
   lo_truc = hole(tam.top, at: [0, 0], d: 13)
   lo_dong_co = hole(tam.top, at: [[-13.42, -14.75], [13.42, -14.75], [0, -22.5]], d: 4.5)
   // Bốn vít M4x16 giữ gối đỡ ổ bi, đai ốc tự hãm phía động cơ
   lo_goi = hole(tam.top, at: [[-24, -5.5], [24, -5.5], [-24, 7.5], [24, 7.5]], d: 4.3)
-  lo_tai = hole(tam.top, at: [tai, -20.5], d: 5.4)
-  lo_khung = hole(tam.top, at: [[-22, 24.5], [0, 24.5], [22, 24.5]], d: 5.4)
+  lo_tai = hole(tam.top, at: [tai, -18.8], d: 5.4)
+  lo_khung = hole(tam.top, at: [[-22, 26.2], [0, 26.2], [22, 26.2]], d: 5.4)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

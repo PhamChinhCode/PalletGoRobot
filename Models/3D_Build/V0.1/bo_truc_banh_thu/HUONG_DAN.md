@@ -1,6 +1,6 @@
 # Bộ trục bánh thử (1 bánh)
 
-Kích thước lỗ bánh lấy từ file CAD cũ, chưa đo trên bánh thật. In và ướm bản nhựa trước, vừa rồi mới gia công kim loại.
+Kích thước lỗ bánh lấy từ file CAD của bánh mecanum 97 x 48 mm, chưa đo trên bánh thật. In và ướm bản nhựa trước, vừa rồi mới gia công kim loại.
 
 ## 1. In thử (`1_in_thu`)
 
@@ -21,6 +21,8 @@ Cần kiểm tra:
 | Ba lỗ vít động cơ trên tấm gá | lỗ Ø4,5 mm cho vít M3 |
 | Bánh quay tự do, không cọ vào gối | |
 
+Tấm gá in thử là bản cũ, chỉ dùng để ướm động cơ và gối ổ bi; đừng lấy theo lỗ bắt khung của nó.
+
 ## 2. Gia công (`2_gia_cong`), chỉ đặt sau khi ướm vừa
 
 File STEP không chứa dung sai, hãy gửi kèm bảng này. Đơn vị mm.
@@ -29,7 +31,8 @@ File STEP không chứa dung sai, hãy gửi kèm bảng này. Đơn vị mm.
 |---|---|---|
 | `truc_banh_thep.step` | Thép C45 | Ngõng Ø17 **j6** (cả hai đoạn, đồng tâm với lỗ Ø6); lỗ Ø6 **H7**; lục giác 12 **h9**; rãnh phe Ø16,2 rộng 1,1 (DIN 471, cỡ 17); lỗ Ø2,5 taro **M3** sâu 10; lỗ ngang Ø3,3 taro **M4** |
 | `goi_o_bi_nhom.step` | Nhôm 6061-T6 | Hai lỗ Ø26 **H7**, đồng tâm trong 0,03 |
-| `tam_ga_nhom_4mm.dxf` / `.step` | Nhôm 6061-T6 dày 4 | Cắt laser hoặc tia nước, khoan lại lỗ nếu cần |
+| `tam_ga_truoc_inox304_4mm.dxf` / `.step` (hai bánh trước) | Inox 304 dày 4 | Cắt laser hoặc tia nước, khoan lại lỗ nếu cần. Lỗ bắt khung chỉ đúng với bánh 97 mm |
+| `tam_ga_sau_inox304_4mm.dxf` / `.step` (hai bánh sau) | Inox 304 dày 4 | Như trên |
 
 Mua kèm cho 1 bánh: 2 ổ bi 6803-2RS (17x26x5), 1 phe ngoài DIN 471 17x1, 4 vít M4x16 và đai ốc tự hãm, 1 vít hãm M4x5, 1 vít M3x25.
 

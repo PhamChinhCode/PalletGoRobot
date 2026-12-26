@@ -9,6 +9,8 @@ part "Má khoang giữa" {
   sketch v on yz(-1.5) { r = polygon([[-38, -2], [-19, -2], [-19, -30], [249, -30], [249, -2], [268, -2], [268, 14], [-28, 14], [-38, 4]], corner: 1) }
   tam = extrude(v, 3)
   lo_truc_truoc = hole(tam.right, at: [-10, -7], d: 5.1)
+  // Lỗ thoát đầu hai trục sau: rộng hơn trục 5 và vòng trong ổ MR105, nhỏ hơn vòng ngoài 10 để má vẫn chặn vòng bi
+  lo_truc_sau = hole(tam.right, at: [230, -7], d: 8)
   // Hai lỗ M3 bắt chung hai gối trục sau, mỗi làn một gối
   lo_goi = hole(tam.right, at: [[209, -9.5], [219.5, -11.5]], d: 3.4)
   lo_do_dai = hole(tam.right, at: [[20, -8], [100, -8], [140, -8]], d: 3.4)

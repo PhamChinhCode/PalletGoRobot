@@ -848,7 +848,7 @@
   },
   {
    "title": "Úp má giữa và xỏ trục sau",
-   "note": "Dán khớp thép vào trục sau 102 mm trước, làm trên bàn: lau sạch bằng cồn, bôi keo Loctite 638, đẩy trục vào lỗ 5 mm hết cỡ và để đủ giờ ghi trên chai. Đừng để keo tràn sang lỗ 4 mm.\nGối trục sau có vòng bi MR105 áp vào mặt trong của má giữa, mỗi làn một gối.\nÚp má giữa, bắt vào máng rồi xỏ trục từ phía ngoài qua ổ MR128, qua hai puly vào vòng bi của gối.\nMỗi làn có trục và vòng bi riêng nên hai làn chạy độc lập. Quay tay phải nhẹ.",
+   "note": "Dán khớp thép vào trục sau 102 mm trước, làm trên bàn: lau sạch bằng cồn, bôi keo Loctite 638, đẩy trục vào lỗ 5 mm hết cỡ và để đủ giờ ghi trên chai. Đừng để keo tràn sang lỗ 4 mm.\nGối trục sau có vòng bi MR105 áp vào mặt trong của má giữa, mỗi làn một gối.\nÚp má giữa, bắt vào máng rồi xỏ trục từ phía ngoài qua ổ MR128, qua hai puly vào vòng bi của gối. Đầu trục nằm đúng tâm lỗ 8 mm của má giữa và không được chạm má.\nMỗi làn có trục và vòng bi riêng nên hai làn chạy độc lập. Quay tay phải nhẹ.",
    "moves": [
     {
      "add": "tang_1.bi_giua",

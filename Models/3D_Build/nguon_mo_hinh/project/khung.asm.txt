@@ -82,6 +82,11 @@ assembly "Khung nhôm 2020" {
   frame cho_ke_11 = place(origin: [-180, 250, 85], z: [0, 0, 1], x: [0, -1, 0])
   joint bat_ke_11 = fixed(cho_ke_11, ke[11].o, same_way: true)
 
+  // Chân cột trước bên phải: ke T inox ở mặt ngoài. Bên trái ke T liền với gá động cơ ngang
+  use ke_t = part("ke_t_truoc.part")
+  frame cho_ke_t = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  joint bat_ke_t = fixed(cho_ke_t, ke_t.o, same_way: true)
+
   // Góc sau: pad chữ L inox áp mặt trong, nối chân cột với thanh dọc đáy
   use pad_sau = part("pad_goc_sau.part")
   frame cho_pad_sau = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])

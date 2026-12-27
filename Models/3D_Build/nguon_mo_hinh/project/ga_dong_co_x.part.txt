@@ -5,7 +5,8 @@ part "Gá động cơ trục ngang" {
   made by weld
 
   // x, y theo robot, z từ sàn. Hai pad inox 2 mm và hai gân tam giác hàn lại; bắt mặt ngoài thanh dọc đáy bên trái, động cơ nằm ngoài khung, sau bánh trước
-  sketch v on yz(-192) { r = rect(50, 64, center: [-25, 52]) }
+  // Pad khung kéo dài thành chữ T như ke bên phải, bắt luôn chân cột trước với thanh dọc đáy
+  sketch v on yz(-192) { r = round(polygon([[-50, 20], [0, 20], [0, 85], [-21, 85], [-21, 107], [-30, 116], [-40, 116], [-40, 85], [-70, 85], [-70, 65], [-50, 65]]), 3) }
   pad_khung = extrude(v, 2)
   // Vát 45 độ hai góc ngoài cho khỏi nhọn
   sketch m on xz(48) { r = polygon([[-192, 20], [-238, 20], [-245, 27], [-245, 77], [-238, 84], [-192, 84]]) }
@@ -18,7 +19,7 @@ part "Gá động cơ trục ngang" {
   // Bốn lỗ dài cho động cơ trượt ra ngoài để căng đai
   sketch l on xz(48) { r = slot(from: [-216, 42], to: [-222, 42], width: 22.6) + repeat(slot(from: [2, 0], to: [-4, 0], width: 3.4), at: [[-233.5, 26.5], [-233.5, 57.5], [-202.5, 26.5], [-202.5, 57.5]]) }
   lo_dc = cut(l, depth: 10, both: true)
-  lo_khung = hole(pad_khung.left, at: [[34, 75], [8, 75]], d: 5.4)
+  lo_khung = hole(pad_khung.left, at: [[60, 75], [34, 75], [8, 75], [30, 92], [30, 107]], d: 5.4)
   lo_nap = hole(pad_dc.front, at: [[-238, 69], [-206, 69]], d: 3.4)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

@@ -71,11 +71,11 @@
   {
    "name": "Vít M5x8 và M5x10 đầu nấm",
    "note": "M5x8 kèm long đen cho tấm gá bánh, pad góc sau và má hông đỡ tay; M5x10 cho tấm hông mica, gá in 3D, đế pad đầu má khoang ke chặn cuối làn và tấm đuôi tay",
-   "count": 126
+   "count": 134
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6, M5",
-   "count": 131
+   "count": 139
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6 ren M4, vít M4x10 đầu nấm và long đen M4 9 x 0,8 mm",
@@ -144,7 +144,7 @@
   },
   {
    "name": "Inox 304 dày 2 mm, cắt laser theo file DXF",
-   "note": "Tấm gá bánh, đế trụ, tấm xe nâng, ke đỡ tay, ke đai ốc, gối vít me, gá động cơ ngang, má hông đỡ tay, tấm xe ngang và bốn lá đệm của nó, tấm mũi tay, tấm đuôi tay, ke bắt má khoang, pad góc sau, lá moay ơ, vành ép, cữ trôi",
+   "note": "Tấm gá bánh, đế trụ, tấm xe nâng, ke đỡ tay, ke đai ốc, gối vít me, gá động cơ ngang, má hông đỡ tay, tấm xe ngang và bốn lá đệm của nó, tấm mũi tay, tấm đuôi tay, ke T chân cột trước, ke bắt má khoang, pad góc sau, lá moay ơ, vành ép, cữ trôi",
    "count": 1
   },
   {
@@ -154,8 +154,8 @@
   },
   {
    "name": "Long đen M5 10 x 1 mm, inox",
-   "note": "Dưới đầu vít M5x8 của tấm gá bánh, pad góc sau và má hông đỡ tay, để vít không chạm đáy rãnh nhôm; dưới đầu vít M5x10 của pad đầu má khoang và ke chặn cuối làn in 3D",
-   "count": 60
+   "note": "Dưới đầu vít M5x8 của tấm gá bánh, pad góc sau, ke T chân cột trước, gá động cơ ngang và má hông đỡ tay, để vít không chạm đáy rãnh nhôm; dưới đầu vít M5x10 của pad đầu má khoang và ke chặn cuối làn in 3D",
+   "count": 70
   },
   {
    "name": "Vít M4x20 đầu nấm và đai ốc M4 thường",
@@ -735,7 +735,7 @@
   },
   {
    "title": "Bắt ke góc ở đáy",
-   "note": "Dùng bu lông M5x8 và đai ốc chữ T đi kèm ke.\nHai góc sau: áp pad chữ L inox 2 mm vào mặt trong, một vít vào chân cột và ba vít vào thanh dọc, M5x8 có long đen. Siết đều khoảng 3 N·m, vì pad này thay cho thanh ngang đuôi.\nĐo hai đường chéo của đáy, lệch quá 1 mm thì nới ra chỉnh lại.",
+   "note": "Dùng bu lông M5x8 và đai ốc chữ T đi kèm ke.\nHai góc sau: áp pad chữ L inox 2 mm vào mặt trong, một vít vào chân cột và ba vít vào thanh dọc, M5x8 có long đen. Siết đều khoảng 3 N·m, vì pad này thay cho thanh ngang đuôi.\nChân cột trước bên phải: áp ke T inox 2 mm vào mặt ngoài, ba vít vào thanh dọc và hai vít vào cột, M5x8 có long đen. Bên trái ke T liền với gá động cơ ngang, lắp ở bước sau.\nĐo hai đường chéo của đáy, lệch quá 1 mm thì nới ra chỉnh lại.",
    "moves": [
     {
      "add": [
@@ -756,6 +756,12 @@
      "from": "+z",
      "by": "screw",
      "with": "hex_key"
+    },
+    {
+     "add": "khung.ke_t",
+     "on": "khung.doc_day[0]",
+     "from": "+x",
+     "by": "screw"
     },
     {
      "add": "khung.pad_sau",
@@ -1904,7 +1910,7 @@
   },
   {
    "title": "Lắp động cơ trục ngang bên hông trái",
-   "note": "Bắt động cơ NEMA17 thân 34 mm vào gá inox hàn, đặt puly 16 răng, vít để hờ. Gá bắt vào rãnh ngoài thanh dọc đáy bên trái bằng hai vít M5x8 đầu nấm, ngay sau bánh trước.\nLồng đai qua puly, kéo động cơ ra ngoài trong lỗ dài cho đai căng rồi siết bốn vít M3x6 có long đen.\nĐậy nắp che puly bằng hai vít M3x30 và đai ốc M3 ở phía động cơ. Đẩy tấm xe ngang bằng tay hết 75 mm mỗi bên: phải nhẹ đều.",
+   "note": "Bắt động cơ NEMA17 thân 34 mm vào gá inox hàn, đặt puly 16 răng, vít để hờ. Gá bắt ngay sau bánh trước, mặt khung hình chữ T: ba vít vào rãnh ngoài thanh dọc đáy bên trái và hai vít vào chân cột trước, M5x8 đầu nấm có long đen. Áp gá sát cả cột lẫn thanh dọc rồi mới siết, siết trước khi đậy nắp che puly.\nLồng đai qua puly, kéo động cơ ra ngoài trong lỗ dài cho đai căng rồi siết bốn vít M3x6 có long đen.\nĐậy nắp che puly bằng hai vít M3x30 và đai ốc M3 ở phía động cơ. Đẩy tấm xe ngang bằng tay hết 75 mm mỗi bên: phải nhẹ đều.",
    "moves": [
     {
      "add": "ngang_tinh.dc",
@@ -3583,7 +3589,7 @@
   },
   {
    "title": "Đậy hai tấm hông sau",
-   "note": "Bắt hai thanh đỡ nắp pin vào mặt trong mỗi tấm hông: bốn vít M3x8 đầu dẹt mỏng từ ngoài vào ren đồng trong thanh, loại ren có sẵn lớp nylon. Không bôi keo khóa ren, không lau mica bằng cồn hay axeton vì mica sẽ rạn. Đặt thử nắp pin vào cửa, nắp phải phẳng và hở đều quanh mép, rồi mới siết.\nBắt vòm bánh sau vào tấm hông, rồi bắt cả tấm vào cột bằng tám vít M5x10 có long đen rộng 15 mm, siết vừa tay cho mica không nứt. Mép trên hở nẹp nóc 0,5 mm; chỉnh cho khe đều rồi mới siết. Mép dưới khoét theo bánh nên không phải tháo bánh.\nMuốn sửa mạch chỉ cần tháo tấm này, nhớ rút pin trước. Lúc tháo tấm, đừng đẩy hay nhấc robot vì khung mềm đi theo chiều dọc.\nKiểm tra không dây nào chạm quạt Jetson, đai hay động cơ. Đừng dán che khe gió.",
+   "note": "Bắt hai thanh đỡ nắp pin vào mặt trong mỗi tấm hông: bốn vít M3x8 đầu dẹt mỏng từ ngoài vào ren đồng trong thanh, loại ren có sẵn lớp nylon. Không bôi keo khóa ren, không lau mica bằng cồn hay axeton vì mica sẽ rạn. Đặt thử nắp pin vào cửa, nắp phải phẳng và hở đều quanh mép, rồi mới siết.\nBắt vòm bánh sau vào tấm hông, rồi bắt cả tấm vào cột bằng tám vít M5x10 có long đen rộng 15 mm, siết vừa tay cho mica không nứt. Mép trên hở nẹp nóc 0,5 mm; chỉnh cho khe đều rồi mới siết. Góc dưới phía trước khuyết ôm ke T inox, hở 0,5 mm; dải mica giữa khuyết và cửa pin chỉ rộng 7 mm, cầm nhẹ tay. Mép dưới khoét theo bánh nên không phải tháo bánh.\nMuốn sửa mạch chỉ cần tháo tấm này, nhớ rút pin trước. Lúc tháo tấm, đừng đẩy hay nhấc robot vì khung mềm đi theo chiều dọc.\nKiểm tra không dây nào chạm quạt Jetson, đai hay động cơ. Đừng dán che khe gió.",
    "moves": [
     {
      "add": "vo.thanh_phai",

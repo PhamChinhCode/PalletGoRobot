@@ -1,0 +1,12 @@
+partdown 2
+part "Ke T chân cột trước" {
+  material "304 stainless"
+  color "#c4c8cc"
+  made by laser
+  // Áp mặt ngoài bên phải, nối chân cột trước với thanh dọc đáy; bên trái ke này liền với pad khung của gá động cơ ngang. x, y, z theo robot
+  sketch v on yz(190) { r = round(polygon([[-70, 65], [0, 65], [0, 85], [-21, 85], [-21, 107], [-30, 116], [-40, 116], [-40, 85], [-70, 85]]), 3) }
+  tam = extrude(v, 2)
+  lo_doc = hole(tam.right, at: [[-60, 75], [-34, 75], [-8, 75]], d: 5.4)
+  lo_cot = hole(tam.right, at: [[-30, 92], [-30, 107]], d: 5.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,13 @@
+partdown 2
+part "Vít M3x4 đầu trụ" {
+  material "1018 steel"
+  color "#6b7076"
+  bought
+  designation "Vít M3x4 đầu trụ lục giác, DIN 912"
+  // Gốc ở tâm trục bánh, z hướng ra. Mũi vít tì vào trục động cơ, đầu vít chặn vòng bi
+  sketch t on xy(3) { c = circle(d: 3) }
+  than = extrude(t, 3.5)
+  sketch d on xy(6.5) { c = circle(d: 5.5) }
+  dau = extrude(d, 3)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

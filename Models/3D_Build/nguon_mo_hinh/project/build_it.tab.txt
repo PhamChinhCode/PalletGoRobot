@@ -175,6 +175,16 @@
    "count": 1
   },
   {
+   "name": "Inox 304 dày 4 mm: bốn bích gối bánh, cắt laser",
+   "note": "File bich_goi_4mm_SL4.dxf",
+   "count": 1
+  },
+  {
+   "name": "Ống inox 304 phi 31,8 dày 2 mm, dài 150 mm",
+   "note": "Cưa bốn khúc 27 mm cho gối bánh. Đo lỗ trong ống thật (khoảng 27,8 mm) trước khi in lót",
+   "count": 1
+  },
+  {
    "name": "Long đen M5 10 x 1 mm, inox",
    "note": "Dưới đầu vít M5x8 của tấm gá bánh và pad góc sau, để vít không chạm đáy rãnh nhôm",
    "count": 28
@@ -245,19 +255,19 @@
    "count": 8
   },
   {
-   "name": "Vít M3x25 đầu trụ",
-   "note": "Giữ bánh vào trục, thay cho M3x30 cũ",
+   "name": "Vít M4x25 đầu trụ",
+   "note": "Giữ bánh vào khớp đồng",
    "count": 4
+  },
+  {
+   "name": "Vòng chêm 12x18, dày 0,1 và 0,2 mm",
+   "note": "Khử độ rơ dọc trục bánh nếu cần",
+   "count": 8
   },
   {
    "name": "Vít M3x25 đầu trụ cho ổ xoay",
    "note": "Xuyên puly vành và ổ xoay vào ren tấm mũi tay",
    "count": 6
-  },
-  {
-   "name": "Vít hãm M4x5 đầu bằng",
-   "note": "Khóa trục động cơ vào trục bánh",
-   "count": 4
   },
   {
    "name": "Keo khóa ren loại vừa",
@@ -392,19 +402,18 @@
  ],
  "tools": [
   "Bộ lục giác 2, 2,5, 3 và 4 mm",
-  "Khoan và mũi 2,5, 3,3, 4,2, 5 mm",
+  "Khoan và mũi 2,5, 3,3, 4,2, 5 và 6,5 mm",
   "Taro M3, M4 và M5",
   "Ê tô, dũa, ê ke",
   "Thước cặp",
   "Mỏ hàn, kìm tuốt và kìm bấm cos",
-  "Kìm mở phe ngoài",
   "Đồng hồ vạn năng",
   "Máy in Bambu Lab H2S"
  ],
  "before": [
   {
-   "title": "Đo bánh cũ trước khi đặt tiện trục",
-   "note": "Trục bánh và gối ổ bi vẽ theo file CAD của bánh 97 x 48 mm, chưa đo trên bánh thật.\nTháo một bánh và đo: đường kính (khoảng 97 mm, tấm gá đã khoan cho cỡ này), hốc lục giác (12 mm, sâu khoảng 5 mm), hốc tròn quanh nó ở phía động cơ (đường kính ít nhất 42 mm, sâu ít nhất 10 mm), trục động cơ 6 mm dài 21,5 mm.\nLệch thì sửa mô hình rồi mới đặt gia công. Nên tiện thử một bộ, lắp vừa rồi mới làm ba bộ còn lại."
+   "title": "Đo bánh và khớp đồng trước khi cắt",
+   "note": "Mua một khớp đồng lục giác 12 mm, lỗ 6 mm, dài 30 mm rồi đo: thân tròn (mô hình lấy 11 mm), tâm vít M3 cách đầu khớp (5,6 mm), đầu lục giác dài 6 mm. Các số này lấy từ ảnh nơi bán.\nTháo một bánh cũ và đo: đường kính (khoảng 97 mm, tấm gá đã khoan cho cỡ này), hốc lục giác (12 mm, sâu khoảng 5 mm), hốc tròn quanh nó ở phía động cơ (đường kính ít nhất 42 mm, sâu ít nhất 10 mm), trục động cơ 6 mm dài 21,5 mm.\nLệch thì sửa mô hình rồi mới cắt. Nên làm thử một bộ, lắp vừa rồi mới làm ba bộ còn lại."
   },
   {
    "title": "Đo lại pallet và động cơ cũ",
@@ -432,6 +441,34 @@
     {
      "title": "Kiểm tra độ phẳng và độ vuông",
      "note": "Áp lại vào thanh 2020: mặt tấm và mặt tai phải cùng sát nhôm, hở quá 0,2 mm thì nắn lại. Mặt áp gối ổ bi phải phẳng. Mài hết xỉ và cạnh sắc."
+    }
+   ]
+  },
+  {
+   "parts": [
+    "goi_o_bi_banh.part"
+   ],
+   "inputs": [
+    "method = weld"
+   ],
+   "steps": [
+    {
+     "title": "Cưa bốn khúc ống dài 27 mm",
+     "note": "Ống inox phi 31,8 dày 2 mm. Cưa vuông góc, dũa phẳng hai đầu, vát ba via trong lòng ống."
+    },
+    {
+     "title": "Hàn ống vào bích 4 mm",
+     "note": "Luồn ống qua lỗ bích, một đầu ngang mặt sau bích. Kẹp trên mặt phẳng và kê ê ke cho ống vuông góc với bích.\nHàn TIG ở phía ống nhô ra, đính bốn điểm đối nhau rồi hàn từng đoạn ngắn. Mặt sau bích để phẳng, không có mối hàn, vì mặt này áp vào tấm gá. Chừa trống quanh bốn lỗ M4. Phần ống lộ dưới mép bích không hàn."
+    },
+    {
+     "title": "Khoan xuyên ống, mũi 6,5 mm",
+     "note": "Tâm lỗ cách mặt sau bích 8,6 mm, khoan thẳng qua cả hai thành, theo hướng lên xuống của robot. Mài sạch ba via trong ống.",
+     "by": "drill",
+     "with": "machine"
+    },
+    {
+     "title": "In lót theo ống thật",
+     "note": "Hàn xong mới đo lỗ trong ống bằng thước cặp ở vài hướng, sửa đường kính ngoài của lót cho lọt vừa tay rồi in PETG-CF đặc. In thử một cái, ấn ổ 6901 vào phải khít, không lỏng."
     }
    ]
   },
@@ -592,9 +629,15 @@
    ]
   },
   {
-   "title": "Lắp ổ bi và trục vào gối đỡ",
-   "note": "Mỗi bánh hai ổ 6803-2RS (17x26x5).\nẤn từng ổ vào gối từ hai phía, tì vào vòng ngoài, tới khi chạm gờ giữa.\nĐỡ vòng trong rồi ép trục từ phía bánh vào, sau đó gài phe 17 mm ở đầu trong.\nQuay tay phải trơn, không rơ thấy rõ. Đeo kính khi gài phe.",
+   "title": "Lắp vòng bi và khớp đồng vào gối",
+   "note": "Mỗi bánh hai ổ 6901-2RS (12x24x6). Trục bánh là khớp đồng lục giác 12 mm, dài 30 mm.\nĐo thân tròn của khớp trước: mô hình lấy 11 mm theo ảnh bán hàng. Lệch quá 0,1 mm thì đổi ống lót.\nDán lót nhựa vào ống của gối bằng Loctite 638, mép ngoài lót ngang mép ống. Ấn hai ổ vào từ hai phía tới gờ giữa, tì vào vòng ngoài.\nDán ống lót 12 x 11 lên thân khớp, sát đầu lục giác, để đủ giờ cho keo khô.\nLuồn khớp từ phía bánh vào tới khi lục giác chạm ổ ngoài. Phía trong lồng vòng chặn vào khớp, rồi vặn hai vít M3x4 đầu trụ qua hai lỗ trên ống, chưa siết. Đầu vít giữ cho khớp không tuột ra.\nQuay tay phải trơn. Còn rơ dọc trục thì thêm vòng chêm cạnh vòng chặn. Đừng để keo dính vào phớt ổ bi.",
    "moves": [
+    {
+     "add": "gam.lot_goi[0]",
+     "on": "gam.goi_bi[0]",
+     "from": "+x",
+     "by": "glue"
+    },
     {
      "add": "gam.bi_banh[1]",
      "on": "gam.goi_bi[0]",
@@ -608,15 +651,38 @@
      "by": "press"
     },
     {
-     "add": "truc_banh[0]",
-     "on": "gam.goi_bi[0]",
-     "from": "+x",
-     "by": "press"
+     "add": "ong_lot[0]",
+     "on": "khop_banh[0]",
+     "from": "-x",
+     "by": "glue"
     },
     {
-     "add": "phe_banh[0]",
-     "on": "truc_banh[0]",
+     "add": "khop_banh[0]",
+     "on": "gam.goi_bi[0]",
+     "from": "+x"
+    },
+    {
+     "add": "vong_chan[0]",
+     "on": "khop_banh[0]",
      "from": "-x"
+    },
+    {
+     "add": "vit_khop[0]",
+     "on": "khop_banh[0]",
+     "from": "-z",
+     "by": "screw"
+    },
+    {
+     "add": "vit_khop[1]",
+     "on": "khop_banh[0]",
+     "from": "+z",
+     "by": "screw"
+    },
+    {
+     "add": "gam.lot_goi[1]",
+     "on": "gam.goi_bi[1]",
+     "from": "+x",
+     "by": "glue"
     },
     {
      "add": "gam.bi_banh[3]",
@@ -631,15 +697,38 @@
      "by": "press"
     },
     {
-     "add": "truc_banh[1]",
-     "on": "gam.goi_bi[1]",
-     "from": "+x",
-     "by": "press"
+     "add": "ong_lot[1]",
+     "on": "khop_banh[1]",
+     "from": "-x",
+     "by": "glue"
     },
     {
-     "add": "phe_banh[1]",
-     "on": "truc_banh[1]",
+     "add": "khop_banh[1]",
+     "on": "gam.goi_bi[1]",
+     "from": "+x"
+    },
+    {
+     "add": "vong_chan[1]",
+     "on": "khop_banh[1]",
      "from": "-x"
+    },
+    {
+     "add": "vit_khop[2]",
+     "on": "khop_banh[1]",
+     "from": "-z",
+     "by": "screw"
+    },
+    {
+     "add": "vit_khop[3]",
+     "on": "khop_banh[1]",
+     "from": "+z",
+     "by": "screw"
+    },
+    {
+     "add": "gam.lot_goi[2]",
+     "on": "gam.goi_bi[2]",
+     "from": "-x",
+     "by": "glue"
     },
     {
      "add": "gam.bi_banh[5]",
@@ -654,15 +743,38 @@
      "by": "press"
     },
     {
-     "add": "truc_banh[2]",
-     "on": "gam.goi_bi[2]",
-     "from": "-x",
-     "by": "press"
+     "add": "ong_lot[2]",
+     "on": "khop_banh[2]",
+     "from": "+x",
+     "by": "glue"
     },
     {
-     "add": "phe_banh[2]",
-     "on": "truc_banh[2]",
+     "add": "khop_banh[2]",
+     "on": "gam.goi_bi[2]",
+     "from": "-x"
+    },
+    {
+     "add": "vong_chan[2]",
+     "on": "khop_banh[2]",
      "from": "+x"
+    },
+    {
+     "add": "vit_khop[4]",
+     "on": "khop_banh[2]",
+     "from": "-z",
+     "by": "screw"
+    },
+    {
+     "add": "vit_khop[5]",
+     "on": "khop_banh[2]",
+     "from": "+z",
+     "by": "screw"
+    },
+    {
+     "add": "gam.lot_goi[3]",
+     "on": "gam.goi_bi[3]",
+     "from": "-x",
+     "by": "glue"
     },
     {
      "add": "gam.bi_banh[7]",
@@ -677,15 +789,32 @@
      "by": "press"
     },
     {
-     "add": "truc_banh[3]",
-     "on": "gam.goi_bi[3]",
-     "from": "-x",
-     "by": "press"
+     "add": "ong_lot[3]",
+     "on": "khop_banh[3]",
+     "from": "+x",
+     "by": "glue"
     },
     {
-     "add": "phe_banh[3]",
-     "on": "truc_banh[3]",
+     "add": "khop_banh[3]",
+     "on": "gam.goi_bi[3]",
+     "from": "-x"
+    },
+    {
+     "add": "vong_chan[3]",
+     "on": "khop_banh[3]",
      "from": "+x"
+    },
+    {
+     "add": "vit_khop[6]",
+     "on": "khop_banh[3]",
+     "from": "-z",
+     "by": "screw"
+    },
+    {
+     "add": "vit_khop[7]",
+     "on": "khop_banh[3]",
+     "from": "+z",
+     "by": "screw"
     }
    ],
    "show": [
@@ -697,7 +826,7 @@
   },
   {
    "title": "Bắt gối ổ bi vào tấm gá",
-   "note": "Bốn vít M4x16 mỗi gối, đai ốc tự hãm ở phía động cơ. Siết đều theo đường chéo, kiểm tra lại sau vài giờ chạy đầu.\nBích gối vừa đỡ bánh vừa giữ cho tấm 2 mm khỏi võng, nên phải áp sát hết mặt tấm gá, lau sạch bavia trước.",
+   "note": "Bốn vít M4x16 mỗi gối, đai ốc tự hãm ở phía động cơ. Hai lỗ khoan trên ống quay lên trên và xuống dưới. Siết đều theo đường chéo, kiểm tra lại sau vài giờ chạy đầu.\nBích gối vừa đỡ bánh vừa giữ cho tấm 2 mm khỏi võng, nên phải áp sát hết mặt tấm gá, lau sạch bavia trước.",
    "moves": [
     {
      "add": "gam.goi_bi[0]",
@@ -733,7 +862,7 @@
   },
   {
    "title": "Treo động cơ bằng đệm cao su",
-   "note": "Mỗi động cơ chỉ dùng ba vít M3x10 phía dưới, một đệm cao su ở mỗi mặt tấm gá và long đen dày 1 mm dưới đầu vít.\nLuồn trục động cơ vào lỗ 6 mm của trục bánh trước, siết vít hãm M4x5 vào mặt vát qua lỗ bên hông gối, bôi keo khóa ren.\nSau cùng mới siết ba vít M3: chỉ tới khi cao su hơi ép, thân động cơ vẫn nhúc nhích được một chút. Siết cứng thì hộp số lại phải gánh tải. Bôi keo khóa ren để vít không lỏng.\nVít chỉ được ăn sâu 3 đến 3,5 mm vào mặt động cơ, dài hơn sẽ chạm bánh răng.\nQuay tay hết một vòng: chỗ nào nặng hơn là còn lệch tâm.",
+   "note": "Mỗi động cơ chỉ dùng ba vít M3x10 phía dưới, một đệm cao su ở mỗi mặt tấm gá và long đen dày 1 mm dưới đầu vít.\nLuồn trục động cơ vào lỗ 6 mm của khớp đồng trước, xoay cho mặt vát đúng một vít M3x4, siết vít đó trước rồi tới vít đối diện, qua hai lỗ trên ống, bôi keo khóa ren. Siết xong hai đầu vít phải sát thân khớp để chặn vòng chặn.\nSau cùng mới siết ba vít M3: chỉ tới khi cao su hơi ép, thân động cơ vẫn nhúc nhích được một chút. Siết cứng thì hộp số lại phải gánh tải. Bôi keo khóa ren để vít không lỏng.\nVít chỉ được ăn sâu 3 đến 3,5 mm vào mặt động cơ, dài hơn sẽ chạm bánh răng.\nQuay tay hết một vòng: chỗ nào nặng hơn là còn lệch tâm.",
    "moves": [
     {
      "add": [
@@ -755,7 +884,7 @@
     },
     {
      "add": "gam.dc_banh[0]",
-     "on": "truc_banh[0]",
+     "on": "khop_banh[0]",
      "from": "-x",
      "by": "screw"
     },
@@ -779,7 +908,7 @@
     },
     {
      "add": "gam.dc_banh[1]",
-     "on": "truc_banh[1]",
+     "on": "khop_banh[1]",
      "from": "-x",
      "by": "screw"
     },
@@ -803,7 +932,7 @@
     },
     {
      "add": "gam.dc_banh[2]",
-     "on": "truc_banh[2]",
+     "on": "khop_banh[2]",
      "from": "+x",
      "by": "screw"
     },
@@ -827,7 +956,7 @@
     },
     {
      "add": "gam.dc_banh[3]",
-     "on": "truc_banh[3]",
+     "on": "khop_banh[3]",
      "from": "+x",
      "by": "screw"
     }
@@ -2040,34 +2169,34 @@
   },
   {
    "title": "Lắp bốn bánh mecanum",
-   "note": "Nhìn từ trên xuống, các con lăn phía trên phải tạo thành hình chữ X.\nBánh trước trái và sau phải cùng một loại; hai bánh còn lại là loại kia.\nĐẩy hốc lục giác của bánh vào đầu trục, rồi siết vít M3x25 từ phía ngoài, bôi keo khóa ren.\nMuốn tháo bánh chỉ cần gỡ vít này, không đụng tới ổ bi và động cơ.",
+   "note": "Nhìn từ trên xuống, các con lăn phía trên phải tạo thành hình chữ X.\nBánh trước trái và sau phải cùng một loại; hai bánh còn lại là loại kia.\nĐẩy hốc lục giác của bánh vào đầu khớp đồng, rồi siết vít M4x25 từ phía ngoài, bôi keo khóa ren.\nMuốn tháo bánh chỉ cần gỡ vít này, không đụng tới ổ bi và động cơ.",
    "moves": [
     {
      "add": [
       "banh_a[0]"
      ],
-     "on": "truc_banh[1]",
+     "on": "khop_banh[1]",
      "from": "+x"
     },
     {
      "add": [
       "banh_b[0]"
      ],
-     "on": "truc_banh[0]",
+     "on": "khop_banh[0]",
      "from": "+x"
     },
     {
      "add": [
       "banh_a[1]"
      ],
-     "on": "truc_banh[2]",
+     "on": "khop_banh[2]",
      "from": "-x"
     },
     {
      "add": [
       "banh_b[1]"
      ],
-     "on": "truc_banh[3]",
+     "on": "khop_banh[3]",
      "from": "-x"
     }
    ]

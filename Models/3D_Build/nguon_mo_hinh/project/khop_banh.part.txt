@@ -1,0 +1,27 @@
+partdown 2
+part "Khớp đồng lục giác 12 mm" {
+  material "Brass C360" (density: 0.0085 g/mm3, modulus: 97000 MPa, yield: 150 MPa)
+  color "#c9a24a"
+  bought
+  designation "Khớp lục giác 12 mm, lỗ 6 mm, dài 30 mm, kèm vít M3 và M4"
+  // Số đo lấy từ ảnh của nơi bán, chưa đo hàng thật: thân tròn 11, tâm vít M3 cách đầu 5.6
+  param d_than: length = 11 "Đường kính thân tròn"
+  // Gốc cùng gốc với tấm gá. Đầu khớp ở z = 5, vừa qua gờ động cơ; lục giác 29 đến 35 nằm trong hốc bánh
+  sketch than on xy(5) { c = circle(d: d_than) - circle(d: 6) }
+  than_tron = extrude(than, 21)
+  sketch than_2 on xy(26) { c = circle(d: d_than) - circle(d: 3.3) }
+  than_dac = extrude(than_2, 3)
+  sketch dau on xy(29) { h = polygon([[6.928, 0], [3.464, 6], [-3.464, 6], [-6.928, 0], [-3.464, -6], [3.464, -6]]) - circle(d: 3.3) }
+  luc_giac = extrude(dau, 6)
+  // Hai lỗ ren M3 đối nhau cho vít khóa trục động cơ
+  sketch lo_m3 on xz(4.5) { c = circle(d: 3, center: [0, 10.6]) }
+  lo_vit_1 = cut(lo_m3, depth: 4, both: true)
+  sketch lo_m3b on xz(-4.5) { c = circle(d: 3, center: [0, 10.6]) }
+  lo_vit_2 = cut(lo_m3b, depth: 4, both: true)
+  frame vit_1 = place(origin: [0, 0, 10.6], z: [0, -1, 0], x: [1, 0, 0])
+  frame vit_2 = place(origin: [0, 0, 10.6], z: [0, 1, 0], x: [1, 0, 0])
+  frame ong = place(origin: [0, 0, 14.4], z: [0, 0, 1], x: [1, 0, 0])
+  frame chan = place(origin: [0, 0, 13.4], z: [0, 0, 1], x: [1, 0, 0])
+  frame banh = place(origin: [0, 0, 42.5], z: [0, 0, 1], x: [1, 0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,11 @@
+partdown 2
+part "Ống lót 12 x 11" {
+  material "304 stainless"
+  color "#b9c0c6"
+  bought
+  designation "Ống inox 12 x 0,5 mm, cưa dài 14,6 mm"
+  // Lót giữa thân khớp 11 mm và lỗ vòng bi 12 mm, dán keo chống xoay
+  sketch v on xy { c = circle(d: 12) - circle(d: 11) }
+  than = extrude(v, 14.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

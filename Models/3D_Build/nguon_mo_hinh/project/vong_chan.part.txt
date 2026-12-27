@@ -1,0 +1,11 @@
+partdown 2
+part "Vòng chặn vòng bi" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#e0a030"
+  made by print(walls: 4, infill: 100)
+  // Chỉ chạm vòng trong của vòng bi, không cọ phớt
+  sketch v on xy { c = circle(d: 14.6) - circle(d: 12.2) }
+  than = extrude(v, 1)
+  frame print_bed = place(than.bottom, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

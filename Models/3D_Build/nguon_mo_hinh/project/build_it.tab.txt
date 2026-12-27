@@ -27,7 +27,7 @@
   },
   {
    "name": "Nhôm tấm cắt laser theo file",
-   "note": "Chỉ có tấm phẳng, không chấn, không phay: má khoang (5 mm), tấm đuôi tay và hai tấm đệm xe ngang (4 mm), tấm treo GA25 (3 mm). Tải file ở mục Parts",
+   "note": "Chỉ có tấm phẳng, không chấn, không phay: má khoang (5 mm), hai tấm đệm xe ngang (4 mm), tấm treo GA25 (3 mm). Tải file ở mục Parts",
    "count": 1
   },
   {
@@ -66,12 +66,12 @@
   {
    "name": "Vít M5x12 đầu nấm lục giác",
    "note": "Cho các mối nối ngầm; 4 con kèm long đen cho ke góc dầm ray vào dầm",
-   "count": 49
+   "count": 47
   },
   {
    "name": "Vít M5x8 và M5x10 đầu nấm",
-   "note": "M5x8 kèm long đen cho tấm gá bánh, pad góc sau và má hông đỡ tay; M5x10 cho tấm hông mica, gá in 3D, đế pad đầu má khoang và ke chặn cuối làn",
-   "count": 124
+   "note": "M5x8 kèm long đen cho tấm gá bánh, pad góc sau và má hông đỡ tay; M5x10 cho tấm hông mica, gá in 3D, đế pad đầu má khoang ke chặn cuối làn và tấm đuôi tay",
+   "count": 126
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6, M5",
@@ -139,12 +139,12 @@
   },
   {
    "name": "Long đen M3 7 x 1 mm",
-   "note": "Giữa má khoang và đệm silicone của động cơ băng tải",
-   "count": 8
+   "note": "Giữa má khoang và đệm silicone của động cơ băng tải; dưới đầu vít kẹp đai sau và gá dây ở tấm đuôi tay",
+   "count": 12
   },
   {
    "name": "Inox 304 dày 2 mm, cắt laser theo file DXF",
-   "note": "Tấm gá bánh, đế trụ, tấm xe nâng, ke đỡ tay, ke đai ốc, gối vít me, gá động cơ ngang, má hông đỡ tay, tấm xe ngang, tấm mũi tay, ke bắt má khoang, pad góc sau, lá moay ơ, vành ép, cữ trôi",
+   "note": "Tấm gá bánh, đế trụ, tấm xe nâng, ke đỡ tay, ke đai ốc, gối vít me, gá động cơ ngang, má hông đỡ tay, tấm xe ngang, tấm mũi tay, tấm đuôi tay, ke bắt má khoang, pad góc sau, lá moay ơ, vành ép, cữ trôi",
    "count": 1
   },
   {
@@ -1728,7 +1728,7 @@
   },
   {
    "title": "Ráp tay chữ L",
-   "note": "Đặt hai nhôm 380 mm song song, tim cách nhau 92 mm. Bắt tấm mũi inox 2 mm vào mặt dưới bằng 12 vít M5x8 đầu nấm có long đen 10 x 1 mm và đai ốc T. Kẹp đai trước bắt bằng hai vít M3x8 đầu chìm từ dưới lên.\nBắt hai ray MGN9 dài 375 vào hai mặt ngoài bằng vít M3x8 và đai ốc T M3. Hai ray phải song song trong 0,05 mm: đo bằng thước cặp ở ba chỗ.\nLùa hai con trượt MGN9H vào mỗi ray từ phía đuôi, rồi mới bắt tấm nối đuôi (hai vít M5x12 vào lỗ taro) để chặn chúng.",
+   "note": "Đặt hai nhôm 380 mm song song, tim cách nhau 92 mm. Bắt tấm mũi inox 2 mm vào mặt dưới bằng 12 vít M5x8 đầu nấm có long đen 10 x 1 mm và đai ốc T. Kẹp đai trước bắt bằng hai vít M3x8 đầu chìm từ dưới lên.\nBắt hai ray MGN9 dài 375 vào hai mặt ngoài bằng vít M3x8 và đai ốc T M3. Hai ray phải song song trong 0,05 mm: đo bằng thước cặp ở ba chỗ.\nLùa hai con trượt MGN9H vào mỗi ray từ phía đuôi, rồi mới bắt tấm nối đuôi inox 2 mm (hai vít M5x10 đầu nấm vào lỗ taro, bôi keo khóa ren loại vừa) để chặn chúng. Kẹp đai sau và hai gá dây bắt vào tấm này bằng vít M3x8 có long đen M3 7 x 1 mm; thiếu long đen thì vít chạm đáy lỗ.",
    "moves": [
     {
      "add": "tay.nhom",

@@ -1,17 +1,20 @@
 partdown 2
 part "Gờ chặn cửa khoang" {
-  material "6061-T6"
-  color "#c4c8cc"
-  made by laser then drill
-  or made by waterjet then drill
-  or made by machine
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 6, infill: 100)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
   param nho: length = 16 in 10..17 "Răng nhô trên mặt đai"
   // Ốp mặt trước thanh ngang; z = 0 là mặt đai. Răng tựa vào ba chân pallet, khe giữa răng cho lá càng đi qua
   // why: răng 16 mm giữ được pallet trong thử phanh, gờ 4,5 mm thì pallet trèo qua. Càng phải nhấc pallet 19 mm
   sketch v on xz { r = polygon([[-109, -20], [109, -20], [109, 4], [-109, 4]], corner: 1.5) + repeat(rect(16, nho + 10, center: [0, nho / 2 - 5], corner: 1.5), at: [[-55, 0], [55, 0]]) + rect(12, 18, center: [0, 4], corner: 1.5) + repeat(rect(14, nho + 10, center: [0, nho / 2 - 5], corner: 1.5), at: [[-94, 0], [-16, 0], [16, 0], [94, 0]]) }
-  tam = extrude(v, 3)
-  lo = hole(tam.front, at: [[-80, -12], [0, -12], [80, -12]], d: 5.4)
+  tam = extrude(v, 5)
+  // Tám vít M4x10 có long đen vào rãnh trước thanh ngang, hai vít kẹp hai bên mỗi răng ngoài
+  lo = hole(tam.front, at: [[-103, -12], [-84, -12], [-50, -12], [-16, -12], [16, -12], [50, -12], [84, -12], [103, -12]], d: 4.5)
   // Lưỡi giữa giữ đầu trước má giữa: hai vít M3 vào đai ốc nằm trong khe của má
   lo_ma_giua = hole(tam.front, at: [[0, 2], [0, 9]], d: 3.4)
+  // Mặt áp thanh ngang đặt xuống bàn in, không cần giá đỡ
+  frame print_bed = place(tam.back, at: [0, 0])
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

@@ -27,7 +27,7 @@
   },
   {
    "name": "Nhôm tấm cắt laser theo file",
-   "note": "Chỉ có tấm phẳng, không chấn, không phay: má khoang và má hông (5 mm), tấm xe ngang và tấm mũi tay (6 mm), tấm đuôi tay (4 mm), gờ chặn và tấm treo GA25 (3 mm). Tải file ở mục Parts",
+   "note": "Chỉ có tấm phẳng, không chấn, không phay: má khoang và má hông (5 mm), tấm xe ngang và tấm mũi tay (6 mm), tấm đuôi tay (4 mm), tấm treo GA25 (3 mm). Tải file ở mục Parts",
    "count": 1
   },
   {
@@ -55,23 +55,6 @@
    }
   },
   {
-   "name": "Nhôm góc L 40 x 20 x 2 mm, thanh 500 mm",
-   "size": [
-    "500 mm",
-    "40 mm",
-    "20 mm"
-   ],
-   "color": "#c9ccd1",
-   "pieces": [
-    "chan_sau.part"
-   ],
-   "step": {
-    "title": "Cắt nhôm góc cho ke chặn sau",
-    "note": "Bốn đoạn 60 mm. Dũa bavia, khoan hai lỗ 5,4 mm.",
-    "with": "hand"
-   }
-  },
-  {
    "name": "Nhựa PETG-CF, cuộn 1 kg",
    "count": 3
   },
@@ -87,12 +70,17 @@
   },
   {
    "name": "Vít M5x8 và M5x10 đầu nấm",
-   "note": "M5x8 kèm long đen cho tấm gá bánh và pad góc sau; M5x10 cho tấm hông mica, còn lại cho gá in 3D, đế pad đầu má khoang",
-   "count": 130
+   "note": "M5x8 kèm long đen cho tấm gá bánh và pad góc sau; M5x10 cho tấm hông mica, gá in 3D, đế pad đầu má khoang và ke chặn cuối làn",
+   "count": 124
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6, M5",
-   "count": 137
+   "count": 131
+  },
+  {
+   "name": "Đai ốc chữ T thả rãnh 6 ren M4, vít M4x10 đầu nấm và long đen M4 9 x 0,8 mm",
+   "note": "Hai gờ chặn cửa khoang, mỗi gờ tám bộ",
+   "count": 16
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6, M3",
@@ -145,7 +133,7 @@
    "count": 4
   },
   {
-   "name": "Đai ốc M3 vuông 5,5 x 1,8 (DIN 562) và vít M3x12",
+   "name": "Đai ốc M3 vuông 5,5 x 1,8 (DIN 562) và vít M3x14",
    "note": "Đầu trước má khoang giữa bắt vào gờ chặn",
    "count": 4
   },
@@ -156,7 +144,7 @@
   },
   {
    "name": "Inox 304 dày 2 mm, cắt laser theo file DXF",
-   "note": "Tấm gá bánh, đế trụ, tấm xe nâng, ke đỡ tay, ke đai ốc, gối vít me, gá động cơ ngang, các pad chữ L, lá moay ơ, vành ép, cữ trôi",
+   "note": "Tấm gá bánh, đế trụ, tấm xe nâng, ke đỡ tay, ke đai ốc, gối vít me, gá động cơ ngang, ke bắt má khoang, pad góc sau, lá moay ơ, vành ép, cữ trôi",
    "count": 1
   },
   {
@@ -166,8 +154,8 @@
   },
   {
    "name": "Long đen M5 10 x 1 mm, inox",
-   "note": "Dưới đầu vít M5x8 của tấm gá bánh và pad góc sau, để vít không chạm đáy rãnh nhôm",
-   "count": 28
+   "note": "Dưới đầu vít M5x8 của tấm gá bánh và pad góc sau, để vít không chạm đáy rãnh nhôm; dưới đầu vít M5x10 của pad đầu má khoang và ke chặn cuối làn in 3D",
+   "count": 48
   },
   {
    "name": "Vít M4x20 đầu nấm và đai ốc M4 thường",
@@ -206,7 +194,7 @@
   },
   {
    "name": "Ốc cấy nhiệt M3 và M4 cho nhựa",
-   "note": "Mỗi loại khoảng 30 con",
+   "note": "M3 khoảng 45 con, loại dài 4 mm; M4 khoảng 30 con",
    "count": 1
   },
   {
@@ -377,7 +365,7 @@
    "count": 2
   },
   {
-   "name": "Vít M3x6 đầu dẹt mỏng, ren có sẵn lớp nylon chống lỏng",
+   "name": "Vít M3x8 đầu dẹt mỏng, ren có sẵn lớp nylon chống lỏng",
    "note": "Bắt bốn thanh đỡ nắp pin vào tấm hông mica. Đầu vít nằm trên mặt mica, không khoét côn",
    "count": 8
   },
@@ -530,24 +518,12 @@
     "thanh_do_nap.part"
    ],
    "inputs": [
-    "method = laser"
+    "method = print"
    ],
    "steps": [
     {
-     "title": "Khoan ba lỗ cho ren M3",
-     "note": "Mũi khoan 2,5 mm. Kẹp thanh chắc trên bàn khoan. Dũa tròn mọi cạnh, vì dây pin đi sát thanh này.",
-     "by": "drill",
-     "with": "machine"
-    },
-    {
-     "title": "Taro ren M3",
-     "note": "Nhỏ dầu, quay tới nửa vòng thì lùi lại để bẻ phoi. Taro M3 dễ gãy, giữ thật thẳng.",
-     "by": "thread"
-    },
-    {
-     "title": "Sơn chống gỉ",
-     "note": "Lau sạch dầu rồi sơn mỏng. Che ba lỗ ren trước khi sơn.",
-     "by": "coat"
+     "title": "Ép ba ren đồng M3",
+     "note": "Ép nóng từ mặt có lỗ 4 mm, tức mặt quay vào trong xe, cho ren chìm vừa bằng mặt. Ép từ phía này thì vít siết sẽ kéo ren vào trong nhựa, không giật ra."
     }
    ]
   },
@@ -645,7 +621,6 @@
   },
   {
    "parts": [
-    "ke_dau_ma.part",
     "ke_khoang.part"
    ],
    "inputs": [
@@ -653,8 +628,8 @@
    ],
    "steps": [
     {
-     "title": "Hàn các pad chữ L nhỏ",
-     "note": "Mỗi pad hai miếng, hàn ở góc trong một đường ngắn. Một nửa số pad là đối xứng: xếp cả bộ ra bàn trước khi hàn."
+     "title": "Hàn các ke bắt má khoang",
+     "note": "Mỗi ke hai miếng, hàn ở góc trong một đường ngắn. Một nửa số ke là đối xứng: xếp cả bộ ra bàn trước khi hàn."
     }
    ]
   },
@@ -1451,7 +1426,7 @@
   },
   {
    "title": "Đặt tầng khoang thứ nhất",
-   "note": "Bỏ sẵn sáu đai ốc T M5 vào rãnh trên của hai thanh ngang rồi thả tầng khoang xuống.\nẤn cho cả ba má tì sát mặt thanh, rồi siết theo thứ tự: sáu vít M5x8 ở đế pad, vít M5x10 của ke vào mặt bên thanh ngang, sau cùng mới tới vít M4 của pad và vít M5 của ke xuyên qua má. Đế hay ke còn hở thì chêm long đen, đừng dùng vít kéo cong má.\nPhải lắp tầng này trước khi lắp hai thanh ngang bên trên.\nQuay tay từng làn: đai phải chạy nhẹ và đều.",
+   "note": "Bỏ sẵn sáu đai ốc T M5 vào rãnh trên của hai thanh ngang rồi thả tầng khoang xuống.\nẤn cho cả ba má tì sát mặt thanh, rồi siết theo thứ tự: sáu vít M5x10 có long đen ở đế pad, vít M5x10 của ke vào mặt bên thanh ngang, sau cùng mới tới vít M4 của pad và vít M5 của ke xuyên qua má. Pad là nhựa in 3D: siết vừa tay, đừng siết như ke kim loại. Đế hay ke còn hở thì chêm long đen, đừng dùng vít kéo cong má.\nPhải lắp tầng này trước khi lắp hai thanh ngang bên trên.\nQuay tay từng làn: đai phải chạy nhẹ và đều.",
    "moves": [
     {
      "add": "tang_1",
@@ -1494,7 +1469,7 @@
   },
   {
    "title": "Bắt ke chặn sau",
-   "note": "Ở cuối mỗi làn bắt một ke nhôm góc dài 60 mm lên thanh ngang sau, nằm giữa hai pad và không chạm pad, giữ pallet khi robot phanh lúc lùi.\nThử tay: đẩy pallet ra sau, chân pallet phải tựa vào ke.",
+   "note": "Ở cuối mỗi làn bắt một ke in 3D dài 60 mm lên thanh ngang sau bằng hai vít M5x10 có long đen 10 x 1, nằm giữa hai pad và không chạm pad, giữ pallet khi robot phanh lúc lùi. Siết vừa tay.\nThử tay: đẩy pallet ra sau, chân pallet phải tựa vào ke.",
    "moves": [
     {
      "add": [
@@ -1518,7 +1493,7 @@
   },
   {
    "title": "Bắt hai gờ chặn ở cửa khoang",
-   "note": "Mỗi gờ bắt ba vít M5x10 và đai ốc T vào rãnh trước của thanh ngang, dưới cửa mỗi tầng.\nBa vít này để lỏng trước. Nhét hai đai ốc M3 vuông vào khe ở đầu má giữa, bắt hai vít M3x12 từ lưỡi gờ vào, kiểm tra đỉnh răng cao hơn mặt đai 16 mm, rồi siết ba vít M5 trước, hai vít M3 sau; lá càng đi lọt giữa các răng.\nThử tay: đẩy pallet ra trước, chân pallet phải tựa vào răng.",
+   "note": "Mỗi gờ in 3D bắt tám vít M4x10 đầu nấm có long đen và đai ốc T ren M4 vào rãnh trước của thanh ngang, dưới cửa mỗi tầng. Đừng thay bằng vít M5: đầu vít to hơn sẽ sát đế trụ khi tay thụt hết.\nTám vít này để lỏng trước. Nhét hai đai ốc M3 vuông vào khe ở đầu má giữa, bắt hai vít M3x14 từ lưỡi gờ vào, kiểm tra đỉnh răng cao hơn mặt đai 16 mm, rồi siết vừa tay tám vít M4 trước, hai vít M3 sau; lá càng đi lọt giữa các răng.\nThử tay: đẩy pallet ra trước, chân pallet phải tựa vào răng.",
    "moves": [
     {
      "add": "khung.gio_chan[0]",
@@ -3553,7 +3528,7 @@
   },
   {
    "title": "Đậy hai tấm hông sau",
-   "note": "Bắt hai thanh đỡ nắp pin vào mặt trong mỗi tấm hông: bốn vít M3x6 đầu dẹt mỏng từ ngoài vào, loại ren có sẵn lớp nylon. Không bôi keo khóa ren, không lau mica bằng cồn hay axeton vì mica sẽ rạn. Đặt thử nắp pin vào cửa, nắp phải phẳng và hở đều quanh mép, rồi mới siết.\nBắt vòm bánh sau vào tấm hông, rồi bắt cả tấm vào cột bằng tám vít M5x10 có long đen rộng 15 mm, siết vừa tay cho mica không nứt. Mép trên hở nẹp nóc 0,5 mm; chỉnh cho khe đều rồi mới siết. Mép dưới khoét theo bánh nên không phải tháo bánh.\nMuốn sửa mạch chỉ cần tháo tấm này, nhớ rút pin trước. Lúc tháo tấm, đừng đẩy hay nhấc robot vì khung mềm đi theo chiều dọc.\nKiểm tra không dây nào chạm quạt Jetson, đai hay động cơ. Đừng dán che khe gió.",
+   "note": "Bắt hai thanh đỡ nắp pin vào mặt trong mỗi tấm hông: bốn vít M3x8 đầu dẹt mỏng từ ngoài vào ren đồng trong thanh, loại ren có sẵn lớp nylon. Không bôi keo khóa ren, không lau mica bằng cồn hay axeton vì mica sẽ rạn. Đặt thử nắp pin vào cửa, nắp phải phẳng và hở đều quanh mép, rồi mới siết.\nBắt vòm bánh sau vào tấm hông, rồi bắt cả tấm vào cột bằng tám vít M5x10 có long đen rộng 15 mm, siết vừa tay cho mica không nứt. Mép trên hở nẹp nóc 0,5 mm; chỉnh cho khe đều rồi mới siết. Mép dưới khoét theo bánh nên không phải tháo bánh.\nMuốn sửa mạch chỉ cần tháo tấm này, nhớ rút pin trước. Lúc tháo tấm, đừng đẩy hay nhấc robot vì khung mềm đi theo chiều dọc.\nKiểm tra không dây nào chạm quạt Jetson, đai hay động cơ. Đừng dán che khe gió.",
    "moves": [
     {
      "add": "vo.thanh_phai",
@@ -3651,7 +3626,7 @@
   },
   {
    "title": "Cho pin vào và đậy nắp cửa",
-   "note": "Tắt nút nguồn bên phải và công tắc Jetson bên trái. Kiểm tra pin không móp, không phồng, màng co không rách.\nĐẩy pin vào hộc qua cửa ở tấm hông, đầu XT60 quay ra ngoài. Pin phải trượt nhẹ, không cọ mép mica.\nCắm XT60, gập dây lên phía trên và đi phía trong thanh đỡ thép, không để dây kẹt giữa nắp, thanh đỡ và pin.\nDán xốp 3 mm vào gân nắp. Đặt nắp lọt vào cửa cho tì lên hai thanh đỡ, rồi siết nhẹ hai vít M3x6 bằng lục giác 2 mm. Không bôi keo khóa ren vào hai vít này. Đầu vít phải chìm hết, mặt nắp phẳng với tấm hông.\nRút pin làm ngược lại: tháo hai vít, móc lục giác vào khe gió để kéo nắp ra. Không phải rút dây mạch nào. Nên để một cây lục giác 2 mm theo robot.\nRút cả hai pin khi cất xe hoặc sạc.",
+   "note": "Tắt nút nguồn bên phải và công tắc Jetson bên trái. Kiểm tra pin không móp, không phồng, màng co không rách.\nĐẩy pin vào hộc qua cửa ở tấm hông, đầu XT60 quay ra ngoài. Pin phải trượt nhẹ, không cọ mép mica.\nCắm XT60, gập dây lên phía trên và đi phía trong thanh đỡ, không để dây kẹt giữa nắp, thanh đỡ và pin.\nDán xốp 3 mm vào gân nắp. Đặt nắp lọt vào cửa cho tì lên hai thanh đỡ, rồi siết nhẹ hai vít M3x8 bằng lục giác 2 mm. Không bôi keo khóa ren vào hai vít này. Đầu vít phải chìm hết, mặt nắp phẳng với tấm hông.\nRút pin làm ngược lại: tháo hai vít, móc lục giác vào khe gió để kéo nắp ra. Không phải rút dây mạch nào. Nên để một cây lục giác 2 mm theo robot.\nRút cả hai pin khi cất xe hoặc sạc.",
    "moves": [
     {
      "add": "hop_phai.pin",

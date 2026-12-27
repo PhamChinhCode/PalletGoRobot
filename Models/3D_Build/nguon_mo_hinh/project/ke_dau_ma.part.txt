@@ -1,16 +1,20 @@
 partdown 2
 part "Pad chữ L đầu má khoang" {
-  material "304 stainless"
-  color "#c4c8cc"
-  made by weld
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 6, infill: 100)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
 
-  // Gốc ở mặt má, y = 0 trúng tâm rãnh trên của thanh ngang, z = 0 là mặt đai. Đế nằm trên thanh ngang, cánh áp mặt má
+  // Gốc ở mặt má, y = 0 trúng tâm rãnh trên của thanh ngang, mặt trên thanh ngang ở z = -2. Đế dày 4, cánh dày 4,5, vách bên giữ góc chữ L
   // Lỗ M4 lệch 3 mm vào phía trong khoang để cách xa góc vát ở đầu má
-  sketch a on xy(-2) { r = rect(20, 18, center: [10, 0]) }
-  de = extrude(a, 2)
-  sketch b on yz { r = polygon([[-6, -2], [9, -2], [9, 13], [2, 13], [-6, 5]], corner: 1) }
-  canh = extrude(b, 2)
-  lo_thanh = hole(de.top, at: [14, 0], d: 5.4)
-  lo_ma = hole(canh.right, at: [3, 6.5], d: 4.5)
+  sketch a on xz(-9) { r = polygon([[0, -2], [21, -2], [21, 2], [4.5, 2], [4.5, 13], [0, 13]]) }
+  than = extrude(a, 17)
+  sketch b on xz(5.4) { r = polygon([[0, -2], [21, -2], [21, 2], [7, 13], [0, 13]]) }
+  vach = extrude(b, 2.6)
+  lo_thanh = hole(than.top, at: [16, 0], d: 5.5)
+  lo_ma = hole(than.left, at: [-3, 6.5], d: 4.5)
+  // Đặt vách bên xuống bàn in: lớp in chạy liền qua góc chữ L, không cần giá đỡ
+  frame print_bed = place(vach.front, at: [0, 0])
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

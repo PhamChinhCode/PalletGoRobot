@@ -34,7 +34,6 @@ Hàn TIG, đính trước, hàn từng đoạn ngắn so le cho đỡ vênh. L�
 | Tấm xe nâng | 1 | tấm, 2 gân | mặt sau, trong 0,2 mm |
 | Gối trên vít me | 1 | nắp, 2 tai, vòng ổ bi | lòng chữ U |
 | Gá động cơ ngang | 1 | 2 pad, 2 gân | hai mặt bắt vít |
-| Pad đầu má khoang | 12 (6 trái, 6 phải) | đế, cánh | hai mặt ngoài |
 | Ke bắt má khoang | 12 (6 trái, 6 phải) | 2 cánh | hai mặt ngoài |
 | Cữ trôi | 1 | 4 lá chữ C, chỉ hàn đính ở miệng | hai mặt cong |
 | Lá càng | 2 | thép dẹt 15 x 5 mua sẵn: đoạn 120 và 65,5 mm | xem `la_cang.step` |
@@ -43,7 +42,7 @@ Moay ơ **không hàn**: xếp lá theo số trong tên file từ dưới lên: 
 
 ## 4. In (`in_petg_cf`)
 
-File đã đặt sẵn mặt xuống bàn in. In 6 thành, đặc. Cánh khay cần 5 thành. Đáy hốc puly vành và gân giá vòm có thể cần giá đỡ. Ép ren đồng M3, M4 sau khi in.
+File đã đặt sẵn mặt xuống bàn in. In 6 thành, đặc. Cánh khay cần 5 thành. Pad đầu má (loại A và B đối xứng nhau), gờ chặn cửa khoang, ke chặn cuối làn và thanh đỡ nắp pin phải in đặc 100 %, không xoay lại hướng; thanh đỡ nắp pin in đứng trên một đầu nên bật viền bám bàn (brim). Đáy hốc puly vành và gân giá vòm có thể cần giá đỡ. Ép ren đồng M3, M4 sau khi in.
 
 ## 5. Độ bền
 

@@ -1,16 +1,18 @@
 partdown 2
 part "Thanh đỡ nắp pin" {
-  material "1018 steel"
-  color "#8b8f94"
-  made by laser then drill then thread then coat
-  or made by saw then drill then thread then coat
-  param day: length = 3 in 3..4 "Bề dày"
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 6, infill: 100)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+  param day: length = 5 in 5..6 "Bề dày"
   // Áp mặt trong tấm hông, nắp tì lên phần thò vào cửa. z = 0 là mặt áp tấm hông, y hướng ra xa pin, y = 0 là mép phía pin
-  // why: thép chứ không phải nhôm, vì ren M3 phải vặn ra vặn vào mỗi lần thay pin
   sketch v on xy { r = rect(60, 26.5, center: [0, 13.25], corner: 2) }
   thanh = extrude(v, day, down: true)
-  // Ren giữa cho vít nắp, hai ren ngoài bắt thanh vào tấm hông
-  ren_nap = hole(thanh.top, at: [0, 6.5], thread: "M3")
-  ren_hong = hole(thanh.top, at: [[-22, 20.5], [22, 20.5]], thread: "M3")
+  // Lỗ suốt cho vít M3; ren đồng M3 dài 4 ép từ mặt sau nên vít siết kéo ren vào trong nhựa. Giữa là vít nắp, hai bên bắt vào tấm hông
+  lo = hole(thanh.top, at: [[0, 6.5], [-22, 20.5], [22, 20.5]], d: 3.4)
+  lo_ren = hole(thanh.bottom, at: [[0, -6.5], [-22, -20.5], [22, -20.5]], d: 4, depth: 4)
+  // Đứng trên một đầu khi in: lớp in cắt ngang thanh nên vít kéo không tách lớp. Bật viền bám bàn in
+  frame print_bed = place(thanh.left, at: [0, 0])
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

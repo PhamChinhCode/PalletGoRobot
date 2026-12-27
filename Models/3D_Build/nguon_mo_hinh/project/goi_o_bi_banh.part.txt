@@ -1,24 +1,45 @@
 partdown 2
 part "Gối đỡ ổ bi bánh" {
-  material "304 stainless"
-  color "#c4c8cc"
-  made by weld
-  or made by machine
+  // why: một khối in thay bích inox hàn ống. In đứng trên cạnh x = 31 để các lớp chạy dọc trục bánh; in với mặt z = 2 xuống bàn thì lớp ở chân thân bị kéo tách
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 8, infill: 100)
 
-  param d_ong: length = 31.8 "Đường kính ngoài ống inox"
-  param day_ong: length = 2 "Thành ống"
-  // Gốc ở trục bánh, cùng gốc với tấm gá. Bích cắt laser dày 4 mm tì vào tấm gá ở z = 2, hàn với khúc ống cưa dài 27 mm
-  // Chỉ hàn phía bánh xe, ở z = 6, cách chỗ lắp vòng bi 8 mm
-  sketch de on xy(2) { r = rect(68, 31, center: [0, 5], corner: 4) - circle(d: d_ong - 1) }
-  mat_bich = extrude(de, 4)
-  sketch ong_1 on xy(2) { c = circle(d: d_ong) - circle(d: d_ong - 2 * day_ong) }
-  ong = extrude(ong_1, 27)
-  // Khoan xuyên hai thành ống để đưa và siết hai vít M3 của khớp đồng
-  sketch lo_4 on xz(15) { c = circle(d: 6.5, center: [0, 10.6]) }
-  lo_duoi = cut(lo_4, depth: 3, both: true)
-  sketch lo_5 on xz(-15) { c = circle(d: 6.5, center: [0, 10.6]) }
-  lo_tren = cut(lo_5, depth: 3, both: true)
-  lo_vit = hole(mat_bich.top, at: [[-24, -5.5], [24, -5.5], [-24, 6.5], [24, 6.5]], d: 4.3)
-  frame lot = place(origin: [0, 0, 14.4], z: [0, 0, 1], x: [1, 0, 0])
+  param d_lo: length = 24 in 23.8..24.4 "Lỗ ổ 6901, sửa theo vòng in thử"
+  // Gốc ở trục bánh, cùng gốc với tấm gá. Mặt z = 2 áp tấm gá
+  sketch t on xy(2) { r = rect(62, 45, center: [0, -2], corner: 4) }
+  tai = extrude(t, 12.5)
+  // Thân côn theo lòng bánh, hở bánh ít nhất 2.2 mm
+  sketch v on xz { p = polygon([[0, 2], [28.5, 2], [28.5, 18.5], [24.5, 22], [20, 29], [0, 29]]) }
+  con = revolve(v, axis: y)
+  sketch k on xy(29) { r = rect(62, 12, center: [0, 26.5]) + rect(62, 12, center: [0, -30.5]) }
+  hai_mat_phang = cut(k, depth: 27)
+  // Chỗ cho bốn vít ngoài M4x25 đầu nấm và long đen rộng 12 mm. Bốn khối chữ nhật bỏ các mẩu nhọn sót lại giữa hai hốc
+  sketch h_0 on xy(40) { c = circle(d: 13, center: [-24, 6.5]) + circle(d: 13, center: [24, 6.5]) + circle(d: 13, center: [-25, -17.5]) + circle(d: 13, center: [25, -17.5]) + rect(8, 46, center: [-29.5, -2]) + rect(8, 46, center: [29.5, -2]) + rect(12, 5, center: [-21, -23]) + rect(12, 5, center: [21, -23]) }
+  cho_vit = cut(h_0, depth: 25.5)
+  // Chỗ cho hai vít giữa M4x20 đi qua vùng chịu kéo dưới ổ bi, bắt vào ren tấm gá
+  sketch h_g on xy(40) { c = circle(d: 10, center: [-7.7, -19.3]) + circle(d: 10, center: [7.7, -19.3]) + rect(25.4, 5, center: [0, -23]) }
+  cho_vit_giua = cut(h_g, depth: 20.8)
+  // Gờ giữa 2.6 mm chặn vòng ngoài hai ổ 6901. Rãnh cạn ở phía nóc khi in để lớp võng không cấn vào ổ
+  sketch s_1 on xy(14.4) { c = circle(d: d_lo + 0.6) }
+  long = cut(s_1, depth: 12.4)
+  sketch s_2 on xy(20.4) { c = circle(d: d_lo) + rect(2, 10, center: [-d_lo / 2 + 0.4, 0]) }
+  o_trong = cut(s_2, depth: 6)
+  sketch s_3 on xy(23) { c = circle(d: 21) }
+  go_giua = cut(s_3, depth: 2.6)
+  sketch s_4 on xy(29) { c = circle(d: d_lo) + rect(2, 10, center: [-d_lo / 2 + 0.4, 0]) }
+  o_ngoai = cut(s_4, depth: 6)
+  // Chừa chỗ cho đầu vít M3 và đệm cao su của động cơ, lỗ phía trên để đưa lục giác 2.5 vào siết
+  sketch h_1 on xy(9) { c = circle(d: 8.4, center: [-13.42, -14.75]) + circle(d: 8.4, center: [13.42, -14.75]) + circle(d: 8.4, center: [0, -22.5]) }
+  hoc_vit = cut(h_1, depth: 7)
+  sketch h_2 on xy(29) { c = circle(d: 3.5, center: [-13.42, -14.75]) + circle(d: 3.5, center: [13.42, -14.75]) + circle(d: 4, center: [0, -22.5]) + rect(4, 4, center: [0, -24.5]) }
+  lo_luc_giac = cut(h_2, depth: 20)
+  // Lỗ xuyên ngang để đưa và siết hai vít M3 của khớp đồng, tránh vùng chịu kéo ở trên và dưới
+  sketch h_3 on yz { c = circle(d: 6.5, center: [0, 10.6]) }
+  lo_vit_khop = cut(h_3, depth: 80, both: true)
+  lo_vit = hole(tai.top, at: [[-24, 6.5], [24, 6.5], [-25, -17.5], [25, -17.5]], d: 4.3)
+  sketch h_v on xy(25) { c = circle(d: 4.3, center: [-7.7, -19.3]) + circle(d: 4.3, center: [7.7, -19.3]) }
+  lo_vit_giua = cut(h_v, depth: 23)
+  frame print_bed = place(tai.right, at: [0, 0])
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

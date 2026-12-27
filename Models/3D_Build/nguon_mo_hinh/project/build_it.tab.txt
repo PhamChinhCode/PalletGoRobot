@@ -165,16 +165,6 @@
    "count": 1
   },
   {
-   "name": "Inox 304 dày 4 mm: bốn bích gối bánh, cắt laser",
-   "note": "File bich_goi_4mm_SL4.dxf",
-   "count": 1
-  },
-  {
-   "name": "Ống inox 304 phi 31,8 dày 2 mm, dài 150 mm",
-   "note": "Cưa bốn khúc 27 mm cho gối bánh. Đo lỗ trong ống thật (khoảng 27,8 mm) trước khi in lót",
-   "count": 1
-  },
-  {
    "name": "Long đen M5 10 x 1 mm, inox",
    "note": "Dưới đầu vít M5x8 của tấm gá bánh và pad góc sau, để vít không chạm đáy rãnh nhôm",
    "count": 28
@@ -230,9 +220,14 @@
    "count": 1
   },
   {
-   "name": "Vít M4x16 và đai ốc M4 tự hãm",
-   "note": "Bắt gối ổ bi bánh",
+   "name": "Vít M4x25 đầu nấm, long đen rộng M4 12 x 1 mm và đai ốc M4 tự hãm",
+   "note": "Bốn vít ngoài của mỗi gối ổ bi bánh",
    "count": 16
+  },
+  {
+   "name": "Vít M4x20 đầu nấm và long đen M4 9 x 0,8 mm",
+   "note": "Hai vít giữa của mỗi gối ổ bi bánh, vặn vào ren tấm gá",
+   "count": 8
   },
   {
    "name": "Vít M3x10 kèm long đen dày 1 mm",
@@ -456,6 +451,11 @@
     {
      "title": "Kiểm tra độ phẳng và độ vuông",
      "note": "Áp lại vào thanh 2020: mặt tấm và mặt tai phải cùng sát nhôm, hở quá 0,2 mm thì nắn lại. Mặt áp gối ổ bi phải phẳng. Mài hết xỉ và cạnh sắc."
+    },
+    {
+     "title": "Taro hai lỗ M4",
+     "note": "Hai lỗ 3,3 mm dưới lỗ trục, cho hai vít giữa của gối ổ bi. Taro thẳng góc, có dầu cắt, vì inox 304 dễ kẹt mũi. Vặn thử vít M4 vào phải trơn.",
+     "by": "thread"
     }
    ]
   },
@@ -464,26 +464,17 @@
     "goi_o_bi_banh.part"
    ],
    "inputs": [
-    "method = weld"
+    "method = print"
    ],
    "steps": [
     {
-     "title": "Cưa bốn khúc ống dài 27 mm",
-     "note": "Ống inox phi 31,8 dày 2 mm. Cưa vuông góc, dũa phẳng hai đầu, vát ba via trong lòng ống."
+     "title": "In khối thử rồi mới in gối",
+     "note": "In khối thử có ba lỗ 23,9, 24,0 và 24,1 mm (một, hai, ba khía ở cạnh). Chọn cỡ mà ổ 6901 ấn tay chặt vào được, không lỏng, rồi in bốn gối theo cỡ đó.\nPETG-CF sấy khô, in đặc 100 %, 8 lớp thành, dựng gối trên một cạnh bên: cạnh phẳng 45 x 12,5 mm ở phía KHÔNG có rãnh cạn trong lỗ ổ bi nằm xuống bàn. Trục lỗ nằm ngang, rãnh cạn ở nóc lỗ. Bật giá đỡ và vành bám.\nĐừng in với mặt đáy lớn nằm xuống bàn: các lớp ở chân gối sẽ bị tải ở bánh kéo tách.",
+     "do": "printer_3d"
     },
     {
-     "title": "Hàn ống vào bích 4 mm",
-     "note": "Luồn ống qua lỗ bích, một đầu ngang mặt sau bích. Kẹp trên mặt phẳng và kê ê ke cho ống vuông góc với bích.\nHàn TIG ở phía ống nhô ra, đính bốn điểm đối nhau rồi hàn từng đoạn ngắn. Mặt sau bích để phẳng, không có mối hàn, vì mặt này áp vào tấm gá. Chừa trống quanh bốn lỗ M4. Phần ống lộ dưới mép bích không hàn."
-    },
-    {
-     "title": "Khoan xuyên ống, mũi 6,5 mm",
-     "note": "Tâm lỗ cách mặt sau bích 8,6 mm, khoan thẳng qua cả hai thành, theo hướng lên xuống của robot. Mài sạch ba via trong ống.",
-     "by": "drill",
-     "with": "machine"
-    },
-    {
-     "title": "In lót theo ống thật",
-     "note": "Hàn xong mới đo lỗ trong ống bằng thước cặp ở vài hướng, sửa đường kính ngoài của lót cho lọt vừa tay rồi in PETG-CF đặc. In thử một cái, ấn ổ 6901 vào phải khít, không lỏng."
+     "title": "Dọn lỗ và kiểm tra chân gối",
+     "note": "Gỡ giá đỡ, cạo sạch hai mặt gờ giữa để ổ bi ngồi phẳng. Thông sáu lỗ 4,3 mm và ba lỗ 4 mm.\nSoi quanh lỗ ổ bi và các hốc vít: thấy hở lớp hoặc nứt thì bỏ, in lại."
     }
    ]
   },
@@ -757,14 +748,8 @@
   },
   {
    "title": "Lắp vòng bi và khớp đồng vào gối",
-   "note": "Mỗi bánh hai ổ 6901-2RS (12x24x6). Trục bánh là khớp đồng lục giác 12 mm, dài 30 mm.\nĐo thân tròn của khớp trước: mô hình lấy 11 mm theo ảnh bán hàng. Lệch quá 0,1 mm thì đổi ống lót.\nDán lót nhựa vào ống của gối bằng Loctite 638, mép ngoài lót ngang mép ống. Ấn hai ổ vào từ hai phía tới gờ giữa, tì vào vòng ngoài.\nDán ống lót 12 x 11 lên thân khớp, sát đầu lục giác, để đủ giờ cho keo khô.\nLuồn khớp từ phía bánh vào tới khi lục giác chạm ổ ngoài. Phía trong lồng vòng chặn vào khớp, rồi vặn hai vít M3x4 đầu trụ qua hai lỗ trên ống, chưa siết. Đầu vít giữ cho khớp không tuột ra.\nQuay tay phải trơn. Còn rơ dọc trục thì thêm vòng chêm cạnh vòng chặn. Đừng để keo dính vào phớt ổ bi.",
+   "note": "Mỗi bánh hai ổ 6901-2RS (12x24x6). Trục bánh là khớp đồng lục giác 12 mm, dài 30 mm.\nĐo thân tròn của khớp trước: mô hình lấy 11 mm theo ảnh bán hàng. Lệch quá 0,1 mm thì đổi ống lót.\nẤn hai ổ vào gối từ hai phía tới gờ giữa, tì vào vòng ngoài.\nDán ống lót 12 x 11 lên thân khớp, sát đầu lục giác, để đủ giờ cho keo khô.\nLuồn khớp từ phía bánh vào tới khi lục giác chạm ổ ngoài. Phía trong lồng vòng chặn vào khớp, rồi vặn hai vít M3x4 đầu trụ qua hai lỗ trên thân gối, chưa siết. Đầu vít giữ cho khớp không tuột ra.\nQuay tay phải trơn. Còn rơ dọc trục thì thêm vòng chêm cạnh vòng chặn. Đừng để keo dính vào phớt ổ bi hay thân nhựa của gối.",
    "moves": [
-    {
-     "add": "gam.lot_goi[0]",
-     "on": "gam.goi_bi[0]",
-     "from": "+x",
-     "by": "glue"
-    },
     {
      "add": "gam.bi_banh[1]",
      "on": "gam.goi_bi[0]",
@@ -796,20 +781,14 @@
     {
      "add": "vit_khop[0]",
      "on": "khop_banh[0]",
-     "from": "-z",
+     "from": "-y",
      "by": "screw"
     },
     {
      "add": "vit_khop[1]",
      "on": "khop_banh[0]",
-     "from": "+z",
+     "from": "+y",
      "by": "screw"
-    },
-    {
-     "add": "gam.lot_goi[1]",
-     "on": "gam.goi_bi[1]",
-     "from": "+x",
-     "by": "glue"
     },
     {
      "add": "gam.bi_banh[3]",
@@ -842,20 +821,14 @@
     {
      "add": "vit_khop[2]",
      "on": "khop_banh[1]",
-     "from": "-z",
+     "from": "-y",
      "by": "screw"
     },
     {
      "add": "vit_khop[3]",
      "on": "khop_banh[1]",
-     "from": "+z",
+     "from": "+y",
      "by": "screw"
-    },
-    {
-     "add": "gam.lot_goi[2]",
-     "on": "gam.goi_bi[2]",
-     "from": "-x",
-     "by": "glue"
     },
     {
      "add": "gam.bi_banh[5]",
@@ -888,20 +861,14 @@
     {
      "add": "vit_khop[4]",
      "on": "khop_banh[2]",
-     "from": "-z",
+     "from": "+y",
      "by": "screw"
     },
     {
      "add": "vit_khop[5]",
      "on": "khop_banh[2]",
-     "from": "+z",
+     "from": "-y",
      "by": "screw"
-    },
-    {
-     "add": "gam.lot_goi[3]",
-     "on": "gam.goi_bi[3]",
-     "from": "-x",
-     "by": "glue"
     },
     {
      "add": "gam.bi_banh[7]",
@@ -934,13 +901,13 @@
     {
      "add": "vit_khop[6]",
      "on": "khop_banh[3]",
-     "from": "-z",
+     "from": "+y",
      "by": "screw"
     },
     {
      "add": "vit_khop[7]",
      "on": "khop_banh[3]",
-     "from": "+z",
+     "from": "-y",
      "by": "screw"
     }
    ],
@@ -952,44 +919,8 @@
    ]
   },
   {
-   "title": "Bắt gối ổ bi vào tấm gá",
-   "note": "Bốn vít M4x16 mỗi gối, đai ốc tự hãm ở phía động cơ. Hai lỗ khoan trên ống quay lên trên và xuống dưới. Siết đều theo đường chéo, kiểm tra lại sau vài giờ chạy đầu.\nBích gối vừa đỡ bánh vừa giữ cho tấm 2 mm khỏi võng, nên phải áp sát hết mặt tấm gá, lau sạch bavia trước.",
-   "moves": [
-    {
-     "add": "gam.goi_bi[0]",
-     "on": "gam.ga_banh",
-     "from": "+x",
-     "by": "screw"
-    },
-    {
-     "add": "gam.goi_bi[1]",
-     "on": "gam.ga_banh_sau[0]",
-     "from": "+x",
-     "by": "screw"
-    },
-    {
-     "add": "gam.goi_bi[2]",
-     "on": "gam.ga_banh_trai",
-     "from": "-x",
-     "by": "screw"
-    },
-    {
-     "add": "gam.goi_bi[3]",
-     "on": "gam.ga_banh_sau[1]",
-     "from": "-x",
-     "by": "screw"
-    }
-   ],
-   "show": [
-    "gam.ga_banh",
-    "gam.ga_banh_sau[0]",
-    "gam.ga_banh_trai",
-    "gam.ga_banh_sau[1]"
-   ]
-  },
-  {
-   "title": "Treo động cơ bằng đệm cao su",
-   "note": "Mỗi động cơ chỉ dùng ba vít M3x10 phía dưới, một đệm cao su ở mỗi mặt tấm gá và long đen dày 1 mm dưới đầu vít.\nLuồn trục động cơ vào lỗ 6 mm của khớp đồng trước, xoay cho mặt vát đúng một vít M3x4, siết vít đó trước rồi tới vít đối diện, qua hai lỗ trên ống, bôi keo khóa ren. Siết xong hai đầu vít phải sát thân khớp để chặn vòng chặn.\nSau cùng mới siết ba vít M3: chỉ tới khi cao su hơi ép, thân động cơ vẫn nhúc nhích được một chút. Siết cứng thì hộp số lại phải gánh tải. Bôi keo khóa ren để vít không lỏng.\nVít chỉ được ăn sâu 3 đến 3,5 mm vào mặt động cơ, dài hơn sẽ chạm bánh răng.\nQuay tay hết một vòng: chỗ nào nặng hơn là còn lệch tâm.",
+   "title": "Treo động cơ lên tấm gá bằng đệm cao su",
+   "note": "Làm bước này trước khi bắt gối, vì gối che lên ba vít động cơ.\nMỗi động cơ chỉ dùng ba vít M3x10 phía dưới, một đệm cao su ở mỗi mặt tấm gá và long đen dày 1 mm dưới đầu vít. Bôi keo khóa ren, vặn vừa chạm, chưa siết: động cơ phải còn xê dịch được để trục tự khớp với khớp đồng.\nVít chỉ được ăn sâu 3 đến 3,5 mm vào mặt động cơ, dài hơn sẽ chạm bánh răng.",
    "moves": [
     {
      "add": [
@@ -1011,7 +942,7 @@
     },
     {
      "add": "gam.dc_banh[0]",
-     "on": "khop_banh[0]",
+     "on": "gam.ga_banh",
      "from": "-x",
      "by": "screw"
     },
@@ -1035,7 +966,7 @@
     },
     {
      "add": "gam.dc_banh[1]",
-     "on": "khop_banh[1]",
+     "on": "gam.ga_banh_sau[0]",
      "from": "-x",
      "by": "screw"
     },
@@ -1059,7 +990,7 @@
     },
     {
      "add": "gam.dc_banh[2]",
-     "on": "khop_banh[2]",
+     "on": "gam.ga_banh_trai",
      "from": "+x",
      "by": "screw"
     },
@@ -1083,8 +1014,44 @@
     },
     {
      "add": "gam.dc_banh[3]",
-     "on": "khop_banh[3]",
+     "on": "gam.ga_banh_sau[1]",
      "from": "+x",
+     "by": "screw"
+    }
+   ],
+   "show": [
+    "gam.ga_banh",
+    "gam.ga_banh_sau[0]",
+    "gam.ga_banh_trai",
+    "gam.ga_banh_sau[1]"
+   ]
+  },
+  {
+   "title": "Úp gối ổ bi vào tấm gá, nối trục động cơ",
+   "note": "Luồn trục động cơ vào lỗ 6 mm của khớp đồng rồi úp gối vào tấm gá: ba hốc ở mặt sau trùm qua ba đầu vít động cơ, hai lỗ ngang 6,5 mm quay về đầu và đuôi xe. Đáy gối phải áp sát hết mặt tấm, vì nó giữ cho tấm 2 mm khỏi võng.\nMỗi gối sáu vít M4, tất cả vặn từ phía bánh. Hai vít giữa M4x20 vặn vào ren của tấm gá: đầu vít không được thò quá mặt sau tấm, vì động cơ chỉ cách 1,5 mm. Bốn vít ngoài M4x25 có long đen rộng 12 mm, giữ đai ốc tự hãm phía động cơ bằng cờ lê 7 mm mỏng. Siết chéo, khoảng 1,2 Nm. Nhựa lún dần nên siết lại sau vài giờ chạy đầu, rồi kiểm tra định kỳ.\nXoay trục cho mặt vát đúng một vít M3x4, siết vít đó trước rồi tới vít đối diện, qua hai lỗ ngang trên gối. Siết xong hai đầu vít phải sát thân khớp để chặn vòng chặn.\nSau cùng đưa lục giác 2,5 qua ba lỗ nhỏ trên gối siết ba vít động cơ: chỉ tới khi cao su hơi ép, thân động cơ vẫn nhúc nhích được một chút. Siết cứng thì hộp số lại phải gánh tải. Đừng để keo khóa ren dính vào nhựa.\nQuay tay hết một vòng: chỗ nào nặng hơn là còn lệch tâm.",
+   "moves": [
+    {
+     "add": "gam.goi_bi[0]",
+     "on": "gam.ga_banh",
+     "from": "+x",
+     "by": "screw"
+    },
+    {
+     "add": "gam.goi_bi[1]",
+     "on": "gam.ga_banh_sau[0]",
+     "from": "+x",
+     "by": "screw"
+    },
+    {
+     "add": "gam.goi_bi[2]",
+     "on": "gam.ga_banh_trai",
+     "from": "-x",
+     "by": "screw"
+    },
+    {
+     "add": "gam.goi_bi[3]",
+     "on": "gam.ga_banh_sau[1]",
+     "from": "-x",
      "by": "screw"
     }
    ]

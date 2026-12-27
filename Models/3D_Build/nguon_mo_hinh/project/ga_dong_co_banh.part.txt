@@ -23,8 +23,10 @@ part "Tấm gá động cơ bánh trước" {
   // Trục lệch 7 mm so với hộp số. Chỉ dùng 3 vít M3 phía dưới của động cơ, lỗ rộng vì động cơ treo mềm trên đệm cao su
   lo_truc = hole(tam.top, at: [0, 0], d: 13)
   lo_dong_co = hole(tam.top, at: [[-13.42, -14.75], [13.42, -14.75], [0, -22.5]], d: 4.5)
-  // Bốn vít M4x16 giữ gối đỡ ổ bi, đai ốc tự hãm phía động cơ
-  lo_goi = hole(tam.top, at: [[-24, -5.5], [24, -5.5], [-24, 6.5], [24, 6.5]], d: 4.3)
+  // Bốn vít M4x25 giữ gối đỡ ổ bi, đai ốc tự hãm phía động cơ
+  lo_goi = hole(tam.top, at: [[-24, 6.5], [24, 6.5], [-25, -17.5], [25, -17.5]], d: 4.3)
+  // Hai lỗ taro M4 cho vít giữa của gối, sau tấm không có chỗ đặt đai ốc
+  lo_ren = hole(tam.top, at: [[-7.7, -19.3], [7.7, -19.3]], thread: "M4")
   lo_tai = hole(bich.top, at: [37, -18.8], d: 5.4)
   lo_khung = hole(tam.top, at: [[-22, 26.2], [0, 26.2], [22, 26.2]], d: 5.4)
   lo_tren = hole(tai_tren.back, at: [[22, -10], [-27.5, -10]], d: 5.4)

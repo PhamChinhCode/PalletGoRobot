@@ -14,12 +14,12 @@ part "Khớp đồng lục giác 12 mm" {
   sketch dau on xy(29) { h = polygon([[6.928, 0], [3.464, 6], [-3.464, 6], [-6.928, 0], [-3.464, -6], [3.464, -6]]) - circle(d: 3.3) }
   luc_giac = extrude(dau, 6)
   // Hai lỗ ren M3 đối nhau cho vít khóa trục động cơ
-  sketch lo_m3 on xz(4.5) { c = circle(d: 3, center: [0, 10.6]) }
+  sketch lo_m3 on yz(4.5) { c = circle(d: 3, center: [0, 10.6]) }
   lo_vit_1 = cut(lo_m3, depth: 4, both: true)
-  sketch lo_m3b on xz(-4.5) { c = circle(d: 3, center: [0, 10.6]) }
+  sketch lo_m3b on yz(-4.5) { c = circle(d: 3, center: [0, 10.6]) }
   lo_vit_2 = cut(lo_m3b, depth: 4, both: true)
-  frame vit_1 = place(origin: [0, 0, 10.6], z: [0, -1, 0], x: [1, 0, 0])
-  frame vit_2 = place(origin: [0, 0, 10.6], z: [0, 1, 0], x: [1, 0, 0])
+  frame vit_1 = place(origin: [0, 0, 10.6], z: [-1, 0, 0], x: [0, 1, 0])
+  frame vit_2 = place(origin: [0, 0, 10.6], z: [1, 0, 0], x: [0, 1, 0])
   frame ong = place(origin: [0, 0, 14.4], z: [0, 0, 1], x: [1, 0, 0])
   frame chan = place(origin: [0, 0, 13.4], z: [0, 0, 1], x: [1, 0, 0])
   frame banh = place(origin: [0, 0, 42.5], z: [0, 0, 1], x: [1, 0, 0])

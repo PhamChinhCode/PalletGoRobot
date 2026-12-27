@@ -19,7 +19,7 @@ assembly "Khay trái: pin Jetson, Jetson, driver bước" {
   frame cho_driver_buoc = place(origin: [-124, 72, 281], z: [-1, 0, 0], x: [0, -1, 0])
   joint bat_driver_buoc = fixed(cho_driver_buoc, driver_buoc.o, same_way: true)
   use nguon_jetson = part("nguon_jetson.part")
-  frame cho_nguon_jetson = place(origin: [-124, 165, 264], z: [-1, 0, 0], x: [0, -1, 0])
+  frame cho_nguon_jetson = place(origin: [-124, 162, 264], z: [-1, 0, 0], x: [0, -1, 0])
   joint bat_nguon_jetson = fixed(cho_nguon_jetson, nguon_jetson.o, same_way: true)
   use cau_chi_jetson = part("de_cau_chi.part", tri_so: 5)
   frame cho_cau_chi_jetson = place(origin: [-124, 137.5, 214.5], z: [-1, 0, 0], x: [0, -1, 0])

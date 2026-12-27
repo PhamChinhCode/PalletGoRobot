@@ -7,11 +7,11 @@
  "inputs": [],
  "partMaterial": "Cast acrylic",
  "madeFor": {
-  "loads": "source=dopla2e3345610868;axis=z;parts=01e7y,7,0 021mu,9,0 0438j,1,0 0lk1z,1,0 0lx4i,3,0 0ovco,4,0 0rpjz,1,0 0x1xg,1,0 17as2,3,1 1ba7m,4,0 1ftq9,2,0 1q9b4,2,0 26bsk,1,0 298fn,1,0 2goxd,1,1 32t38,4,0 3fi8a,12,4 3nxl1,4,0 45rx1,1,0 4h6hs,4,0 4mgcx,2,0 5nh61,4,0 5rm1c,1,0 67ym4,8,0 7c1d4,22,0 7c97l,1,0 7f4x8,1,0 7iwz0,2,0 7ze9d,1,0 85t90,2,0 8zp3s,4,0 9dly4,1,0 9n9i4,4,0 9tu6z,2,0 a7llz,2,0 a9fwt,4,0 asdao,2,1 aux6b,1,1 axrmv,1,0 b1fog,1,0 bf10c,1,0 bmazg,1,0 bqpnk,2,0 bw8w9,6,0 c0nza,1,0 cm0gs,2,1 d032v,4,0 dvidh,1,0 dz7d6,4,2 ebd0z,1,1 efauo,1,0 f34mh,4,0 f9ao4,9,0 fdta9,12,1 fdu5c,2,0 ff9km,1,0 fmn5t,1,0 g6p13,1,0 gbpj6,1,0 hh42l,2,0 hjqh3,6,0 hs2ug,1,0 i26s2,18,0 iveck,4,0 iw3o2,2,0 j5vm2,1,0 jgm2l,4,2 jy82d,12,0 kaofq,1,0 kbst6,2,0 kdkte,1,0 kp5mt,1,0 kvf50,1,0 lc8ja,1,0 lcdej,2,0 m7l5v,1,0 mfwqf,15,4 mgpkc,2,0 n536x,10,0 n5l9z,1,0 nayfb,2,0 o6xdn,1,0 oly6a,8,4 onpi5,1,0 oozbh,1,0 os578,4,0 p6wkx,4,0 p9nh9,2,0 pa5w5,1,0 qgw7x,1,0 qh42z,2,0 r8zyv,40,4 rdfa3,2,0 s1owl,4,0 sk27b,1,0 spq63,1,0 szc9e,1,0 td667,1,0 txxp5,5,0 u75k3,8,0 uq4ci,4,0 uxr4d,2,0 v8fdj,1,0 w9ddu,1,0 wtv4f,8,0 ww0yh,2,0 xdkh1,1,0 xlvf9,1,0 xpmtq,1,0 yjceu,2,0 yqs4p,1,1 yzn02,4,0 zc866,3,0 zt17e,1,0 zt1d8,1,0 zt7eo,1,0 zzwhl,2,0;17as2:contact=-135,135,-42.5,-2.5 118,311,203.5,225.5 -3,2,2,2;2goxd:contact=-135,135,29,132 118,311,130.3,220.8 -3,2,2,2;3fi8a:contact=-135,135,-135,-135,135,135,-135,-135,135,135 118,311,118,118,257,257,132,132,272,272 -3,2,-3,-3,-3,-3,2,2,2,2;asdao:contact=-135,135,-135,-124 118,311,118,311 -3,2,2,2;aux6b:contact=-135,135,-87,-13 118,311,227,301 -3,2,2,2;cm0gs:contact=-135,135,-72.9,27.9 118,311,118,202.9 -3,2,2,2;dz7d6:contact=-135,135,-131.5,-131.5,-98.5,-98.5 118,311,118,239.5,128.5,268.5 -3,2,-3,-3,-3,-3;ebd0z:contact=-135,135,-7,93 118,311,251,311 -3,2,2,2;fdta9:contact=-135,135,113,135 118,311,229,256 -3,2,-3,2;jgm2l:contact=-135,135,-127.5,-127.5,-102.5,-102.5 118,311,118,239.5,124.5,264.5 -3,2,-3,-3,2,2;mfwqf:contact=-135,135,-135,-135,135,135,-135,-135,135,135 118,311,118,118,237,237,118,118,257,257 -3,2,-3,-3,-3,-3,2,2,2,2;oly6a:contact=-135,135,-91,-91,97,97,-71,-71,117,117 118,311,119,119,259,259,131,131,271,271 -3,2,-3,-3,-3,-3,-1.5,-1.5,-1.5,-1.5;r8zyv:contact=-135,135,-130.5,-130.5,-106.5,-106.5,-123.5,-123.5,-99.5,-99.5 118,311,120.5,120.5,260.5,260.5,127.5,127.5,267.5,267.5 -3,2,-3,-3,-3,-3,-1.5,-1.5,-1.5,-1.5;yqs4p:contact=-135,135,124,135 118,311,118,311 -3,2,-3,2;yqs4p:material=PETG-CF;dz7d6:material=6061-T6;cm0gs:layout=17100,164.7,28.8,160.5,-122,270,193,5;#=u5cak1",
-  "touches": "0=1;0:yqs4p=1;1=1;1:yqs4p=1;2=1;2:yqs4p=1;3=1;3:yqs4p=1;4=0;5=0;6=0;7=0;8=0;9=1;9:cm0gs=1;10=1;10:cm0gs=1;11=1;11:cm0gs=1;12=1;12:cm0gs=1;13=0",
+  "loads": "source=d1ny4w3s3345610868;axis=z;parts=01e7y,7,0 021mu,9,0 0438j,1,0 0lk1z,1,0 0lx4i,3,0 0ovco,4,0 0rpjz,1,0 0x1xg,1,0 17as2,3,1 1ba7m,4,0 1ftq9,2,0 1q9b4,2,0 26bsk,1,0 298fn,1,0 2goxd,1,1 32t38,4,0 3fi8a,12,4 3nxl1,4,0 45rx1,1,0 4h6hs,4,0 4mgcx,2,0 5nh61,4,0 5rm1c,1,0 5uu5k,1,0 67ym4,8,0 7c1d4,22,0 7c97l,1,0 7f4x8,1,0 7iwz0,2,0 7ze9d,1,0 85t90,2,0 8zp3s,4,0 9dly4,1,0 9n9i4,4,0 9tu6z,2,0 a7llz,2,0 a9fwt,8,2 asdao,2,1 aux6b,1,1 axrmv,1,0 b1fog,1,0 bf10c,1,0 bmazg,1,0 bqpnk,2,0 bw8w9,18,5 c0nza,1,0 cm0gs,2,1 d032v,4,0 dvidh,1,0 ebd0z,1,1 efauo,1,0 f34mh,4,0 f9ao4,9,0 fdta9,12,1 fdu5c,2,0 ff9km,1,0 fmn5t,1,0 g6p13,1,0 gbpj6,1,0 hh42l,2,0 hjqh3,2,0 hs2ug,1,0 i26s2,18,0 iveck,4,0 iw3o2,2,0 j5vm2,1,0 jy82d,12,0 kaofq,1,0 kbst6,2,0 kdkte,1,0 kp5mt,1,0 kvf50,1,0 lc8ja,1,0 lcdej,2,0 m7l5v,1,0 mfwqf,15,4 mgpkc,2,0 n536x,10,0 n5l9z,1,0 nayfb,2,0 o6xdn,1,0 oly6a,8,4 onpi5,1,0 oozbh,1,0 os578,4,0 p6wkx,4,0 p9nh9,2,0 pa5w5,1,0 qgw7x,1,0 qh42z,2,0 r8zyv,24,0 rdfa3,2,0 s1owl,4,0 sk27b,1,0 spq63,1,0 szc9e,1,0 td667,1,0 txxp5,5,0 uq4ci,4,0 uxr4d,2,0 v8fdj,1,0 w9ddu,1,0 wtv4f,8,0 ww0yh,2,0 xdkh1,1,0 xlvf9,1,0 xpmtq,1,0 yjceu,2,0 yqs4p,1,1 yzn02,2,0 zc866,3,0 zt17e,1,0 zt1d8,1,0 zt7eo,1,0 zzwhl,2,0;17as2:contact=-135,135,-42.5,-2.5 118,311,203.5,225.5 -3,2,2,2;2goxd:contact=-135,135,29,132 118,311,130.3,220.8 -3,2,2,2;3fi8a:contact=-135,135,-135,-135,135,135,-135,-135,135,135 118,311,118,118,257,257,132,132,272,272 -3,2,-3,-3,-3,-3,2,2,2,2;a9fwt:contact=-135,135,-131.1,-131.1,-88.9,-88.9 118,311,118,230.9,139.1,279.1 -3,2,-3,-3,2,2;asdao:contact=-135,135,-135,-124 118,311,118,311 -3,2,2,2;aux6b:contact=-135,135,-84,-10 118,311,227,301 -3,2,2,2;bw8w9:contact=-135,135,-128.7,-128.7,-97.7,-97.7,-97.7,-122.3,-122.3,-91.3,-91.3,-91.3 118,311,124.8,124.8,233.8,264.8,264.8,130.3,130.3,239.3,270.3,270.3 -3,2,-3,-3,-3,-3,-3,2,2,2,2,2;cm0gs:contact=-135,135,-72.9,27.9 118,311,118,202.9 -3,2,2,2;ebd0z:contact=-135,135,-7,93 118,311,251,311 -3,2,2,2;fdta9:contact=-135,135,113,135 118,311,229,256 -3,2,-3,2;mfwqf:contact=-135,135,-135,-135,135,135,-135,-135,135,135 118,311,118,118,237,237,118,118,257,257 -3,2,-3,-3,-3,-3,2,2,2,2;oly6a:contact=-135,135,-86,-86,97,97,-66,-66,117,117 118,311,119,119,259,259,131,131,271,271 -3,2,-3,-3,-3,-3,-1.5,-1.5,-1.5,-1.5;yqs4p:contact=-135,135,124,135 118,311,118,311 -3,2,-3,2;yqs4p:material=PETG-CF;a9fwt:material=1018 steel;cm0gs:layout=17100,164.7,28.8,160.5,-122,270,193,5;#=lu2b7s",
+  "touches": "0=1;0:yqs4p=1;1=1;1:yqs4p=1;2=1;2:yqs4p=1;3=1;3:yqs4p=1;4=0.36;4:a9fwt=0.36;5=0;6=0;7=0.28;7:a9fwt=0.28;8=0;9=1;9:cm0gs=1;10=1;10:cm0gs=1;11=1;11:cm0gs=1;12=1;12:cm0gs=1;13=0",
   "strength": "formed=;settings=1o5yncp;layers=;figures=450096883;yield=40",
-  "answer": "source=d1lj6egl3345610868;axis=z;solid=1414058412;strength=2688076781;up=[0,1,0];asked=2708778419;seconds=24",
-  "edges": "r31dbh=x 124~134 -135~135 middle max0:130.7 min0:127.3,y 261~271 118~311 middle min0:264.3 max0:267.7|lo_canh hole [0,0,-1] from [127.3,264.3,-3] to [130.7,267.7,2] 0t7z-zdhv-314-330q-v2ir-@qys7;c927s0=x 124~134 -135~135 middle max0:130.7 min0:127.3,y 299~309 118~311 middle min0:302.3 max0:305.7|lo_canh hole [0,0,-1] from [127.3,302.3,-3] to [130.7,305.7,2] 0t7z-b5wl-314-uziq-doct-@uu4g;exxti0=x 131~135 -135~135 middle max:135 min0:131,y 150.5~164.5 118~311 middle min1:150.2 min2:164.8|tam flat [1,0,0] from [131,144.8,-3] to [131,150.2,2] 0t7z-oitc-100-dw4d-2y8w-@47v2|tam flat [0,-1,0] from [131,150.2,-3] to [135,150.2,2] 0t7z-hfnj-100-uxkq-hzv7-@qm6o|tam flat [0,1,0] from [131,164.8,-3] to [135,164.8,2] 0t7z-i012-100-80tu-mnzn-@hd7o;15rtv3a=x 131~135 -135~135 middle max:135 min0:131,y 180.5~194.5 118~311 middle min1:180.2 min2:194.8|tam flat [1,0,0] from [131,164.8,-3] to [131,180.2,2] 0t7z-icie-100-kfsj-dw4d-@47v2|tam flat [0,-1,0] from [131,180.2,-3] to [135,180.2,2] 0t7z-3mwk-100-qrzz-rjro-@q7vn|tam flat [0,1,0] from [131,194.8,-3] to [135,194.8,2] 0t7z-a1gz-100-5e01-ky0w-@gywn;n4jk8l=x -134~-124 -135~135 middle min0:-130.7 max0:-127.3,y 130~140 118~311 middle min0:133.3 max0:136.7|lo_canh hole [0,0,-1] from [-130.7,133.3,-3] to [-127.3,136.7,2] 0t7z-jbrx-314-2wtp-wpjv-@2cnp;1xy6fv9=x -134~-124 -135~135 middle min0:-130.7 max0:-127.3,y 173~183 118~311 middle min0:176.3 max0:179.7|lo_canh hole [0,0,-1] from [-130.7,176.3,-3] to [-127.3,179.7,2] 0t7z-m4wa-314-wpjv-1npq-@qivy;1oqoctt=x -134~-124 -135~135 middle min0:-130.7 max0:-127.3,y 215~225 118~311 middle min0:218.3 max0:221.7|lo_canh hole [0,0,-1] from [-130.7,218.3,-3] to [-127.3,221.7,2] 0t7z-9l87-314-2wtp-v2ir-@s0d7;2v1ull=x -134~-124 -135~135 middle min0:-130.7 max0:-127.3,y 271~281 118~311 middle min0:274.3 max0:277.7|lo_canh hole [0,0,-1] from [-130.7,274.3,-3] to [-127.3,277.7,2] 0t7z-ph4h-314-doct-wpjv-@1vhw;1vkmkvu=x -134~-124 -135~135 middle min0:-130.7 max0:-127.3,y 299~309 118~311 middle min0:302.3 max0:305.7|lo_canh hole [0,0,-1] from [-130.7,302.3,-3] to [-127.3,305.7,2] 0t7z-jwji-314-v2ir-wpjv-@u1jd;xwx12z=x -55.5~-55.5 -135~135 near max0:-56.25 min1:11.25,y 144~144 118~311 near min0:143.75 max0:148.25,z 2~2 2~2 near min:2 min:2|lo_hoc hole [0,0,-1] from [-60.75,143.75,-3] to [-56.25,148.25,2] 0t7z-lbb2-314-s4g0-o0yz-@qwb9|lo_hoc hole [0,0,-1] from [11.25,143.75,-3] to [15.75,148.25,2] 0t7z-em1k-314-vvyt-cyvy-@jkev;1oqeerd=x 16.5~16.5 -135~135 near max0:15.75 min1:33.8,y 144~144 118~311 near min0:143.75 max0:148.25,z 2~2 2~2 near min:2 min:2|lo_hoc hole [0,0,-1] from [11.25,143.75,-3] to [15.75,148.25,2] 0t7z-em1k-314-vvyt-cyvy-@jkev|lo_mach hole [0,0,-1] from [33.8,134.8,-3] to [37.2,138.2,2] 0t7z-8pak-314-qizk-xh7z-@b2rg;1xhye15=x -55.5~-55.5 -135~135 near max0:-56.25 min1:-39.2,y 182~182 118~311 near min0:181.75 max0:186.25,z 2~2 2~2 near min:2 min:2|lo_hoc hole [0,0,-1] from [-60.75,181.75,-3] to [-56.25,186.25,2] 0t7z-bkrc-314-cyvy-vvyt-@j4im|lo_mach hole [0,0,-1] from [-39.2,212.8,-3] to [-35.8,216.2,2] 0t7z-dyli-314-xh7z-o9ko-@syvo;iaw38b=x 16.5~16.5 -135~135 near max0:15.75 min1:33.8,y 182~182 118~311 near min0:181.75 max0:186.25,z 2~2 2~2 near min:2 min:2|lo_hoc hole [0,0,-1] from [11.25,181.75,-3] to [15.75,186.25,2] 0t7z-seke-314-o0yz-s4g0-@nfr4|lo_mach hole [0,0,-1] from [33.8,212.8,-3] to [37.2,216.2,2] 0t7z-okmq-314-xh7z-o9ko-@x6df;1n49thg=x 20~20 -135~135 near max0:-1.3 min1:33.8,y 240~240 118~311 near min0:253.3 min2:240,z 2~2 2~2 near min:2 min:2|lo_mach hole [0,0,-1] from [-4.7,253.3,-3] to [-1.3,256.7,2] 0t7z-vajw-314-xh7z-jwvx-@a9e0|lo_mach hole [0,0,-1] from [33.8,212.8,-3] to [37.2,216.2,2] 0t7z-okmq-314-xh7z-o9ko-@x6df|khe_day_rut concave [0,0,-1] from [-10,240,-3] to [-6,242,2] 0t7z-6bge-157-j4iw-9k1t-@8p94"
+  "answer": "source=d1ny4w3s3345610868;axis=z;solid=1503349332;strength=2688076781;up=[0,1,0];asked=147259150;seconds=23",
+  "edges": "dn4xra=x 124~134 -135~135 middle max0:130.7 min0:127.3,y 261~271 118~311 middle min0:264.3 max0:267.7|lo_canh hole [0,0,-1] from [127.3,264.3,-3] to [130.7,267.7,2] 0t7z-zdhv-314-330q-rwq8-@qys7;tpe7n=x 124~134 -135~135 middle max0:130.7 min0:127.3,y 299~309 118~311 middle min0:302.3 max0:305.7|lo_canh hole [0,0,-1] from [127.3,302.3,-3] to [130.7,305.7,2] 0t7z-b5wl-314-uziq-doct-@uu4g;1zk39j=x 131~135 -135~135 middle max:135 min0:131,y 150.5~164.5 118~311 middle min1:150.2 min2:164.8|tam flat [1,0,0] from [131,144.8,-3] to [131,150.2,2] 0t7z-oitc-100-dw4d-2y8w-@s5xh|tam flat [0,-1,0] from [131,150.2,-3] to [135,150.2,2] 0t7z-beku-100-uxkq-hzv7-@ptkm|tam flat [0,1,0] from [131,164.8,-3] to [135,164.8,2] 0t7z-i012-100-80tu-mnzn-@gklm;el8ja5=x 131~135 -135~135 middle max:135 min0:131,y 180.5~194.5 118~311 middle min1:180.2 min2:194.8|tam flat [1,0,0] from [131,164.8,-3] to [131,180.2,2] 0t7z-icie-100-kfsj-dw4d-@s5xh|tam flat [0,-1,0] from [131,180.2,-3] to [135,180.2,2] 0t7z-3jj5-100-qrzz-rjro-@pf9l|tam flat [0,1,0] from [131,194.8,-3] to [135,194.8,2] 0t7z-a1gz-100-5e01-ky0w-@g6al;p15b8m=x -134~-124 -135~135 middle min0:-130.7 max0:-127.3,y 130~140 118~311 middle min0:133.3 max0:136.7|lo_canh hole [0,0,-1] from [-130.7,140.3,-3] to [-127.3,143.7,2] 0t7z-jbrx-314-2wtp-wpjv-@2cnp;1q2b852=x -134~-124 -135~135 middle min0:-130.7 max0:-127.3,y 173~183 118~311 middle min0:176.3 max0:179.7|lo_canh hole [0,0,-1] from [-130.7,176.3,-3] to [-127.3,179.7,2] 0t7z-m4wa-314-fv1p-wpjv-@qivy;hvli2=x -134~-124 -135~135 middle min0:-130.7 max0:-127.3,y 215~225 118~311 middle min0:218.3 max0:221.7|lo_canh hole [0,0,-1] from [-130.7,218.3,-3] to [-127.3,221.7,2] 0t7z-9l87-314-2wtp-rwq8-@s0d7;xxnpre=x -134~-124 -135~135 middle min0:-130.7 max0:-127.3,y 271~281 118~311 middle min0:274.3 max0:277.7|lo_canh hole [0,0,-1] from [-130.7,281.3,-3] to [-127.3,284.7,2] 0t7z-ph4h-314-doct-wpjv-@1vhw;13ymuph=x -134~-124 -135~135 middle min0:-130.7 max0:-127.3,y 299~309 118~311 middle min0:302.3 max0:305.7|lo_canh hole [0,0,-1] from [-130.7,302.3,-3] to [-127.3,305.7,2] 0t7z-jwji-314-rwq8-wpjv-@u1jd;ljkfxk=x -55.5~-55.5 -135~135 near max0:-56.25 min1:11.25,y 144~144 118~311 near min0:143.75 max0:148.25,z 2~2 2~2 near min:2 min:2|lo_hoc hole [0,0,-1] from [-60.75,143.75,-3] to [-56.25,148.25,2] 0t7z-lbb2-314-s4g0-o0yz-@qwb9|lo_hoc hole [0,0,-1] from [11.25,143.75,-3] to [15.75,148.25,2] 0t7z-em1k-314-vvyt-cyvy-@jkev;b02t68=x 16.5~16.5 -135~135 near max0:15.75 min1:33.8,y 144~144 118~311 near min0:143.75 max0:148.25,z 2~2 2~2 near min:2 min:2|lo_hoc hole [0,0,-1] from [11.25,143.75,-3] to [15.75,148.25,2] 0t7z-em1k-314-vvyt-cyvy-@jkev|lo_mach hole [0,0,-1] from [33.8,134.8,-3] to [37.2,138.2,2] 0t7z-8pak-314-qizk-xh7z-@b2rg;lj8tn2=x -55.5~-55.5 -135~135 near max0:-56.25 min1:-39.2,y 182~182 118~311 near min0:181.75 max0:186.25,z 2~2 2~2 near min:2 min:2|lo_hoc hole [0,0,-1] from [-60.75,181.75,-3] to [-56.25,186.25,2] 0t7z-bkrc-314-cyvy-vvyt-@j4im|lo_mach hole [0,0,-1] from [-39.2,212.8,-3] to [-35.8,216.2,2] 0t7z-dyli-314-xh7z-o9ko-@syvo;1d8eyli=x 16.5~16.5 -135~135 near max0:15.75 min1:33.8,y 182~182 118~311 near min0:181.75 max0:186.25,z 2~2 2~2 near min:2 min:2|lo_hoc hole [0,0,-1] from [11.25,181.75,-3] to [15.75,186.25,2] 0t7z-seke-314-o0yz-s4g0-@nfr4|lo_mach hole [0,0,-1] from [33.8,212.8,-3] to [37.2,216.2,2] 0t7z-okmq-314-xh7z-o9ko-@x6df;6v0485=x 20~20 -135~135 near max0:-1.3 min1:33.8,y 240~240 118~311 near min0:253.3 min2:240,z 2~2 2~2 near min:2 min:2|lo_mach hole [0,0,-1] from [-4.7,253.3,-3] to [-1.3,256.7,2] 0t7z-vajw-314-xh7z-jwvx-@a9e0|lo_mach hole [0,0,-1] from [33.8,212.8,-3] to [37.2,216.2,2] 0t7z-okmq-314-xh7z-o9ko-@x6df|khe_day_rut concave [0,0,-1] from [-55,221,-3] to [-53,225,2] 0t7z-6bge-157-rany-kqkk-@plpl"
  },
  "partBox": [
   [-135,118,-3],
@@ -34,7 +34,7 @@
   {
    "name": "Vít cánh trước 1",
    "faces": [
-    "tam flat [0,0,-1] from [-135,118,-3] to [135,311,-3] 0t7z-lpm3-89-@u67r"
+    "tam flat [0,0,-1] from [-135,118,-3] to [135,311,-3] 0t7z-lpm3-86-@u67r"
    ],
    "between": {
     "x": ["124 mm","134 mm"],
@@ -44,7 +44,7 @@
   {
    "name": "Vít cánh trước 2",
    "faces": [
-    "tam flat [0,0,-1] from [-135,118,-3] to [135,311,-3] 0t7z-lpm3-89-@u67r"
+    "tam flat [0,0,-1] from [-135,118,-3] to [135,311,-3] 0t7z-lpm3-86-@u67r"
    ],
    "between": {
     "x": ["124 mm","134 mm"],
@@ -54,7 +54,7 @@
   {
    "name": "Lưỡi cài 1",
    "faces": [
-    "tam flat [0,0,-1] from [-135,118,-3] to [135,311,-3] 0t7z-lpm3-89-@u67r"
+    "tam flat [0,0,-1] from [-135,118,-3] to [135,311,-3] 0t7z-lpm3-86-@u67r"
    ],
    "between": {
     "x": ["131 mm","135 mm"],
@@ -64,7 +64,7 @@
   {
    "name": "Lưỡi cài 2",
    "faces": [
-    "tam flat [0,0,-1] from [-135,118,-3] to [135,311,-3] 0t7z-lpm3-89-@u67r"
+    "tam flat [0,0,-1] from [-135,118,-3] to [135,311,-3] 0t7z-lpm3-86-@u67r"
    ],
    "between": {
     "x": ["131 mm","135 mm"],
@@ -74,17 +74,17 @@
   {
    "name": "Vít cánh sau 1",
    "faces": [
-    "tam flat [0,0,-1] from [-135,118,-3] to [135,311,-3] 0t7z-lpm3-89-@u67r"
+    "tam flat [0,0,-1] from [-135,118,-3] to [135,311,-3] 0t7z-lpm3-86-@u67r"
    ],
    "between": {
     "x": ["-134 mm","-124 mm"],
-    "y": ["130 mm","140 mm"]
+    "y": ["137 mm","147 mm"]
    }
   },
   {
    "name": "Vít cánh sau 2",
    "faces": [
-    "tam flat [0,0,-1] from [-135,118,-3] to [135,311,-3] 0t7z-lpm3-89-@u67r"
+    "tam flat [0,0,-1] from [-135,118,-3] to [135,311,-3] 0t7z-lpm3-86-@u67r"
    ],
    "between": {
     "x": ["-134 mm","-124 mm"],
@@ -94,7 +94,7 @@
   {
    "name": "Vít cánh sau 3",
    "faces": [
-    "tam flat [0,0,-1] from [-135,118,-3] to [135,311,-3] 0t7z-lpm3-89-@u67r"
+    "tam flat [0,0,-1] from [-135,118,-3] to [135,311,-3] 0t7z-lpm3-86-@u67r"
    ],
    "between": {
     "x": ["-134 mm","-124 mm"],
@@ -104,17 +104,17 @@
   {
    "name": "Vít cánh sau 4",
    "faces": [
-    "tam flat [0,0,-1] from [-135,118,-3] to [135,311,-3] 0t7z-lpm3-89-@u67r"
+    "tam flat [0,0,-1] from [-135,118,-3] to [135,311,-3] 0t7z-lpm3-86-@u67r"
    ],
    "between": {
     "x": ["-134 mm","-124 mm"],
-    "y": ["271 mm","281 mm"]
+    "y": ["278 mm","288 mm"]
    }
   },
   {
    "name": "Vít cánh sau 5",
    "faces": [
-    "tam flat [0,0,-1] from [-135,118,-3] to [135,311,-3] 0t7z-lpm3-89-@u67r"
+    "tam flat [0,0,-1] from [-135,118,-3] to [135,311,-3] 0t7z-lpm3-86-@u67r"
    ],
    "between": {
     "x": ["-134 mm","-124 mm"],
@@ -126,7 +126,7 @@
   {
    "name": "Vít hộc dưới 1",
    "faces": [
-    "tam flat [0,0,1] from [-135,118,2] to [135,311,2] 0t7z-lpm3-89-@o76a"
+    "tam flat [0,0,1] from [-135,118,2] to [135,311,2] 0t7z-lpm3-86-@o76a"
    ],
    "spot": ["-55.5 mm","144 mm","2 mm"],
    "force": [0,"-5.5 N","-8.1 N"],
@@ -135,7 +135,7 @@
   {
    "name": "Vít hộc dưới 2",
    "faces": [
-    "tam flat [0,0,1] from [-135,118,2] to [135,311,2] 0t7z-lpm3-89-@o76a"
+    "tam flat [0,0,1] from [-135,118,2] to [135,311,2] 0t7z-lpm3-86-@o76a"
    ],
    "spot": ["16.5 mm","144 mm","2 mm"],
    "force": [0,"-5.5 N","-8.1 N"],
@@ -144,7 +144,7 @@
   {
    "name": "Vít hộc trên 1",
    "faces": [
-    "tam flat [0,0,1] from [-135,118,2] to [135,311,2] 0t7z-lpm3-89-@o76a"
+    "tam flat [0,0,1] from [-135,118,2] to [135,311,2] 0t7z-lpm3-86-@o76a"
    ],
    "spot": ["-55.5 mm","182 mm","2 mm"],
    "force": [0,"-5.5 N","8.1 N"],
@@ -153,7 +153,7 @@
   {
    "name": "Vít hộc trên 2",
    "faces": [
-    "tam flat [0,0,1] from [-135,118,2] to [135,311,2] 0t7z-lpm3-89-@o76a"
+    "tam flat [0,0,1] from [-135,118,2] to [135,311,2] 0t7z-lpm3-86-@o76a"
    ],
    "spot": ["16.5 mm","182 mm","2 mm"],
    "force": [0,"-5.5 N","8.1 N"],
@@ -162,7 +162,7 @@
   {
    "name": "Tay tì 5 kg",
    "faces": [
-    "tam flat [0,0,1] from [-135,118,2] to [135,311,2] 0t7z-lpm3-89-@o76a"
+    "tam flat [0,0,1] from [-135,118,2] to [135,311,2] 0t7z-lpm3-86-@o76a"
    ],
    "spot": ["20 mm","240 mm","2 mm"],
    "force": [0,0,"-49 N"],

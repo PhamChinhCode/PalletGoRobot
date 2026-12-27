@@ -9,9 +9,9 @@ part "Máng đỡ đai" {
   param lo_ma_giua: length = 4 in 3..6.5 "Lỗ phía má giữa"
   // Tâm làn x = 0, phía động cơ ở +x. Hai thành tì sát mặt trong má giữa (-52.5) và má ngoài (53.5). Hai đường trượt đai dán băng PTFE 0.1 mm
   let day_dai = 0.9
-  sketch v on xy(-day_dai) { r = polygon([[-52.5, 2], [53.5, 2], [53.5, 160], [45, 160], [45, 218], [-52.5, 218]]) - rect(46, 60, center: [0, 50], corner: 6) - rect(46, 60, center: [0, 130], corner: 6) }
+  sketch v on xy(-day_dai) { r = polygon([[-52.5, 2], [53.5, 2], [53.5, 160], [45, 160], [45, 213], [-52.5, 213]]) - rect(46, 60, center: [0, 50], corner: 6) - rect(46, 60, center: [0, 130], corner: 6) }
   mat = extrude(v, 3, down: true)
-  sketch th on xy(-day_dai) { r = rect(5, 158, center: [51, 81]) + rect(5, 158, center: [-50, 81]) + rect(4, 216, center: [27, 110]) + rect(4, 216, center: [-27, 110]) }
+  sketch th on xy(-day_dai) { r = rect(5, 158, center: [51, 81]) + rect(5, 158, center: [-50, 81]) + rect(4, 211, center: [27, 107.5]) + rect(4, 211, center: [-27, 107.5]) }
   gan_doc = extrude(th, 11, down: true)
   lo_phai = hole(gan_doc.right, at: [[20, -8], [100, -8], [140, -8]], d: 4, depth: 5)
   lo_trai = hole(gan_doc.left, at: [[-20, -8], [-100, -8], [-140, -8]], d: lo_ma_giua, depth: 5)

@@ -1,5 +1,5 @@
 partdown 2
-assembly "Khay phải: pin động lực, nguồn, bo F4, MiniPID" {
+assembly "Khay phải: pin động lực, nguồn, bo F4, MiniPID, driver băng tải" {
   frame goc = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 
   // Tấm khay phẳng và hai cánh in 3D, bắt vào hai cột bằng sáu vít M5, tấm hông là nắp
@@ -18,15 +18,15 @@ assembly "Khay phải: pin động lực, nguồn, bo F4, MiniPID" {
   use mach_f4 = part("mach_108x83.part")
   frame cho_mach_f4 = place(origin: [124, 58, 269], z: [1, 0, 0], x: [0, 1, 0])
   joint bat_mach_f4 = fixed(cho_mach_f4, mach_f4.o, same_way: true)
-  use minipid = part("mach_minipid.part", copies: 4)
-  frame cho_minipid_0 = place(origin: [124, 217.5, 162], z: [1, 0, 0], x: [0, 0, 1])
+  use minipid = part("mach_minipid.part", copies: 2)
+  frame cho_minipid_0 = place(origin: [124, 141, 248.5], z: [1, 0, 0], x: [0, 1, 0])
   joint bat_minipid_0 = fixed(cho_minipid_0, minipid[0].o, same_way: true)
-  frame cho_minipid_1 = place(origin: [124, 141, 248.5], z: [1, 0, 0], x: [0, 1, 0])
+  frame cho_minipid_1 = place(origin: [124, 141, 290], z: [1, 0, 0], x: [0, 1, 0])
   joint bat_minipid_1 = fixed(cho_minipid_1, minipid[1].o, same_way: true)
-  frame cho_minipid_2 = place(origin: [124, 141, 290], z: [1, 0, 0], x: [0, 1, 0])
-  joint bat_minipid_2 = fixed(cho_minipid_2, minipid[2].o, same_way: true)
-  frame cho_minipid_3 = place(origin: [124, 190, 255.5], z: [1, 0, 0], x: [0, 0, 1])
-  joint bat_minipid_3 = fixed(cho_minipid_3, minipid[3].o, same_way: true)
+  // Bốn driver của băng tải, thay cho hai MiniPID cũ
+  use driver_bang = part("cum_tmc2209_uart.part")
+  frame cho_driver_bang = place(origin: [124, 193, 174.5], z: [1, 0, 0], x: [0, 0, 1])
+  joint bat_driver_bang = fixed(cho_driver_bang, driver_bang.o, same_way: true)
   use cau_chi_tong = part("de_cau_chi.part")
   frame cho_cau_chi_tong = place(origin: [124, 12, 214.5], z: [1, 0, 0], x: [0, 1, 0])
   joint bat_cau_chi_tong = fixed(cho_cau_chi_tong, cau_chi_tong.o, same_way: true)

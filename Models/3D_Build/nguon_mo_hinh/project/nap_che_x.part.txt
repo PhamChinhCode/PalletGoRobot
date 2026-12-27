@@ -6,10 +6,10 @@ part "Nắp che puly ngang" {
   or made by print(process: "SLS"), material "PA12"
   or made by print(process: "MJF"), material "PA12"
   // Che puly và đai ở bên hông xe. x, y theo robot, z từ sàn; hở phía trong cho đai đi vào gầm
-  sketch m on xz(72) { r = rect(50, 44, center: [-220, 42], corner: 3) + repeat(circle(d: 9), at: [[-238, 68.5], [-206, 68.5]]) + rect(9, 6, center: [-238, 65]) + rect(9, 6, center: [-206, 65]) }
-  khoi = extrude(m, 22, down: true)
-  sketch t on xz(70) { r = rect(60, 39, center: [-213, 42], corner: 2) }
-  long = cut(t, depth: 20)
+  sketch m on xz(74) { r = rect(50, 44, center: [-220, 42], corner: 3) + repeat(circle(d: 9), at: [[-238, 68.5], [-206, 68.5]]) + rect(9, 6, center: [-238, 65]) + rect(9, 6, center: [-206, 65]) }
+  khoi = extrude(m, 24, down: true)
+  sketch t on xz(72) { r = rect(60, 39, center: [-213, 42], corner: 2) }
+  long = cut(t, depth: 22)
   lo = hole(khoi.front, at: [[-238, 69], [-206, 69]], d: 3.4)
   // Mặt đặt xuống bàn in
   frame print_bed = place(khoi.front, at: [0, 0])

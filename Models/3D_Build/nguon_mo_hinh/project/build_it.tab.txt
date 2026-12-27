@@ -27,7 +27,7 @@
   },
   {
    "name": "Nhôm tấm cắt laser theo file",
-   "note": "Chỉ có tấm phẳng, không chấn, không phay: má khoang (5 mm), tấm treo GA25 (3 mm). Tải file ở mục Parts",
+   "note": "Chỉ có tấm phẳng, không chấn, không phay: má khoang (5 mm). Tải file ở mục Parts",
    "count": 1
   },
   {
@@ -139,8 +139,8 @@
   },
   {
    "name": "Long đen M3 7 x 1 mm",
-   "note": "Giữa má khoang và đệm silicone của động cơ băng tải; dưới đầu vít kẹp đai sau và gá dây ở tấm đuôi tay",
-   "count": 12
+   "note": "Dưới đầu vít kẹp đai sau và gá dây ở tấm đuôi tay",
+   "count": 4
   },
   {
    "name": "Inox 304 dày 2 mm, cắt laser theo file DXF",
@@ -223,9 +223,9 @@
    "count": 12
   },
   {
-   "name": "Vít M3x12 kèm long đen dày 1 mm",
-   "note": "Treo động cơ băng tải",
-   "count": 8
+   "name": "Vít M3x8 đầu dẹt mỏng, đầu cao không quá 0,8 mm",
+   "note": "Bắt động cơ băng tải: từ mặt trong má khoang ngoài vào cột đồng M3 x 12, đầu vít chìm trong hốc",
+   "count": 12
   },
   {
    "name": "Vít M4x25 đầu trụ",
@@ -283,8 +283,8 @@
    "count": 2
   },
   {
-   "name": "Ống đồng thau: 8 x 5, 5 x 4 và 5 x 3 mm, mỗi loại 100 mm",
-   "note": "Ống nối trục băng tải, ống lót trong nó và hai ống đệm con lăn 7,8 mm. Cưa tay rồi dũa phẳng",
+   "name": "Ống đồng thau 8 x 5 và 5 x 3 mm, mỗi loại 100 mm",
+   "note": "Ống nối trục băng tải và hai ống đệm con lăn 7,8 mm. Trục động cơ 5 mm phải lồng khít vào lỗ ống 8 x 5, thử trước khi cắt. Cưa tay rồi dũa phẳng",
    "count": 1
   },
   {
@@ -323,23 +323,23 @@
   },
   {
    "name": "Tụ hóa 470 µF 35 V",
-   "note": "Gắn sát chân VMOT",
-   "count": 1
-  },
-  {
-   "name": "Cáp PicoBlade 1.25 mm 4 chân, loại chia hai",
-   "note": "Nối bo F4 với bốn MiniPID",
+   "note": "Gắn sát chân VMOT, mỗi đế TMC2209 một con",
    "count": 2
   },
   {
+   "name": "Cáp PicoBlade 1.25 mm 4 chân, nối thẳng 1:1",
+   "note": "Nối bo F4 với hai MiniPID: hai cáp UART, hai cáp I2C",
+   "count": 4
+  },
+  {
    "name": "Giắc JST XH 4 chân và XH 2 chân, kèm dây",
-   "note": "STEP/DIR, công tắc, dò line, nút dừng",
-   "count": 18
+   "note": "STEP/DIR, công tắc, dò line, nút dừng, UART của driver băng tải",
+   "count": 19
   },
   {
    "name": "Giắc JST PH 6 chân kèm dây",
-   "note": "Từ MiniPID tới động cơ",
-   "count": 8
+   "note": "4 dây từ MiniPID tới động cơ bánh, 8 dây cho động cơ bước. Động cơ bước chỉ dùng chân 1, 3, 4, 6",
+   "count": 12
   },
   {
    "name": "Dây kèm giắc DC cho Jetson, chân giữa 2,5 mm",
@@ -390,13 +390,8 @@
    "count": 1
   },
   {
-   "name": "Vít M3x6 đầu chìm",
-   "note": "Tấm treo vào mặt động cơ GA25",
-   "count": 8
-  },
-  {
    "name": "Vít hãm M3x3",
-   "note": "Khóa trục động cơ GA25 vào khớp 8 mm",
+   "note": "Khóa trục động cơ băng tải vào ống nối 8 mm",
    "count": 4
   },
   {
@@ -445,7 +440,7 @@
   },
   {
    "title": "Đo lại pallet và động cơ cũ",
-   "note": "Cửa pallet phải rộng ít nhất 17 mm và cao ít nhất 8 mm để lá càng lọt vào.\nĐo khoảng cách lỗ vít ở mặt JGB37-520 và GA25-370, so với bản vẽ tấm gá trước khi gửi cắt."
+   "note": "Cửa pallet phải rộng ít nhất 17 mm và cao ít nhất 8 mm để lá càng lọt vào.\nĐo khoảng cách lỗ vít ở mặt JGB37-520, so với bản vẽ tấm gá trước khi gửi cắt.\nĐo động cơ bước: thân tối đa 42,3 mm, trục dài 22 mm (dài quá 22,5 mm thì mài bớt), lỗ M3 sâu ít nhất 3,5 mm. Ren ngoài của cột đồng phải cưa còn 3 mm để không chạm đáy lỗ."
   },
   {
    "title": "Sấy nhựa PETG-CF",
@@ -1134,7 +1129,7 @@
   },
   {
    "title": "Lắp máng và hai đai của làn phải",
-   "note": "Ấn vòng bi MR105 vào gối in 3D rồi áp gối cạnh máng.\nLồng hai đai 10 mm quanh máng, mặt răng vào trong, rồi đặt bốn puly vào lòng đai. Hai puly đầu trước là loại có vòng bi, quay trơn trên trục.\nMáng bắt vào má dày 5 mm bằng ba vít M3x10 kèm long đen 0,5 mm, ăn vào ốc cấy của máng gần 5 mm; vít dài hơn sẽ ló vào lòng máng.\nMáng phải ép ốc cấy M3 ở cả sáu lỗ. Máng trái chỉ ép ba lỗ phía má ngoài, ba lỗ 6 mm phía má giữa để trống.\nDán băng PTFE lên hai đường trượt trước khi lồng đai.",
+   "note": "Ấn vòng bi MR105 vào gối in 3D rồi áp gối cạnh máng.\nLồng hai đai 10 mm, vòng 510 mm (255 răng), quanh máng, mặt răng vào trong, rồi đặt bốn puly vào lòng đai. Hai puly đầu trước là loại có vòng bi, quay trơn trên trục.\nMáng bắt vào má dày 5 mm bằng ba vít M3x10 kèm long đen 0,5 mm, ăn vào ốc cấy của máng gần 5 mm; vít dài hơn sẽ ló vào lòng máng.\nMáng phải ép ốc cấy M3 ở cả sáu lỗ. Máng trái chỉ ép ba lỗ phía má ngoài, ba lỗ 6 mm phía má giữa để trống.\nDán băng PTFE lên hai đường trượt trước khi lồng đai.",
    "moves": [
     {
      "add": "tang_1.mang_phai",
@@ -1170,7 +1165,7 @@
   },
   {
    "title": "Úp má giữa và xỏ trục sau",
-   "note": "Dán ống đồng 8 mm vào trục sau 101 mm trước, làm trên bàn: lau sạch bằng cồn, bôi keo Loctite 638, xỏ trục vào sâu 6,2 mm. Đầu kia dán ống lót 5 x 4 dài 8 mm, rồi mới khoan 2,5 mm xuyên cả hai lớp và taro M3 cho vít hãm. Để đủ giờ ghi trên chai, đừng để keo lọt vào lỗ 4 mm.\nGối trục sau có vòng bi MR105 áp vào mặt trong của má giữa, mỗi làn một gối.\nÚp má giữa, bắt vào máng phải bằng ba vít M3x10 đầu trụ, không long đen, đầu vít nằm bên làn trái: chúng còn làm chốt đỡ máng trái. Rồi xỏ trục từ phía ngoài qua ổ MR128, qua hai puly vào vòng bi của gối. Đầu trục nằm đúng tâm lỗ 8 mm của má giữa và không được chạm má.\nMỗi làn có trục và vòng bi riêng nên hai làn chạy độc lập. Quay tay phải nhẹ.",
+   "note": "Dán ống đồng 8 mm vào trục sau 99 mm trước, làm trên bàn: lau sạch bằng cồn, bôi keo Loctite 638, xỏ trục vào sâu 4,2 mm. Khoan 2,5 mm một bên thành ống, cách đầu có trục 8,4 mm, rồi taro M3 cho vít hãm. Để đủ giờ ghi trên chai, đừng để keo lọt sang phần ống còn trống: trục động cơ lồng vào đó.\nGối trục sau có vòng bi MR105 áp vào mặt trong của má giữa, mỗi làn một gối.\nÚp má giữa, bắt vào máng phải bằng ba vít M3x10 đầu trụ, không long đen, đầu vít nằm bên làn trái: chúng còn làm chốt đỡ máng trái. Rồi xỏ trục từ phía ngoài qua ổ MR128, qua hai puly vào vòng bi của gối. Đầu trục nằm đúng tâm lỗ 8 mm của má giữa và không được chạm má.\nMỗi làn có trục và vòng bi riêng nên hai làn chạy độc lập. Quay tay phải nhẹ.",
    "moves": [
     {
      "add": "tang_1.bi_giua",
@@ -1192,12 +1187,6 @@
     {
      "add": "tang_1.khop[0]",
      "on": "tang_1.truc_sau[0]",
-     "from": "+x",
-     "by": "glue"
-    },
-    {
-     "add": "tang_1.lot_truc[0]",
-     "on": "tang_1.khop[0]",
      "from": "+x",
      "by": "glue"
     },
@@ -1272,12 +1261,6 @@
      "by": "glue"
     },
     {
-     "add": "tang_1.lot_truc[1]",
-     "on": "tang_1.khop[1]",
-     "from": "-x",
-     "by": "glue"
-    },
-    {
      "add": "tang_1.ngoai_trai",
      "on": "tang_1.mang_trai",
      "from": "-x",
@@ -1295,29 +1278,17 @@
   },
   {
    "title": "Gắn động cơ khoang, cảm biến và ke",
-   "note": "Động cơ GA25 nằm thẳng hàng với trục sau, sát đuôi xe, không còn đai kéo riêng.\nBắt tấm treo vào mặt động cơ bằng hai vít M3x6 đầu chìm. Đặt hai long đen M3 dày 1 mm và hai vòng silicone lên má khoang.\nĐút trục động cơ vào lỗ 4 mm của ống nối, xoay cho mặt vát quay lên, siết vít hãm M3x3 từ phía trên, giữa puly và má khoang.\nSau cùng mới siết hai vít M3x12 có đệm silicone và long đen: thân động cơ phải nhúc nhích được một chút. Siết cứng thì hộp số phải gánh lệch tâm.\nTháo động cơ: nới vít hãm, gỡ hai vít M3x12, rút thẳng ra ngoài.\nCảm biến ở cửa và cuối làn dùng để dừng pallet đúng chỗ.\nKe dưới của má ngoài: vít M5x16 và đai ốc tự hãm.\nPad chữ L ở đầu má, đế nằm trên thanh ngang: má ngoài có một pad trước và một pad sau ở mặt ngoài, vít M4x16 đầu chìm từ mặt trong làn ra, đai ốc tự hãm phía ngoài. Đầu sau má giữa có hai pad kẹp hai mặt, chung một vít M4x20. Đầu trước má giữa không có pad, bắt vào gờ chặn ở bước sau. Vít M4 mới chỉ vặn tay.\nMá giữa có hai ke sau kẹp hai mặt: một vít M5x20 xuyên qua ke, má, ke rồi vặn đai ốc tự hãm vừa chạm. Cánh kia của mỗi ke bắt vào thanh ngang bằng vít M5x10 và đai ốc T.",
+   "note": "Động cơ bước NEMA17 thân 23 mm nằm thẳng hàng với trục sau, giắc cắm quay lên trên.\nCưa ren ngoài của ba cột đồng M3 x 12 còn 3 mm rồi vặn vào mặt động cơ, bỏ trống góc dưới phía đuôi xe.\nĐút trục động cơ vào ống nối, xoay cho mặt vát quay về vít hãm, siết vít hãm M3x3 từ phía trên, giữa puly và má khoang.\nBắt ba vít M3x8 đầu dẹt mỏng từ mặt trong má khoang, bôi keo khóa ren. Vặn vừa chạm, quay trục vài vòng cho động cơ tự lựa thẳng tâm rồi mới siết đều. Đầu vít phải chìm dưới mặt má để không cọ pallet.\nQuay tay phải nhẹ đều, chỉ có cảm giác khấc nhẹ của động cơ bước. Chỗ nào nặng thì nới ba vít ra lựa lại.\nCảm biến ở cửa và cuối làn dùng để dừng pallet đúng chỗ.\nKe dưới của má ngoài: vít M5x16 và đai ốc tự hãm.\nPad chữ L ở đầu má, đế nằm trên thanh ngang: má ngoài có một pad trước và một pad sau ở mặt ngoài, vít M4x16 đầu chìm từ mặt trong làn ra, đai ốc tự hãm phía ngoài. Đầu sau má giữa có hai pad kẹp hai mặt, chung một vít M4x20. Đầu trước má giữa không có pad, bắt vào gờ chặn ở bước sau. Vít M4 mới chỉ vặn tay.\nMá giữa có hai ke sau kẹp hai mặt: một vít M5x20 xuyên qua ke, má, ke rồi vặn đai ốc tự hãm vừa chạm. Cánh kia của mỗi ke bắt vào thanh ngang bằng vít M5x10 và đai ốc T.",
    "moves": [
-    {
-     "add": "tang_1.ga_dc",
-     "on": "tang_1.dc[0]",
-     "from": "-x",
-     "by": "screw"
-    },
     {
      "add": [
       "tang_1.cot_dc[0]",
-      "tang_1.cot_dc[1]"
+      "tang_1.cot_dc[1]",
+      "tang_1.cot_dc[2]"
      ],
-     "on": "tang_1.ngoai_phai",
-     "from": "+x"
-    },
-    {
-     "add": [
-      "tang_1.dem_dc[0]",
-      "tang_1.dem_dc[2]"
-     ],
-     "on": "tang_1.cot_dc[0]",
-     "from": "+x"
+     "on": "tang_1.dc[0]",
+     "from": "-x",
+     "by": "screw"
     },
     {
      "add": "tang_1.dc[0]",
@@ -1327,47 +1298,19 @@
     },
     {
      "add": [
-      "tang_1.dem_dc[1]",
-      "tang_1.dem_dc[3]"
+      "tang_1.cot_dc[3]",
+      "tang_1.cot_dc[4]",
+      "tang_1.cot_dc[5]"
      ],
-     "on": "tang_1.ga_dc",
-     "from": "+x"
-    },
-    {
-     "add": "tang_1.ga_dc_trai",
      "on": "tang_1.dc[1]",
      "from": "+x",
      "by": "screw"
-    },
-    {
-     "add": [
-      "tang_1.cot_dc[2]",
-      "tang_1.cot_dc[3]"
-     ],
-     "on": "tang_1.ngoai_trai",
-     "from": "-x"
-    },
-    {
-     "add": [
-      "tang_1.dem_dc[4]",
-      "tang_1.dem_dc[6]"
-     ],
-     "on": "tang_1.cot_dc[2]",
-     "from": "-x"
     },
     {
      "add": "tang_1.dc[1]",
      "on": "tang_1.ngoai_trai",
      "from": "-x",
      "by": "screw"
-    },
-    {
-     "add": [
-      "tang_1.dem_dc[5]",
-      "tang_1.dem_dc[7]"
-     ],
-     "on": "tang_1.ga_dc_trai",
-     "from": "-x"
     },
     {
      "add": [
@@ -1703,7 +1646,7 @@
   },
   {
    "title": "Lắp tấm xe ngang",
-   "note": "Tấm xe là inox 2 mm, kê trên hai tấm đệm, mỗi tấm là hai lá inox 2 mm chồng nhau. Lau sạch và dũa hết bavia để các lá áp sát. Đặt hai lá đệm sau, đúng chiều đã đánh dấu, vào mặt dưới tấm rồi bắt động cơ kéo tay (thân 34 mm, lấy lại từ trục đẩy cũ) xuyên qua cả hai, đặt puly 20 răng.\nHai trục nhỏ M3 vặn vào ren của đệm sau, mang ống đệm 7,8 mm và hai vòng bi 3x10x4 chồng nhau, làm con lăn dẫn đai.\nBắt ụ chặn bằng hai vít M4x8 từ dưới lên, dán đệm cao su 1 mm hai mặt. Bắt công tắc gốc bằng hai vít M2x16, kê miếng đệm in 4 mm ở dưới. Bắt kẹp đai ngang bằng hai vít M3x8 đầu chìm.\nKẹp đai giữ nhánh trên của đai 760 mm; để hờ, chỉnh cho tấm vuông rồi mới siết.\nĐặt hai lá đệm trước lên hai con trượt trước, đặt tấm lên bốn con trượt, 16 vít M3x8 đầu chìm xuyên cả tấm và đệm. Đầu vít không được nhô vì tay lướt ngay phía trên.",
+   "note": "Tấm xe là inox 2 mm, kê trên hai tấm đệm, mỗi tấm là hai lá inox 2 mm chồng nhau. Lau sạch và dũa hết bavia để các lá áp sát. Đặt hai lá đệm sau, đúng chiều đã đánh dấu, vào mặt dưới tấm rồi bắt động cơ kéo tay (thân 34 mm, giắc quay sang trái) xuyên qua cả hai bằng bốn vít M3x10 đầu chìm, mài ngắn còn 9 mm để không chạm đáy lỗ ren. Đặt puly 20 răng úp ngược, vai có vít hãm quay xuống, vì trục chỉ dài 22 mm.\nHai trục nhỏ M3 vặn vào ren của đệm sau, mang ống đệm 7,8 mm và hai vòng bi 3x10x4 chồng nhau, làm con lăn dẫn đai.\nBắt ụ chặn bằng hai vít M4x8 từ dưới lên, dán đệm cao su 1 mm hai mặt. Bắt công tắc gốc bằng hai vít M2x16, kê miếng đệm in 4 mm ở dưới. Bắt kẹp đai ngang bằng hai vít M3x8 đầu chìm.\nKẹp đai giữ nhánh trên của đai 760 mm; để hờ, chỉnh cho tấm vuông rồi mới siết.\nĐặt hai lá đệm trước lên hai con trượt trước, đặt tấm lên bốn con trượt, 16 vít M3x8 đầu chìm xuyên cả tấm và đệm. Đầu vít không được nhô vì tay lướt ngay phía trên.",
    "moves": [
     {
      "add": "ngang.dem_sau[1]",
@@ -1946,7 +1889,7 @@
   },
   {
    "title": "Lắp động cơ trục ngang bên hông trái",
-   "note": "Bắt động cơ NEMA17 thân 34 mm vào gá inox hàn, đặt puly 16 răng, vít để hờ. Gá bắt ngay sau bánh trước, mặt khung hình chữ T: ba vít vào rãnh ngoài thanh dọc đáy bên trái và hai vít vào chân cột trước, M5x8 đầu nấm có long đen. Áp gá sát cả cột lẫn thanh dọc rồi mới siết, siết trước khi đậy nắp che puly.\nLồng đai qua puly, kéo động cơ ra ngoài trong lỗ dài cho đai căng rồi siết bốn vít M3x6 có long đen.\nĐậy nắp che puly bằng hai vít M3x30 và đai ốc M3 ở phía động cơ. Đẩy tấm xe ngang bằng tay hết 75 mm mỗi bên: phải nhẹ đều.",
+   "note": "Bắt động cơ NEMA17 thân 34 mm vào gá inox hàn, giắc quay ra ngoài, đặt puly 16 răng, vít để hờ. Gá bắt ngay sau bánh trước, mặt khung hình chữ T: ba vít vào rãnh ngoài thanh dọc đáy bên trái và hai vít vào chân cột trước, M5x8 đầu nấm có long đen. Áp gá sát cả cột lẫn thanh dọc rồi mới siết, siết trước khi đậy nắp che puly.\nLồng đai qua puly, kéo động cơ ra ngoài trong lỗ dài cho đai căng rồi siết bốn vít M3x6 có long đen.\nĐậy nắp che puly bằng hai vít M3x30 và đai ốc M3 ở phía động cơ. Đẩy tấm xe ngang bằng tay hết 75 mm mỗi bên: phải nhẹ đều.",
    "moves": [
     {
      "add": "ngang_tinh.dc",
@@ -2073,7 +2016,7 @@
   },
   {
    "title": "Lắp động cơ nâng ở chân trụ",
-   "note": "Bắt ba cột đồng M3x15 vào mặt động cơ, bỏ trống góc nằm trên đường đai, đặt puly 20 răng lên trục rồi siết vít hãm.\nĐặt cột lên tấm đế, ba vít M3 đầu nấm có long đen từ dưới lên qua ba lỗ dài, trục quay xuống. Chưa siết chặt.",
+   "note": "Cưa ren ngoài của ba cột đồng M3x15 còn 3 mm rồi vặn vào mặt động cơ thân 34 mm, giắc quay về phía vít me, bỏ trống góc nằm trên đường đai, đặt puly 20 răng lên trục rồi siết vít hãm.\nĐặt cột lên tấm đế, ba vít M3 đầu nấm có long đen từ dưới lên qua ba lỗ dài, trục quay xuống. Chưa siết chặt.",
    "moves": [
     {
      "add": "tru.cot_nang",
@@ -2096,7 +2039,7 @@
   },
   {
    "title": "Lắp động cơ quay cạnh động cơ nâng",
-   "note": "Động cơ quay cũng đứng trên tấm đế trụ, trục xuống dưới, nên quay cùng trụ và không còn gì treo dưới tay.\nLật tấm đế lại, bắt công tắc con lăn đã hàn dây vào mặt dưới bằng hai vít M2x16 và đai ốc, kê miếng đệm in 4 mm ở giữa, con lăn hướng ra ngoài. Luồn dây lên qua cửa giữa tấm.\nBắt ba cột đồng M3x10 vào mặt động cơ thân 28 mm, trục dài 24 mm, bỏ trống góc nằm trên công tắc. Đặt lên tấm đế, ba vít M3x8 đầu nấm có long đen từ dưới lên qua lỗ dài, chưa siết. Đầu vít cộng long đen không cao quá 5 mm, nếu không sẽ quệt vấu trên tay.\nTừ dưới, lồng puly 20 răng không vai (cao 7,4 mm) vào trục, mặt trên puly cách mặt dưới tấm đế 4,6 mm rồi siết vít hãm.",
+   "note": "Động cơ quay cũng đứng trên tấm đế trụ, trục xuống dưới, nên quay cùng trụ và không còn gì treo dưới tay.\nLật tấm đế lại, bắt công tắc con lăn đã hàn dây vào mặt dưới bằng hai vít M2x16 và đai ốc, kê miếng đệm in 4 mm ở giữa, con lăn hướng ra ngoài. Luồn dây lên qua cửa giữa tấm.\nĐộng cơ quay giờ cùng loại thân 34 mm với ba trục kia. Cưa ren ngoài của ba cột đồng M3x8 còn 3 mm rồi vặn vào mặt động cơ, bỏ trống góc nằm trên công tắc. Đầu trục chỉ cách nhôm tay 1 mm: trục dài quá 22,5 mm thì mài bớt. Đặt lên tấm đế, ba vít M3x8 đầu nấm có long đen từ dưới lên qua lỗ dài, chưa siết. Đầu vít cộng long đen không cao quá 5 mm, nếu không sẽ quệt vấu trên tay.\nTừ dưới, lồng puly 20 răng không vai (cao 7,4 mm) vào trục, mặt trên puly cách mặt dưới tấm đế 4,6 mm rồi siết vít hãm.",
    "moves": [
     {
      "add": "tru.dem_quay",
@@ -2303,7 +2246,7 @@
   },
   {
    "title": "Bắt hộc pin và mạch vào khay phải",
-   "note": "Làm trên bàn. Ép ren đồng M3 vào chân hai cánh in 3D. Cánh trước: lùa hai khe của cánh vào hai lưỡi của tấm khay rồi bắt ba vít M3x10 đầu tròn có long đen từ mặt sau. Cánh sau bắt năm vít như vậy. Khay là mica 5 mm: siết vừa tay, không bôi keo khóa ren vì keo làm mica nứt.\nHộc pin in bằng PETG thường, không dùng PETG-CF vì sợi carbon không đáng tin làm chất cách điện. Bắt trước bằng bốn vít M4x16 đầu chìm từ trong hộc, đai ốc tự hãm ở mặt sau khay. Vuốt tay trong hộc: không được có đầu vít hay cạnh sắc nào nhô lên.\nBắt cột đệm nhựa M3 vào khay từ mặt sau, đầu vít thấp dưới 2,5 mm, rồi bắt mạch lên cột.\nBo nguồn dựng đứng ngay sau hộc pin, bo F4 phía trên hộc. Một MiniPID đứng sau bo nguồn, ba cái còn lại nằm phía trên. Bốn ô khoét ở khay là chỗ cho lưng cảm biến khoang, đừng để dây chèn vào. Cầu chì tổng 25 A và cầu chì 5 A của trục bước nằm ngay trên hộc pin. Chưa cho pin vào.",
+   "note": "Làm trên bàn. Ép ren đồng M3 vào chân hai cánh in 3D. Cánh trước: lùa hai khe của cánh vào hai lưỡi của tấm khay rồi bắt ba vít M3x10 đầu tròn có long đen từ mặt sau. Cánh sau bắt năm vít như vậy. Khay là mica 5 mm: siết vừa tay, không bôi keo khóa ren vì keo làm mica nứt.\nHộc pin in bằng PETG thường, không dùng PETG-CF vì sợi carbon không đáng tin làm chất cách điện. Bắt trước bằng bốn vít M4x16 đầu chìm từ trong hộc, đai ốc tự hãm ở mặt sau khay. Vuốt tay trong hộc: không được có đầu vít hay cạnh sắc nào nhô lên.\nBắt cột đệm nhựa M3 vào khay từ mặt sau, đầu vít thấp dưới 2,5 mm, rồi bắt mạch lên cột.\nBo nguồn dựng đứng ngay sau hộc pin, bo F4 phía trên hộc. Đế 4 driver TMC2209 của băng tải đứng sau bo nguồn, hai MiniPID của động cơ bánh nằm phía trên. Bốn ô khoét ở khay là chỗ cho lưng cảm biến khoang, đừng để dây chèn vào. Cầu chì tổng 25 A và cầu chì 5 A của trục bước nằm ngay trên hộc pin. Chưa cho pin vào.",
    "moves": [
     {
      "add": "hop_phai.canh_truoc",
@@ -2329,8 +2272,7 @@
       "hop_phai.mach_f4",
       "hop_phai.minipid[0]",
       "hop_phai.minipid[1]",
-      "hop_phai.minipid[2]",
-      "hop_phai.minipid[3]"
+      "hop_phai.driver_bang"
      ],
      "on": "hop_phai.de",
      "from": "+x",
@@ -2352,7 +2294,7 @@
   },
   {
    "title": "Bắt hộc pin và mạch vào khay trái",
-   "note": "Cánh trước bên trái là loại riêng, có chỗ khoét mỏng cho mép Jetson và chỉ bắt hai vít M3x10; cánh sau năm vít. Sau đó mới tới hộc pin, giống bên phải. Jetson ở phía trước, cổng cắm quay xuống, quạt quay ra ngoài. Bốn driver TMC2209 ở hàng trên, cầu chì 5 A của Jetson ngay trên hộc pin.\nBộ nguồn 12 V giữ bằng hai dây rút luồn qua bốn khe, nằm trên bốn khe thoáng. Mica không dẫn nhiệt như nhôm, nên chạy thử 30 phút rồi đo: vỏ bộ nguồn phải dưới 60 °C, nóng hơn thì kê cao bằng đệm hoặc gắn thêm lá tản nhiệt.",
+   "note": "Cánh trước bên trái là loại riêng, có chỗ khoét mỏng cho mép Jetson và chỉ bắt hai vít M3x10; cánh sau năm vít. Sau đó mới tới hộc pin, giống bên phải. Jetson ở phía trước, cổng cắm quay xuống, quạt quay ra ngoài. Bốn driver TMC2209 ở hàng trên, cầu chì 5 A của Jetson ngay trên hộc pin.\nBộ nguồn 12 V giữ bằng hai dây rút bắt chéo, luồn qua bốn khe, nằm trên bốn khe thoáng. Mica không dẫn nhiệt như nhôm, nên chạy thử 30 phút rồi đo: vỏ bộ nguồn phải dưới 60 °C, nóng hơn thì kê cao bằng đệm hoặc gắn thêm lá tản nhiệt.",
    "moves": [
     {
      "add": "hop_trai.canh_truoc",
@@ -2399,7 +2341,7 @@
   },
   {
    "title": "Đưa hai khay mạch vào bên hông",
-   "note": "Đẩy khay từ ngoài vào giữa hai cột; động cơ băng tải hai tầng lọt qua hai góc khoét phía đuôi.\nMỗi khay sáu vít M5x10 và đai ốc T vào rãnh cột. Khay không được chạm má khoang. Sau đó mới lắp nút nguồn 19 mm (phải) và công tắc Jetson (trái) vào cánh sau, đút từ phía đuôi xe.\nLuồn dây động cơ, cảm biến dưới mép khay. Dây đi vào giữa xe thì luồn qua khe dưới má khoang: khe cao 17 mm tính từ mặt trên tay trượt, thông qua cả má giữa nên dây sang được khay bên kia. Buộc dây sát mép dưới má, đừng để dây võng xuống chạm tay. Chưa đậy tấm hông sau.",
+   "note": "Đẩy khay từ ngoài vào giữa hai cột; động cơ băng tải hai tầng và giắc của nó lọt qua hai góc khoét phía đuôi.\nMỗi khay sáu vít M5x10 và đai ốc T vào rãnh cột. Khay không được chạm má khoang. Sau đó mới lắp nút nguồn 19 mm (phải) và công tắc Jetson (trái) vào cánh sau, đút từ phía đuôi xe.\nLuồn dây động cơ, cảm biến dưới mép khay. Dây đi vào giữa xe thì luồn qua khe dưới má khoang: khe cao 17 mm tính từ mặt trên tay trượt, thông qua cả má giữa nên dây sang được khay bên kia. Buộc dây sát mép dưới má, đừng để dây võng xuống chạm tay. Chưa đậy tấm hông sau.",
    "moves": [
     {
      "add": "hop_phai.de",
@@ -2473,7 +2415,7 @@
   },
   {
    "title": "Nối đầu pin phải, cầu chì tổng và bo nguồn",
-   "note": "Pin bên phải nuôi bo nguồn, bo F4, tám động cơ DC và bốn trục bước.\nDây dương từ đầu XT60 qua cầu chì tổng 25 A nằm ngay trên hộc pin, rồi mới tới XT60 của bo nguồn. Giữ đoạn từ pin tới cầu chì càng ngắn càng tốt.\nDùng dây 12 AWG cho đoạn chính. Bo nhận pin 2S đến 6S và được thiết kế cho khoảng 25 A.\n25 A là trị số khởi đầu: đo dòng thật rồi chọn lại.\nKhông bao giờ nối song song hai pin: pin đầy hơn sẽ dồn dòng rất lớn sang pin kia.\nChưa cho pin vào. Rút cầu chì ra trong lúc đi dây, chỉ cắm vào ở bước kiểm tra cuối.",
+   "note": "Pin bên phải nuôi bo nguồn, bo F4, bốn động cơ bánh và tám động cơ bước.\nDây dương từ đầu XT60 qua cầu chì tổng 25 A nằm ngay trên hộc pin, rồi mới tới XT60 của bo nguồn. Giữ đoạn từ pin tới cầu chì càng ngắn càng tốt.\nDùng dây 12 AWG cho đoạn chính. Bo nhận pin 2S đến 6S và được thiết kế cho khoảng 25 A.\n25 A là trị số khởi đầu: đo dòng thật rồi chọn lại.\nKhông bao giờ nối song song hai pin: pin đầy hơn sẽ dồn dòng rất lớn sang pin kia.\nChưa cho pin vào. Rút cầu chì ra trong lúc đi dây, chỉ cắm vào ở bước kiểm tra cuối.",
    "wires": [
     {
      "color": [
@@ -2602,8 +2544,8 @@
    ]
   },
   {
-   "title": "Cấp VM cho bốn MiniPID",
-   "note": "Bo nguồn: chân 1 là dương, chân 2 là GND.\nJ1 của MiniPID: chân 1 là GND, chân 2 là VIN. Nối dương với VIN, đừng nối theo số.\nTHIẾU: bo chỉ có 2 cổng VM, mỗi cổng cầu chì 10 A, nên hai MiniPID chung một cổng.\nĐề xuất: mỗi cổng gồm một mạch bánh xe và một mạch băng tải, vì hai loại không chạy cùng lúc.\nHai mạch kẹt cùng lúc có thể tới khoảng 11,6 A, vượt cầu chì.",
+   "title": "Cấp VM cho hai MiniPID",
+   "note": "Bo nguồn: chân 1 là dương, chân 2 là GND.\nJ1 của MiniPID: chân 1 là GND, chân 2 là VIN. Nối dương với VIN, đừng nối theo số.\nBo có 2 cổng VM, mỗi cổng cầu chì 10 A: mỗi cổng nuôi một MiniPID. Cổng thứ hai nuôi thêm tám động cơ bước qua cầu chì riêng 5 A.",
    "wires": [
     {
      "color": [
@@ -2640,58 +2582,12 @@
      ],
      "from": [
       "hop_phai.mach_nguon",
-      5.3,
+      17.7,
       34,
       17.6
      ],
      "to": [
       "hop_phai.minipid[1]",
-      -21,
-      8,
-      17.6
-     ]
-    },
-    {
-     "color": [
-      "red",
-      "black"
-     ],
-     "d": 1.8,
-     "ends": [
-      "screw",
-      "screw"
-     ],
-     "from": [
-      "hop_phai.mach_nguon",
-      17.7,
-      34,
-      17.6
-     ],
-     "to": [
-      "hop_phai.minipid[2]",
-      -21,
-      8,
-      17.6
-     ]
-    },
-    {
-     "color": [
-      "red",
-      "black"
-     ],
-     "d": 1.8,
-     "ends": [
-      "screw",
-      "screw"
-     ],
-     "from": [
-      "hop_phai.mach_nguon",
-      17.7,
-      34,
-      17.6
-     ],
-     "to": [
-      "hop_phai.minipid[3]",
       -21,
       8,
       17.6
@@ -2747,7 +2643,7 @@
       "attached"
      ],
      "from": [
-      "hop_phai.minipid[2]",
+      "hop_phai.minipid[1]",
       22,
       -8,
       17.6
@@ -2764,7 +2660,7 @@
       "attached"
      ],
      "from": [
-      "hop_phai.minipid[2]",
+      "hop_phai.minipid[1]",
       22,
       8,
       17.6
@@ -2775,7 +2671,7 @@
   },
   {
    "title": "Nối bốn động cơ băng tải",
-   "note": "Hai MiniPID còn lại, mỗi mạch hai động cơ GA25, một mạch cho một tầng.\nHai mạch này phải mua hoặc làm thêm so với tài liệu.\nCùng thứ tự chân J2, J3 như động cơ bánh.",
+   "note": "Đế 4 driver TMC2209 thứ hai lo bốn động cơ băng tải NEMA17 thân 23 mm.\nGiắc động cơ PH 6 chân: cuộn thứ nhất là chân 1 và 4, cuộn thứ hai là chân 3 và 6. Vẫn nên dò lại bằng đồng hồ.\nBốn driver chung một đường UART nên không tốn chân STEP, DIR: driver tự phát xung theo tốc độ F4 gửi xuống. Đặt địa chỉ 0, 1, 2, 3 bằng chân MS1, MS2.\nUART lấy từ cổng BLE của bo F4 (UART5: PC12 TX, PD2 RX): RX nối thẳng vào đường UART chung, TX nối qua điện trở 1 kΩ. Dùng cổng này thì không cắm mạch BLE nữa. Chân EN nối chung với bốn driver kia.\nVMOT rẽ sau cầu chì 5 A của trục bước, tụ 470 µF 35 V sát chân.\nFirmware cho phần này chưa viết: F4 phải tự tăng giảm tốc từ từ, và dừng pallet theo cảm biến ở cửa và cuối làn.",
    "wires": [
     {
      "color": [
@@ -2784,13 +2680,13 @@
      "d": 3,
      "ends": [
       "plug",
-      "attached"
+      "plug"
      ],
      "from": [
-      "hop_phai.minipid[1]",
-      22,
-      -8,
-      17.6
+      "hop_phai.driver_bang",
+      -33,
+      -6.5,
+      16.6
      ],
      "to": "tang_1.dc[0]"
     },
@@ -2801,13 +2697,13 @@
      "d": 3,
      "ends": [
       "plug",
-      "attached"
+      "plug"
      ],
      "from": [
-      "hop_phai.minipid[1]",
-      22,
-      8,
-      17.6
+      "hop_phai.driver_bang",
+      -33,
+      6.5,
+      16.6
      ],
      "to": "tang_1.dc[1]"
     },
@@ -2818,13 +2714,13 @@
      "d": 3,
      "ends": [
       "plug",
-      "attached"
+      "plug"
      ],
      "from": [
-      "hop_phai.minipid[3]",
-      22,
-      -8,
-      17.6
+      "hop_phai.driver_bang",
+      33,
+      -6.5,
+      16.6
      ],
      "to": "tang_2.dc[0]"
     },
@@ -2835,13 +2731,13 @@
      "d": 3,
      "ends": [
       "plug",
-      "attached"
+      "plug"
      ],
      "from": [
-      "hop_phai.minipid[3]",
-      22,
-      8,
-      17.6
+      "hop_phai.driver_bang",
+      33,
+      6.5,
+      16.6
      ],
      "to": "tang_2.dc[1]",
      "via": [
@@ -2856,12 +2752,81 @@
        232
       ]
      ]
+    },
+    {
+     "color": [
+      "yellow",
+      "green",
+      "white",
+      "gray"
+     ],
+     "d": 1,
+     "ends": [
+      "plug",
+      "plug"
+     ],
+     "from": [
+      "hop_phai.mach_f4",
+      30,
+      34,
+      17.6
+     ],
+     "to": [
+      "hop_phai.driver_bang",
+      0,
+      12,
+      16.6
+     ]
+    },
+    {
+     "color": [
+      "red"
+     ],
+     "d": 1.5,
+     "ends": [
+      "screw",
+      "screw"
+     ],
+     "from": [
+      "hop_phai.cau_chi_buoc",
+      15,
+      0,
+      14
+     ],
+     "to": [
+      "hop_phai.driver_bang",
+      -2.5,
+      -14,
+      16.6
+     ]
+    },
+    {
+     "color": [
+      "black"
+     ],
+     "d": 1.5,
+     "ends": [
+      "screw",
+      "screw"
+     ],
+     "from": [
+      "hop_phai.mach_nguon",
+      17.7,
+      34,
+      17.6
+     ],
+     "to": [
+      "hop_phai.driver_bang",
+      2.5,
+      -14,
+      16.6
+     ]
     }
    ]
   },
   {
-   "title": "Nối bo F4 với bốn MiniPID",
-   "note": "UART: USART6 của F4, PC6 TX và PC7 RX, vào J5. Phía F4: 1 NC, 2 RX, 3 TX, 4 GND.\nI2C: I2C1, PB6 SCL và PB7 SDA, vào J6. Phía F4: 1 GND, 2 NC, 3 SDA, 4 SCL.\nCáp PicoBlade nối thẳng 1:1. F4 có 2 giắc mỗi loại, nên cần cáp chia cho 4 mạch.\nKhông lắp R11 và R12 trên MiniPID, nếu không bus I2C1 sụt áp khi VM tắt.\nMỗi mạch một ID riêng. Firmware MiniPID cho việc này chưa viết.",
+   "title": "Nối bo F4 với hai MiniPID",
+   "note": "UART: USART6 của F4, PC6 TX và PC7 RX, vào J5. Phía F4: 1 NC, 2 RX, 3 TX, 4 GND.\nI2C: I2C1, PB6 SCL và PB7 SDA, vào J6. Phía F4: 1 GND, 2 NC, 3 SDA, 4 SCL.\nCáp PicoBlade nối thẳng 1:1. F4 có 2 giắc mỗi loại, vừa đủ cho hai mạch.\nKhông lắp R11 và R12 trên MiniPID, nếu không bus I2C1 sụt áp khi VM tắt.\nMỗi mạch một ID riêng. Firmware MiniPID cho việc này chưa viết.",
    "wires": [
     {
      "color": [
@@ -2896,56 +2861,12 @@
      ],
      "from": [
       "hop_phai.mach_f4",
-      5.3,
+      17.7,
       -34,
       17.6
      ],
      "to": [
       "hop_phai.minipid[1]",
-      -21,
-      -8,
-      17.6
-     ]
-    },
-    {
-     "color": [
-      "green"
-     ],
-     "d": 2,
-     "ends": [
-      "plug",
-      "plug"
-     ],
-     "from": [
-      "hop_phai.mach_f4",
-      17.7,
-      -34,
-      17.6
-     ],
-     "to": [
-      "hop_phai.minipid[2]",
-      -21,
-      -8,
-      17.6
-     ]
-    },
-    {
-     "color": [
-      "green"
-     ],
-     "d": 2,
-     "ends": [
-      "plug",
-      "plug"
-     ],
-     "from": [
-      "hop_phai.mach_f4",
-      17.7,
-      -34,
-      17.6
-     ],
-     "to": [
-      "hop_phai.minipid[3]",
       -21,
       -8,
       17.6
@@ -3338,7 +3259,7 @@
   },
   {
    "title": "Cấp VMOT cho đế TMC2209",
-   "note": "Rẽ từ cổng VM thứ hai của bo nguồn, qua cầu chì riêng 5 A, tới VMOT. Nhờ vậy nút dừng khẩn cắt luôn bốn trục.\nGắn tụ 470 µF 35 V sát chân VMOT và GND, đúng cực.\nCổng này nuôi chung hai MiniPID và phải dưới 10 A. Đo dòng trước khi chạy đủ tải.",
+   "note": "Rẽ từ cổng VM thứ hai của bo nguồn, qua cầu chì riêng 5 A, tới VMOT. Nhờ vậy nút dừng khẩn cắt luôn bốn trục.\nGắn tụ 470 µF 35 V sát chân VMOT và GND, đúng cực.\nCầu chì 5 A này nuôi cả đế driver băng tải. Cổng VM nuôi thêm một MiniPID và phải dưới 10 A. Đo dòng trước khi chạy đủ tải.",
    "wires": [
     {
      "color": [
@@ -3409,7 +3330,7 @@
    ]
   },
   {
-   "title": "Nối bốn động cơ bước",
+   "title": "Nối bốn động cơ bước của tay gắp",
    "note": "Dây đi từ khay trái, dưới mép khay, tới từng động cơ.\nĐộng cơ ngang nằm ngoài khung bên trái: dây chui dưới thanh dọc đáy, buộc sát má hông, cách xa đai và bánh.\nDây động cơ quay và động cơ nâng đi qua khe dây bên trái của tay trượt, rồi cùng quay theo trụ: chừa một vòng lỏng đủ cho 180 độ về mỗi phía.\nMỗi động cơ bốn dây: dò từng cặp cuộn bằng đồng hồ.\nThứ tự đề xuất: 1 ngang, 2 quay, 3 nâng, 4 kéo tay.\nKhông rút dây động cơ khi còn điện, driver sẽ hỏng.",
    "wires": [
     {
@@ -3783,7 +3704,7 @@
   },
   {
    "title": "Đặt dòng và tìm chiều quay",
-   "note": "Kê robot cho bốn bánh hở khỏi sàn, tay cầm nút dừng khẩn.\nĐặt dòng TMC2209 bắt đầu từ khoảng một nửa dòng định mức của động cơ.\nChạy từng trục một ở tốc độ thấp. Trục nào quay ngược thì đổi chiều trong phần mềm.\nVít me bước 2 được chọn để xe nâng không tự tụt khi mất điện. Thử với pallet đầy, tay để ngoài vùng càng.\nThử nút dừng: phải cắt nguồn mọi động cơ.",
+   "note": "Kê robot cho bốn bánh hở khỏi sàn, tay cầm nút dừng khẩn.\nĐặt dòng TMC2209 bắt đầu từ khoảng một nửa dòng định mức của động cơ, loại 23 mm và 34 mm đều ghi 1,2 A. Động cơ băng tải kéo yếu thì tăng dần, thân động cơ không được nóng quá 70 °C.\nChạy từng trục một ở tốc độ thấp. Trục nào quay ngược thì đổi chiều trong phần mềm.\nVít me bước 2 được chọn để xe nâng không tự tụt khi mất điện. Thử với pallet đầy, tay để ngoài vùng càng.\nThử nút dừng: phải cắt nguồn mọi động cơ.",
    "show": [
     "gam.dung_khan"
    ]

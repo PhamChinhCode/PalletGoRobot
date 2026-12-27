@@ -3,17 +3,22 @@ part "Động cơ bước NEMA17" {
   material "1018 steel" (density: 0.0039 g/mm3)
   color "#5d6166"
   bought
-  designation "NEMA17 1.8 độ, thân {than} mm, trục 5 dài {truc_dai} mm"
-  param than: length = 40 in 20..60 "Chiều dài thân"
-  param truc_dai: length = 24 in 10..30 "Chiều dài trục"
-  // rough: khối lượng riêng hạ xuống để động cơ nặng đúng như hàng thật, khoảng 230 đến 280 g
+  designation "NEMA17 1,8 độ, thân {than} mm, trục 5 vát D dài 22 mm, giắc PH 6 chân"
+  param than: length = 34 in 23..60 "Chiều dài thân: 23, 34, 40, 48 hoặc 60"
+  // Kích thước lớn nhất theo bảng thông số nơi bán; giắc nhô 6 mm về phía +x ở đuôi thân
+  // rough: khối lượng riêng hạ xuống để động cơ nặng đúng như hàng thật, 150 g loại 23 mm, 230 g loại 34 mm
   sketch than_v on xy { v = rect(42.3, 42.3, corner: 5) }
   lo = extrude(than_v, than, down: true)
+  sketch gi on xy(-than) { r = rect(6.5, 16, center: [23.9, 0]) }
+  giac = extrude(gi, 10)
   sketch bich on xy { v = circle(d: 22) }
   go = extrude(bich, 2)
   sketch truc_v on xy { v = circle(d: 5) }
-  truc = extrude(truc_v, truc_dai)
-  vit = hole(lo.top, at: grid(center: [0, 0], count: [2, 2], step: [31, 31]), thread: "M3", depth: 4.5)
+  truc = extrude(truc_v, 22)
+  sketch vat on xy(22.5) { r = rect(6, 2, center: [0, 3]) }
+  mat_vat = cut(vat, depth: 18.5)
+  vit = hole(lo.top, at: grid(center: [0, 0], count: [2, 2], step: [31, 31]), thread: "M3", depth: 3.5)
   color truc "#c4c8cc"
+  color giac "#e4e2d8"
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

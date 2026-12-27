@@ -45,11 +45,11 @@ assembly "Xe trượt ngang" {
   joint bat_truot_tay_3 = fixed(cho_truot_tay_3, truot_tay[3].o, same_way: true)
 
   // Động cơ kéo tay treo dưới tấm, đai chạy hình chữ omega quanh puly
-  use dc_tay = part("nema17.part", than: 34, truc_dai: 24)
-  frame cho_dc_tay = place(origin: [6, 18, 53], z: [0, 0, 1], x: [1, 0, 0])
+  use dc_tay = part("nema17.part", than: 34)
+  frame cho_dc_tay = place(origin: [6, 18, 53], z: [0, 0, 1], x: [-1, 0, 0])
   joint bat_dc_tay = fixed(cho_dc_tay, dc_tay.o, same_way: true)
   use puly_tay = part("puly_gt2.part", rang: 20, lo: 5, ban: 7, than_dai: 14)
-  frame cho_puly_tay = place(origin: [6, 18, 66.4], z: [0, 0, 1], x: [1, 0, 0])
+  frame cho_puly_tay = place(origin: [6, 18, 75.4], z: [0, 0, -1], x: [1, 0, 0])
   joint bat_puly_tay = fixed(cho_puly_tay, puly_tay.o, same_way: true)
   use dem_lan = part("ong_dem.part", d_trong: 3, d_ngoai: 5, dai: 7.8, copies: 2)
   frame cho_dem_lan_0 = place(origin: [-6.4, 5.8, 59], z: [0, 0, 1], x: [1, 0, 0])

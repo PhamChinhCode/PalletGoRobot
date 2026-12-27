@@ -3,7 +3,7 @@ part "Ống nối trục băng tải" {
   material "360 brass"
   color "#c9a24a"
   made by saw then drill
-  // Ống đồng thau 8 x 5 bán sẵn, ngoài 8 chạy trong ổ MR128. Lỗ 5 dán trục sau bằng keo Loctite 638; đầu kia lót ống đồng 5 x 4 cho trục động cơ, vít hãm M3x3 xuyên ống lót tì vào mặt vát
+  // Ống đồng thau 8 x 5 bán sẵn, ngoài 8 chạy trong ổ MR128. Lỗ 5 dán trục sau bằng keo Loctite 638; đầu kia lồng thẳng trục 5 mm của động cơ, vít hãm M3x3 tì vào mặt vát
   sketch v on xy { c = circle(d: 8) - circle(d: 5) }
   than = extrude(v, 14.5)
   sketch h on xz { c = circle(d: 2.5, center: [0, 8.4]) }

@@ -1,0 +1,23 @@
+partdown 2
+part "Đế 4 driver TMC2209 chung UART" {
+  material "FR4" (density: 0.00185 g/mm3)
+  color "#2f6fae"
+  bought
+  designation "4 x TMC2209 + đế cắm 75x42, tự hàn trên bo đục lỗ"
+  mass 50 g
+  // Cho bốn động cơ băng tải: bốn driver chung một đường UART, địa chỉ 0 tới 3 đặt bằng MS1, MS2
+  sketch chan_v on xy { c = repeat(circle(d: 5), at: grid(center: [0, 0], count: [2, 2], step: [68, 35])) }
+  chan = extrude(chan_v, 6.5)
+  sketch v on xy(6) { r = rect(75, 42, corner: 3) }
+  bo = extrude(v, 1.6)
+  sketch dr on bo.top { r = repeat(rect(20.5, 15.5), at: grid(center: [0, 0], count: [2, 2], step: [37, 18])) }
+  driver = extrude(dr, 10)
+  sketch tn on driver.top { r = repeat(rect(9, 9), at: grid(center: [0, 0], count: [2, 2], step: [37, 18])) }
+  tan_nhiet = extrude(tn, 8)
+  sketch dn on bo.top { r = repeat(rect(6, 12.4), at: grid(center: [0, 0], count: [2, 2], step: [66, 13])) + rect(10, 10, center: [0, -14]) + rect(6, 12.4, center: [0, 12]) }
+  dau_noi = extrude(dn, 9)
+  color tan_nhiet "#8d9298"
+  color driver "#c0392b"
+  color dau_noi "#e4e2d8"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

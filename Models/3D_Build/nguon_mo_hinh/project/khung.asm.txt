@@ -82,6 +82,25 @@ assembly "Khung nhôm 2020" {
   frame cho_ke_11 = place(origin: [-180, 250, 85], z: [0, 0, 1], x: [0, -1, 0])
   joint bat_ke_11 = fixed(cho_ke_11, ke[11].o, same_way: true)
 
+  // Tám ke L inox phẳng: bốn góc mặt trước, bốn góc mặt sau
+  use ke_l = part("ke_l_khung.part", copies: 8)
+  frame cho_ke_l_0 = place(origin: [180, -42, 107], z: [0, 1, 0], x: [-1, 0, 0])
+  joint bat_ke_l_0 = fixed(cho_ke_l_0, ke_l[0].o, same_way: true)
+  frame cho_ke_l_1 = place(origin: [-180, -40, 107], z: [0, -1, 0], x: [1, 0, 0])
+  joint bat_ke_l_1 = fixed(cho_ke_l_1, ke_l[1].o, same_way: true)
+  frame cho_ke_l_2 = place(origin: [180, -42, 247], z: [0, 1, 0], x: [-1, 0, 0])
+  joint bat_ke_l_2 = fixed(cho_ke_l_2, ke_l[2].o, same_way: true)
+  frame cho_ke_l_3 = place(origin: [-180, -40, 247], z: [0, -1, 0], x: [1, 0, 0])
+  joint bat_ke_l_3 = fixed(cho_ke_l_3, ke_l[3].o, same_way: true)
+  frame cho_ke_l_4 = place(origin: [180, 270, 107], z: [0, 1, 0], x: [-1, 0, 0])
+  joint bat_ke_l_4 = fixed(cho_ke_l_4, ke_l[4].o, same_way: true)
+  frame cho_ke_l_5 = place(origin: [-180, 272, 107], z: [0, -1, 0], x: [1, 0, 0])
+  joint bat_ke_l_5 = fixed(cho_ke_l_5, ke_l[5].o, same_way: true)
+  frame cho_ke_l_6 = place(origin: [180, 270, 247], z: [0, 1, 0], x: [-1, 0, 0])
+  joint bat_ke_l_6 = fixed(cho_ke_l_6, ke_l[6].o, same_way: true)
+  frame cho_ke_l_7 = place(origin: [-180, 272, 247], z: [0, -1, 0], x: [1, 0, 0])
+  joint bat_ke_l_7 = fixed(cho_ke_l_7, ke_l[7].o, same_way: true)
+
   // Chân cột trước bên phải: ke T inox ở mặt ngoài. Bên trái ke T liền với gá động cơ ngang
   use ke_t = part("ke_t_truoc.part")
   frame cho_ke_t = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])

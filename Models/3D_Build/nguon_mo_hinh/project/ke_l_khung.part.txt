@@ -1,0 +1,11 @@
+partdown 2
+part "Ke L góc khung" {
+  material "304 stainless"
+  color "#c4c8cc"
+  made by laser
+  // Áp mặt trước hoặc mặt sau khung, nối cột với thanh ngang. Gốc ở giao hai đường tâm, x hướng vào giữa xe, y hướng lên. Lật mặt là dùng được cho bên kia
+  sketch v on xy { r = round(polygon([[-9.5, -10], [40, -10], [40, 10], [25, 10], [10, 25], [10, 35], [-9.5, 35]]), 3) }
+  tam = extrude(v, 2)
+  lo = hole(tam.top, at: [[0, 0], [0, 26], [16, 0], [32, 0]], d: 5.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

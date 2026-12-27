@@ -13,9 +13,14 @@ part "Nẹp góc trước" {
   vat_mep = cut(vt, depth: 420, both: true)
   sketch vh on xz { r = polygon([[190, 352], [194, 352], [194, 348]]) }
   vat_hong = cut(vh, depth: 200, both: true)
-  sketch lv on xz(30) { r = repeat(circle(d: 5.4), at: [[180, 115], [180, 216], [180, 317]]) }
+  // Hai hốc ở mặt trong ôm ke L inox dày 2 mm, bốn hốc tròn sâu hơn cho đầu vít M5 và long đen
+  sketch hk on xz(42.4) { r = repeat(rect(24, 45.8, center: [178, 119.5]), at: [[0, 0], [0, 140]]) }
+  hoc_ke = cut(hk, depth: 5)
+  sketch hv on xz(46.4) { r = repeat(circle(d: 11.6), at: [[180, 107], [180, 133], [180, 247], [180, 273]]) }
+  hoc_vit = cut(hv, depth: 8)
+  sketch lv on xz(30) { r = repeat(circle(d: 5.4), at: [[180, 155], [180, 216], [180, 317]]) }
   lo_vit = cut(lv, depth: 30, both: true)
-  sketch lk on xz(50.5) { r = repeat(circle(d: 10.4), at: [[180, 115], [180, 216], [180, 317]]) }
+  sketch lk on xz(50.5) { r = repeat(circle(d: 10.4), at: [[180, 155], [180, 216], [180, 317]]) }
   lo_dau_vit = cut(lk, depth: 6.2)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

@@ -71,11 +71,11 @@
   {
    "name": "Vít M5x8 và M5x10 đầu nấm",
    "note": "M5x8 kèm long đen cho tấm gá bánh, pad góc sau và má hông đỡ tay; M5x10 cho tấm hông mica, gá in 3D, đế pad đầu má khoang ke chặn cuối làn và tấm đuôi tay",
-   "count": 134
+   "count": 166
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6, M5",
-   "count": 139
+   "count": 171
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6 ren M4, vít M4x10 đầu nấm và long đen M4 9 x 0,8 mm",
@@ -144,7 +144,7 @@
   },
   {
    "name": "Inox 304 dày 2 mm, cắt laser theo file DXF",
-   "note": "Tấm gá bánh, đế trụ, tấm xe nâng, ke đỡ tay, ke đai ốc, gối vít me, gá động cơ ngang, má hông đỡ tay, tấm xe ngang và bốn lá đệm của nó, tấm mũi tay, tấm đuôi tay, ke T chân cột trước, ke bắt má khoang, pad góc sau, lá moay ơ, vành ép, cữ trôi",
+   "note": "Tấm gá bánh, đế trụ, tấm xe nâng, ke đỡ tay, ke đai ốc, gối vít me, gá động cơ ngang, má hông đỡ tay, tấm xe ngang và bốn lá đệm của nó, tấm mũi tay, tấm đuôi tay, ke T chân cột trước, tám ke L góc khung, ke bắt má khoang, pad góc sau, lá moay ơ, vành ép, cữ trôi",
    "count": 1
   },
   {
@@ -154,8 +154,8 @@
   },
   {
    "name": "Long đen M5 10 x 1 mm, inox",
-   "note": "Dưới đầu vít M5x8 của tấm gá bánh, pad góc sau, ke T chân cột trước, gá động cơ ngang và má hông đỡ tay, để vít không chạm đáy rãnh nhôm; dưới đầu vít M5x10 của pad đầu má khoang và ke chặn cuối làn in 3D",
-   "count": 70
+   "note": "Dưới đầu vít M5x8 của tấm gá bánh, pad góc sau, ke T chân cột trước, ke L góc khung, gá động cơ ngang và má hông đỡ tay, để vít không chạm đáy rãnh nhôm; dưới đầu vít M5x10 của pad đầu má khoang và ke chặn cuối làn in 3D",
+   "count": 102
   },
   {
    "name": "Vít M4x20 đầu nấm và đai ốc M4 thường",
@@ -1437,7 +1437,7 @@
   },
   {
    "title": "Luồn hai thanh ngang tầng một",
-   "note": "Thả thanh ngang từ trên xuống, đầu vít chạy trong rãnh cột.\nMặt trên thanh cách mặt trên thanh dọc đáy 71 mm. Đo cả bốn góc rồi mới siết.",
+   "note": "Thả thanh ngang từ trên xuống, đầu vít chạy trong rãnh cột.\nMặt trên thanh cách mặt trên thanh dọc đáy 32 mm. Đo cả bốn góc rồi mới siết.\nỐp bốn ke L inox 2 mm vào mặt trước và mặt sau khung, cánh ngắn hướng lên. Mỗi ke bốn vít M5x8 đầu nấm có long đen 10 x 1 mm: hai vào cột, hai vào thanh ngang. Ở mặt trước chỉ dùng đầu nấm, vì đế trụ lướt qua cách đầu vít khoảng 1,5 mm khi tay thụt hết và xe chạy hết sang bên.",
    "moves": [
     {
      "add": [
@@ -1457,6 +1457,24 @@
      "on": "khung.ngang[0]",
      "from": "+z",
      "by": "screw"
+    },
+    {
+     "add": [
+      "khung.ke_l[0]",
+      "khung.ke_l[1]"
+     ],
+     "on": "khung.ngang[0]",
+     "from": "-y",
+     "by": "screw"
+    },
+    {
+     "add": [
+      "khung.ke_l[4]",
+      "khung.ke_l[5]"
+     ],
+     "on": "khung.ngang[1]",
+     "from": "+y",
+     "by": "screw"
     }
    ]
   },
@@ -1474,7 +1492,7 @@
   },
   {
    "title": "Lắp thanh ngang và tầng khoang thứ hai",
-   "note": "Lắp hai thanh ngang, cao hơn tầng một 140 mm.\nLàm tầng khoang thứ hai giống hệt tầng một, có đủ sáu pad đầu má, rồi thả xuống và siết theo cùng thứ tự.",
+   "note": "Lắp hai thanh ngang, cao hơn tầng một 140 mm.\nLàm tầng khoang thứ hai giống hệt tầng một, có đủ sáu pad đầu má, rồi thả xuống và siết theo cùng thứ tự.\nỐp thêm bốn ke L inox vào mặt trước và mặt sau như ở tầng một.",
    "moves": [
     {
      "add": [
@@ -1493,6 +1511,24 @@
      ],
      "on": "khung.ngang[2]",
      "from": "+z",
+     "by": "screw"
+    },
+    {
+     "add": [
+      "khung.ke_l[2]",
+      "khung.ke_l[3]"
+     ],
+     "on": "khung.ngang[2]",
+     "from": "-y",
+     "by": "screw"
+    },
+    {
+     "add": [
+      "khung.ke_l[6]",
+      "khung.ke_l[7]"
+     ],
+     "on": "khung.ngang[3]",
+     "from": "+y",
      "by": "screw"
     },
     {
@@ -3631,7 +3667,7 @@
   },
   {
    "title": "Lắp vỏ in",
-   "note": "Bốn loại chi tiết in PETG-CF, cạnh ngoài đã vát 45 độ. In úp mặt ngoài xuống bàn, không cần giá đỡ. Nắp nóc rộng 334 x 308 mm, gần kín bàn máy H2S, nên đừng thêm viền.\nVỏ chỉ để che: không nhấc, không kéo robot bằng vỏ.\nỐp mũi: lồng hốc vào đầu thanh dọc cho tì sát, bắt một vít M5x12 từ mặt trong vào đai ốc T đã luồn sẵn trong rãnh trong của thanh.\nNẹp góc trước: mỗi bên ba vít M5x10 vào rãnh trước của cột, mặt ngoài nằm ngang mặt tấm hông, đầu trên trùm lên đầu nẹp nóc.\nVỏ sau: mỗi nửa bốn vít M5x10 vào hai thanh ngang và một vít M3x8 vào ren đồng ở đuôi nẹp nóc. Lỗ tròn phải trùng công tắc nguồn. Muốn tới mạch từ phía sau thì tháo nửa bên đó.\nNắp nóc: bốn vít M3x8 vào ren đồng ở tai nẹp nóc. Góc khuyết ôm hộp nút dừng khẩn, không được chạm nút.\nSiết vừa tay để nhựa không nứt. Chạy thử tay càng thật chậm hết hành trình, xem có chạm ốp mũi không.",
+   "note": "Bốn loại chi tiết in PETG-CF, cạnh ngoài đã vát 45 độ. In úp mặt ngoài xuống bàn, không cần giá đỡ. Nắp nóc rộng 334 x 308 mm, gần kín bàn máy H2S, nên đừng thêm viền.\nVỏ chỉ để che: không nhấc, không kéo robot bằng vỏ.\nỐp mũi: lồng hốc vào đầu thanh dọc cho tì sát, bắt một vít M5x12 từ mặt trong vào đai ốc T đã luồn sẵn trong rãnh trong của thanh.\nNẹp góc trước: mặt trong có hai hốc ôm ke L và bốn hốc tròn cho đầu vít, ướm cho lọt hẳn rồi mới bắt. Mỗi bên ba vít M5x10 vào rãnh trước của cột, mặt ngoài nằm ngang mặt tấm hông, đầu trên trùm lên đầu nẹp nóc.\nVỏ sau: mỗi nửa bốn vít M5x10 vào hai thanh ngang và một vít M3x8 vào ren đồng ở đuôi nẹp nóc. Lỗ tròn phải trùng công tắc nguồn. Muốn tới mạch từ phía sau thì tháo nửa bên đó.\nNắp nóc: bốn vít M3x8 vào ren đồng ở tai nẹp nóc. Góc khuyết ôm hộp nút dừng khẩn, không được chạm nút.\nSiết vừa tay để nhựa không nứt. Chạy thử tay càng thật chậm hết hành trình, xem có chạm ốp mũi không.",
    "moves": [
     {
      "add": "vo.mui_phai",

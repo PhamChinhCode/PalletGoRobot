@@ -16,7 +16,7 @@
 - Ảnh người dùng gửi chỉ là mẫu, thiết kế sao cho hợp với robot.
 
 ## Trạng thái
-- Kích thước thu gọn 518×493 mm (551 tính cả càng), nặng khoảng 18,4 kg.
+- Kích thước thu gọn 518×493 mm (551 tính cả càng), nặng khoảng 18,6 kg.
 - Pin: hai khối 4S2P BAK INR21700-45D, mỗi hộp bên hông một khối, thân tối đa 94×52×78 mm kể cả BMS, rút ngang qua cửa hông. Khối phải nuôi động cơ và bo, khối trái nuôi Jetson. **Không nối song song.**
 - Nắp cửa pin phẳng với tấm hông, tì lên hai thanh đỡ in PETG-CF dày 5 mm ở mặt trong (ren đồng M3 ép từ mặt sau), giữ bằng hai vít M3x8 đầu chìm (cần lục giác 2 mm để thay pin).
 - Trụ càng quay từ -180 tới 180°, vào khoang bằng cả hai chiều. Đai 260 mm ăn răng quanh puly vành 107 răng, cữ cứng ở khoảng 183°, công tắc gốc loại con lăn ở 0°: công tắc nằm úp dưới tấm đế trụ, quay cùng trụ; vấu in đứng yên trên nhôm tay trái. Ổ xoay là hàng mua RU42 (20×70×12 mm), vành ngoài lỗ trơn: sáu vít M3x20 từ trên xuống, xuyên vành ép inox, ổ và tấm mũi tay, đai ốc M3 tự hãm ở mặt dưới. Puly vành in PETG-CF, bắt vào vành ép bằng sáu vít từ dưới nên lực siết ổ không đi qua nhựa. Moay ơ là chồng 11 lá inox cắt laser (9 lá 2 mm, 2 lá 1,5 mm, cao 21 mm), siết bằng vít, không hàn.
@@ -39,6 +39,7 @@
 - Mỗi bánh dời ra ngoài 4 mm: hai bánh trái phải cách tâm 232,5 mm (vết bánh 465 mm), khoảng cách trục trước sau vẫn 367 mm. Phần mềm tính động học mecanum phải dùng số này. Xe rộng 518 mm tính cả vòm bánh.
 - Đuôi xe **không còn** thanh ngang đáy và dầm đuôi. Hai góc sau có pad chữ L inox 2 mm ở mặt trong, nối chân cột với thanh dọc: **không được bỏ**, thiếu pad thì thanh dọc vặn gấp khoảng hai lần. Thanh dò line sau treo dưới thanh ngang sau của tầng một.
 - Chân hai cột trước có **ke T inox 2 mm ở mặt ngoài**, ba vít vào thanh dọc đáy và hai vít vào cột (M5x8, long đen 10 x 1 mm). Bên phải là tấm riêng (`ke_t_truoc_phai_2mm_SL1.dxf`), bên trái liền với pad khung của gá động cơ ngang. Tấm hông mica khuyết góc dưới phía trước để ôm ke, vít dưới cùng ở đó dời lên cao 128 mm. Tính 100 N xô dọc: hông trái 2,6, hông phải 2,4 (dải mica cạnh cửa pin chỉ rộng 7 mm). Riêng một ke chịu khoảng 30 N đẩy đỉnh cột theo chiều dọc xe ở hệ số 2; tấm hông mới gánh phần chính.
+- Tám góc khung (bốn ở mặt trước, bốn ở mặt sau, chỗ thanh ngang hai tầng gặp cột) có **ke L inox 2 mm** (`ke_l_goc_khung_2mm_SL8.dxf`), mỗi ke bốn vít M5x8 đầu nấm có long đen 10 x 1 mm. Mặt trước **không dùng vít đầu cao hơn**: đế trụ lướt qua cách đầu vít khoảng 1,5 mm khi tay thụt hết và xe chạy hết sang bên. Nẹp góc trước khoét hốc ôm ke, vít dưới dời lên cao 155 mm; vỏ sau dời bốn vít ngoài vào x = 123 mm, chân tì dưới lên cao 146 mm và bớt mỗi bên một khe gió.
 - Va chạm, dây điện và 30 phép thử độ bền đạt **trên máy tính**. Chưa có gì được lắp thật.
 - Bộ trục bánh thử: `Models/3D_Build/V0.1/bo_truc_banh_thu`, xem `HUONG_DAN.md`.
 - Bốn thanh dò line ở bốn cạnh gầm; hai thanh hông nằm giữa hai trục bánh. Mạch: `RobotControl/Hardware/LineSensor`, chưa thử mạch thật. Địa chỉ I2C: trước 0x10, sau 0x11, phải 0x12, trái 0x13.

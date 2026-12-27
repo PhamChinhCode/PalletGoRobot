@@ -17,7 +17,7 @@ Thay cho các chi tiết trước đây phải phay CNC hoặc chấn. Số đo 
 
 ## 2. Cắt laser
 
-- `inox304_2mm`, `inox304_1.5mm`: inox 304.
+- `inox304_2mm`, `inox304_1.5mm`: inox 304. Má hông đỡ tay là tấm phẳng, cắt xong dùng luôn, không hàn; tấm mỏng nên hai dầm ray phải dài 336 mm.
 - `mica`: hai tấm hông (3 mm) và hai khay mạch (5 mm). Dùng **mica đúc** (cast acrylic), không dùng loại đùn vì dễ nứt quanh lỗ. Không khoét côn, không bôi keo khóa ren, không lau bằng cồn hay axeton. Đo bề dày tấm thật trước khi cắt khe của cánh khay (khe 5,2 mm).
 - Không cần chấn. Lỗ khoét côn cho vít chìm làm tay sau khi hàn: tấm xe nâng (10 lỗ M3, 7 lỗ M4), vành ép (6 lỗ M3 lệch 30 độ). Mặt khoét xem trong mô hình 3D.
 - Pad bên trái và bên phải cùng một hình, chỉ lật lại.

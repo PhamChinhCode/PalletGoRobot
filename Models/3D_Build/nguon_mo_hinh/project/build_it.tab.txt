@@ -21,13 +21,13 @@
      "note": "Ghi chiều dài lên từng đoạn bằng bút lông.\nNhiều cửa hàng nhận cắt sẵn; nếu đặt cắt thì yêu cầu sai số không quá 0,2 mm."
     },
     "title": "Cắt nhôm 2020",
-    "note": "Các thanh cùng loại phải dài bằng nhau: kẹp chung và cắt theo cữ chặn.\nDũa bavia. Taro M5 lỗ giữa ở hai đầu mọi thanh 340, cột 248, dầm 330, tay 380 và trụ 325 cả hai đầu. Hai đầu dầm trước taro sâu 20 mm.\nKhoan lỗ 5 mm xuyên thanh đối diện ở mỗi mối nối ngầm để luồn lục giác.",
+    "note": "Các thanh cùng loại phải dài bằng nhau: kẹp chung và cắt theo cữ chặn.\nDũa bavia. Taro M5 lỗ giữa ở hai đầu mọi thanh 340, cột 248, dầm 336, tay 380 và trụ 325 cả hai đầu. Hai đầu dầm trước taro sâu 20 mm.\nKhoan lỗ 5 mm xuyên thanh đối diện ở mỗi mối nối ngầm để luồn lục giác.",
     "with": "circular"
    }
   },
   {
    "name": "Nhôm tấm cắt laser theo file",
-   "note": "Chỉ có tấm phẳng, không chấn, không phay: má khoang và má hông (5 mm), tấm xe ngang và tấm mũi tay (6 mm), tấm đuôi tay (4 mm), tấm treo GA25 (3 mm). Tải file ở mục Parts",
+   "note": "Chỉ có tấm phẳng, không chấn, không phay: má khoang (5 mm), tấm xe ngang và tấm mũi tay (6 mm), tấm đuôi tay (4 mm), tấm treo GA25 (3 mm). Tải file ở mục Parts",
    "count": 1
   },
   {
@@ -70,7 +70,7 @@
   },
   {
    "name": "Vít M5x8 và M5x10 đầu nấm",
-   "note": "M5x8 kèm long đen cho tấm gá bánh và pad góc sau; M5x10 cho tấm hông mica, gá in 3D, đế pad đầu má khoang và ke chặn cuối làn",
+   "note": "M5x8 kèm long đen cho tấm gá bánh, pad góc sau và má hông đỡ tay; M5x10 cho tấm hông mica, gá in 3D, đế pad đầu má khoang và ke chặn cuối làn",
    "count": 124
   },
   {
@@ -144,7 +144,7 @@
   },
   {
    "name": "Inox 304 dày 2 mm, cắt laser theo file DXF",
-   "note": "Tấm gá bánh, đế trụ, tấm xe nâng, ke đỡ tay, ke đai ốc, gối vít me, gá động cơ ngang, ke bắt má khoang, pad góc sau, lá moay ơ, vành ép, cữ trôi",
+   "note": "Tấm gá bánh, đế trụ, tấm xe nâng, ke đỡ tay, ke đai ốc, gối vít me, gá động cơ ngang, má hông đỡ tay, ke bắt má khoang, pad góc sau, lá moay ơ, vành ép, cữ trôi",
    "count": 1
   },
   {
@@ -154,8 +154,8 @@
   },
   {
    "name": "Long đen M5 10 x 1 mm, inox",
-   "note": "Dưới đầu vít M5x8 của tấm gá bánh và pad góc sau, để vít không chạm đáy rãnh nhôm; dưới đầu vít M5x10 của pad đầu má khoang và ke chặn cuối làn in 3D",
-   "count": 48
+   "note": "Dưới đầu vít M5x8 của tấm gá bánh, pad góc sau và má hông đỡ tay, để vít không chạm đáy rãnh nhôm; dưới đầu vít M5x10 của pad đầu má khoang và ke chặn cuối làn in 3D",
+   "count": 60
   },
   {
    "name": "Vít M4x20 đầu nấm và đai ốc M4 thường",
@@ -243,8 +243,8 @@
    "count": 6
   },
   {
-   "name": "Vít M5x16 đầu nấm kèm long đen M5",
-   "note": "Bốn ke góc dầm ray vào má hông, mỗi ke một con",
+   "name": "Vít M5x16 đầu nấm kèm long đen M5 và đai ốc M5 tự hãm",
+   "note": "Bốn ke góc dầm ray vào má hông, mỗi ke một bộ, đai ốc nằm trong ke",
    "count": 4
   },
   {
@@ -1529,7 +1529,7 @@
   },
   {
    "title": "Lắp cụm dầm ray trên bàn",
-   "note": "Hai dầm 330 mm nối hai má hông: vít M5x12 xuyên má vào lỗ taro ở đầu dầm; hai vít ở dầm trước chỉ vặn tạm, sau sẽ thay bằng M5x20 xuyên qua bích tấm gá bánh. Bắt hai ray MGN12 dài 300 lên dầm bằng vít M3x8 và đai ốc T M3.\nLùa hai con trượt vào mỗi ray trước khi bắt má trái, giữ thanh nhựa đi kèm sát đầu ray để bi không rơi ra.\nTim hai ray cách nhau 169 mm và phải song song, lệch không quá 0,1 mm.\nBốn góc trong bắt ke in 3D, ke có vấu công tắc nằm ở góc trước bên phải. Mỗi ke hai vít có long đen: M5x12 vào đai ốc T ở rãnh trong của dầm, M5x16 vào lỗ taro M5 ở má. Đặt ke tì sát cả hai mặt, đo hai đường chéo khung cho bằng nhau rồi mới siết. Nhựa bị vít ép sẽ lún dần, nên siết lại sau vài giờ chạy.",
+   "note": "Hai dầm 336 mm nối hai má hông: vít M5x12 xuyên má vào lỗ taro ở đầu dầm; hai vít ở dầm trước chỉ vặn tạm, sau sẽ thay bằng M5x20 xuyên qua bích tấm gá bánh. Bắt hai ray MGN12 dài 300 lên dầm bằng vít M3x8 và đai ốc T M3.\nLùa hai con trượt vào mỗi ray trước khi bắt má trái, giữ thanh nhựa đi kèm sát đầu ray để bi không rơi ra.\nTim hai ray cách nhau 169 mm và phải song song, lệch không quá 0,1 mm.\nBốn góc trong bắt ke in 3D, ke có vấu công tắc nằm ở góc trước bên phải. Mỗi ke hai vít có long đen: M5x12 vào đai ốc T ở rãnh trong của dầm; ấn đai ốc tự hãm M5 vào hốc lục giác trong ke, rồi vặn M5x16 từ mặt ngoài má vào. Đặt ke tì sát cả hai mặt, đo hai đường chéo khung cho bằng nhau rồi mới siết. Nhựa bị vít ép sẽ lún dần, nên siết lại sau vài giờ chạy.",
    "moves": [
     {
      "add": "ngang_tinh.ma_treo[0]",
@@ -1837,7 +1837,7 @@
   },
   {
    "title": "Treo cả cụm vào khung đáy",
-   "note": "Đưa cụm từ dưới lên, cần hai người vì nặng khoảng 6 kg. Tay ở vị trí thụt hết, đuôi tay quay về phía sau.\nMỗi má năm vít M5x10 và đai ốc T vào rãnh trong của thanh dọc đáy, thêm một vít ở vấu trên vào rãnh chân cột trước. Tấm má này cũng làm cứng mũi xe, phải bắt đủ vít.\nMặt dưới dầm phải cách sàn 20 mm. Đo cả bốn góc rồi mới siết.\nNối với tấm gá bánh trước: gỡ vít M5x12 tạm ở đầu dầm trước. Khe giữa bích tấm gá và má khoảng 0,5 mm, chêm long đen lá cho vừa khít, rồi vặn vít M5x20 đầu trụ từ ngoài vào lỗ taro ở đầu dầm. Đừng dùng vít kéo cong tấm gá. Bôi keo khóa ren.\nPhải nối đủ hai bên trước khi cho robot chạy: thiếu mối này thì mũi thanh dọc bị xoắn gấp hai tới ba lần.",
+   "note": "Đưa cụm từ dưới lên, cần hai người vì nặng khoảng 6 kg. Tay ở vị trí thụt hết, đuôi tay quay về phía sau.\nMỗi má năm vít M5x8 có long đen 10 x 1 mm và đai ốc T vào rãnh trong của thanh dọc đáy, thêm một vít như vậy ở vấu trên vào rãnh chân cột trước. Tấm má này cũng làm cứng mũi xe, phải bắt đủ vít.\nMặt dưới dầm phải cách sàn 20 mm. Đo cả bốn góc rồi mới siết.\nNối với tấm gá bánh trước: gỡ vít M5x12 tạm ở đầu dầm trước. Khe giữa bích tấm gá và má khoảng 0,5 mm, chêm long đen lá cho vừa khít, rồi vặn vít M5x20 đầu trụ từ ngoài vào lỗ taro ở đầu dầm. Đừng dùng vít kéo cong tấm gá. Bôi keo khóa ren.\nPhải nối đủ hai bên trước khi cho robot chạy: thiếu mối này thì mũi thanh dọc bị xoắn gấp hai tới ba lần.",
    "moves": [
     {
      "add": "ngang_tinh.ma_treo[0]",

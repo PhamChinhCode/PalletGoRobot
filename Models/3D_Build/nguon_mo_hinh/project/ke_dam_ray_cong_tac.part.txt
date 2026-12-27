@@ -6,13 +6,16 @@ part "Ke góc dầm ray có gá công tắc" {
   or made by print(process: "SLS"), material "PA12"
   or made by print(process: "MJF"), material "PA12"
   // Góc trước phải: thân giống ke góc dầm ray, thêm vấu đứng mang công tắc gốc trục ngang. x, y theo robot, z từ sàn
-  sketch v on xy(20) { r = polygon([[164, -105], [134, -105], [134, -100], [155, -85.5], [165, -85.5], [165, -104]]) }
+  sketch v on xy(20) { r = polygon([[167, -105], [134, -105], [134, -100], [158, -85.5], [168, -85.5], [168, -104]]) }
   than = extrude(v, 20)
   lo_dam = hole(than.front, at: [145, 30], d: 5.5)
   sketch a on xz(99) { r = circle(d: 11, center: [145, 30]) }
   hoc_dam = cut(a, depth: 30)
-  sketch b on yz(155) { r = circle(d: 11, center: [-93.5, 30]) }
+  // Đai ốc tự hãm M5 (8 x 5 mm) nằm trong hốc lục giác, nhựa còn 7 mm; vít vặn từ ngoài má vào
+  sketch b on yz(156) { r = circle(d: 11, center: [-93.5, 30]) }
   hoc_ma = cut(b, depth: 34)
+  sketch e on yz(161) { r = polygon([[-88.76, 30], [-91.13, 34.1], [-95.87, 34.1], [-98.24, 30], [-95.87, 25.9], [-91.13, 25.9]]) }
+  hoc_dai_oc = cut(e, depth: 6)
   sketch c on yz(170) { r = circle(d: 5.5, center: [-93.5, 30]) }
   lo_ma = cut(c, depth: 20)
   // Vấu dày 3 mm, chân dày dần xuống thân cho cứng; công tắc bắt vào mặt sau vấu bằng hai vít M2

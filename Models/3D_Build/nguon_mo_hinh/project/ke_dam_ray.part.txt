@@ -8,13 +8,15 @@ part "Ke góc dầm ray" {
   // Gốc ở góc trong giữa má hông (mặt x = 0) và hông dầm ray (mặt y = 0), z = 0 là tâm rãnh nhôm. Cao 20 mm bằng thanh nhôm, trên dưới giống nhau nên một mẫu dùng cho ba góc
   sketch v on xy(-10) { r = polygon([[1, 0], [31, 0], [31, 5], [10, 19.5], [0, 19.5], [0, 1]]) }
   than = extrude(v, 20)
-  // Lỗ M5 vào rãnh nhôm và lỗ M5 vào má, mỗi lỗ có hốc tròn cho đầu vít, đế còn 6 mm phía dầm và 10 mm phía má
+  // Phía dầm: vít M5 vào rãnh nhôm, đầu vít nằm trong hốc tròn, đế còn 6 mm. Phía má: vít vặn từ ngoài vào, đai ốc tự hãm M5 (8 x 5 mm) nằm trong hốc lục giác, nhựa còn 7 mm
   lo_dam = hole(than.front, at: [20, 0], d: 5.5)
   lo_ma = hole(than.left, at: [-11.5, 0], d: 5.5)
   sketch a on xz(-6) { r = circle(d: 11, center: [20, 0]) }
   hoc_dam = cut(a, depth: 30)
   sketch b on yz(42) { r = circle(d: 11, center: [11.5, 0]) }
-  hoc_ma = cut(b, depth: 32)
+  hoc_ma = cut(b, depth: 30)
+  sketch e on yz(12.5) { r = polygon([[16.24, 0], [13.87, 4.1], [9.13, 4.1], [6.76, 0], [9.13, -4.1], [13.87, -4.1]]) }
+  hoc_dai_oc = cut(e, depth: 5.5)
   // Mặt áp dầm đặt xuống bàn in: không cần giá đỡ, hốc vít vẫn tròn
   frame print_bed = place(than.front, at: [0, 0])
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])

@@ -1,12 +1,12 @@
 partdown 2
 part "Đệm trước tấm xe ngang" {
-  material "6061-T6"
+  material "304 stainless"
   color "#c4c8cc"
-  made by laser then drill
-  or made by waterjet then drill
-  // Kê tấm xe ngang inox 2 mm lên cho mặt trên vẫn cao 59 mm. Nằm trên hai con trượt trước, x, y theo robot
+  made by laser
+  or made by waterjet
+  // Hai lớp giống nhau chồng lên thành 4 mm. Kê tấm xe ngang inox 2 mm lên cho mặt trên vẫn cao 59 mm. Nằm trên hai con trượt trước, x, y theo robot
   sketch v on xy { r = rect(142, 27, center: [0, -115], corner: 2) }
-  tam = extrude(v, 4)
+  tam = extrude(v, 2)
   lo_truot = hole(tam.top, at: grid(center: [-48, -115], count: [2, 2], step: [20, 20]) + grid(center: [48, -115], count: [2, 2], step: [20, 20]), d: 3.4)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

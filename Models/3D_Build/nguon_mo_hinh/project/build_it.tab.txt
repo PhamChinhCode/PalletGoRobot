@@ -27,7 +27,7 @@
   },
   {
    "name": "Nhôm tấm cắt laser theo file",
-   "note": "Chỉ có tấm phẳng, không chấn, không phay: má khoang (5 mm), hai tấm đệm xe ngang (4 mm), tấm treo GA25 (3 mm). Tải file ở mục Parts",
+   "note": "Chỉ có tấm phẳng, không chấn, không phay: má khoang (5 mm), tấm treo GA25 (3 mm). Tải file ở mục Parts",
    "count": 1
   },
   {
@@ -144,7 +144,7 @@
   },
   {
    "name": "Inox 304 dày 2 mm, cắt laser theo file DXF",
-   "note": "Tấm gá bánh, đế trụ, tấm xe nâng, ke đỡ tay, ke đai ốc, gối vít me, gá động cơ ngang, má hông đỡ tay, tấm xe ngang, tấm mũi tay, tấm đuôi tay, ke bắt má khoang, pad góc sau, lá moay ơ, vành ép, cữ trôi",
+   "note": "Tấm gá bánh, đế trụ, tấm xe nâng, ke đỡ tay, ke đai ốc, gối vít me, gá động cơ ngang, má hông đỡ tay, tấm xe ngang và bốn lá đệm của nó, tấm mũi tay, tấm đuôi tay, ke bắt má khoang, pad góc sau, lá moay ơ, vành ép, cữ trôi",
    "count": 1
   },
   {
@@ -538,7 +538,7 @@
    "steps": [
     {
      "title": "Khoan 2,5 mm rồi taro hai lỗ M3",
-     "note": "Hai lỗ cạnh lỗ lớn, cho trục con lăn dẫn đai. Taro suốt bề dày 4 mm, giữ thật thẳng.",
+     "note": "Hai lỗ cạnh lỗ lớn, cho trục con lăn dẫn đai. Chồng hai lá đệm sau, luồn hai vít M3 qua lỗ động cơ và kẹp chặt cho thẳng mép, rồi khoan và taro một lần suốt 4 mm. Đánh dấu mặt trên của cả hai lá để lắp lại đúng như lúc taro, nếu không ren sẽ lệch. Inox cứng: dùng mũi taro cho inox, nhỏ dầu, quay tới nửa vòng thì lùi lại bẻ phoi.",
      "by": "thread"
     }
    ]
@@ -1661,16 +1661,21 @@
   },
   {
    "title": "Lắp tấm xe ngang",
-   "note": "Tấm xe là inox 2 mm, kê trên hai tấm đệm nhôm 4 mm. Đặt đệm sau vào mặt dưới tấm rồi bắt động cơ kéo tay (thân 34 mm, lấy lại từ trục đẩy cũ) xuyên qua cả hai, đặt puly 20 răng.\nHai trục nhỏ M3 vặn vào ren của đệm sau, mang ống đệm 7,8 mm và hai vòng bi 3x10x4 chồng nhau, làm con lăn dẫn đai.\nBắt ụ chặn bằng hai vít M4x8 từ dưới lên, dán đệm cao su 1 mm hai mặt. Bắt công tắc gốc bằng hai vít M2x16, kê miếng đệm in 4 mm ở dưới. Bắt kẹp đai ngang bằng hai vít M3x8 đầu chìm.\nKẹp đai giữ nhánh trên của đai 760 mm; để hờ, chỉnh cho tấm vuông rồi mới siết.\nĐặt đệm trước lên hai con trượt trước, đặt tấm lên bốn con trượt, 16 vít M3x8 đầu chìm xuyên cả tấm và đệm. Đầu vít không được nhô vì tay lướt ngay phía trên.",
+   "note": "Tấm xe là inox 2 mm, kê trên hai tấm đệm, mỗi tấm là hai lá inox 2 mm chồng nhau. Lau sạch và dũa hết bavia để các lá áp sát. Đặt hai lá đệm sau, đúng chiều đã đánh dấu, vào mặt dưới tấm rồi bắt động cơ kéo tay (thân 34 mm, lấy lại từ trục đẩy cũ) xuyên qua cả hai, đặt puly 20 răng.\nHai trục nhỏ M3 vặn vào ren của đệm sau, mang ống đệm 7,8 mm và hai vòng bi 3x10x4 chồng nhau, làm con lăn dẫn đai.\nBắt ụ chặn bằng hai vít M4x8 từ dưới lên, dán đệm cao su 1 mm hai mặt. Bắt công tắc gốc bằng hai vít M2x16, kê miếng đệm in 4 mm ở dưới. Bắt kẹp đai ngang bằng hai vít M3x8 đầu chìm.\nKẹp đai giữ nhánh trên của đai 760 mm; để hờ, chỉnh cho tấm vuông rồi mới siết.\nĐặt hai lá đệm trước lên hai con trượt trước, đặt tấm lên bốn con trượt, 16 vít M3x8 đầu chìm xuyên cả tấm và đệm. Đầu vít không được nhô vì tay lướt ngay phía trên.",
    "moves": [
     {
-     "add": "ngang.dem_sau",
+     "add": "ngang.dem_sau[1]",
      "on": "ngang.tam",
      "from": "-z"
     },
     {
+     "add": "ngang.dem_sau[0]",
+     "on": "ngang.dem_sau[1]",
+     "from": "-z"
+    },
+    {
      "add": "ngang.dc_tay",
-     "on": "ngang.dem_sau",
+     "on": "ngang.dem_sau[0]",
      "from": "-z",
      "by": "screw"
     },
@@ -1714,8 +1719,13 @@
      "by": "screw"
     },
     {
-     "add": "ngang.dem_truoc",
+     "add": "ngang.dem_truoc[0]",
      "on": "ngang.con_truot[0]",
+     "from": "+z"
+    },
+    {
+     "add": "ngang.dem_truoc[1]",
+     "on": "ngang.dem_truoc[0]",
      "from": "+z"
     },
     {

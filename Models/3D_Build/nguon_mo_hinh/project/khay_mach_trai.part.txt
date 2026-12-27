@@ -1,22 +1,26 @@
 partdown 2
 part "Khay mạch trái" {
-  material "5052-H32" (density: 0.00268 g/mm3, modulus: 70000 MPa, yield: 193 MPa)
-  color "#c4c8cc"
-  made by laser then drill
+  material "Cast acrylic" (density: 1190 kg/m3, modulus: 3000 MPa, yield: 40 MPa, ultimate: 70 MPa)
+  color "#9fb4bd"
+  made by laser
 
-  // Gốc giữa hai cột, z = 0 là mặt quay vào khoang, y là cao độ tính từ sàn. Tấm phẳng, hai cánh in 3D bắt vào hai mép rồi bắt vào cột. Tấm hông là nắp
+  // Gốc giữa hai cột, mặt đỡ mạch ở z = 2, mặt quay vào khoang ở z = -3, y là cao độ tính từ sàn. Tấm phẳng, hai cánh in 3D bắt vào hai mép rồi bắt vào cột. Tấm hông là nắp
   // Khoét góc trước cho ke tầng 2; hai góc phía đuôi cho động cơ GA25 hai tầng thò qua và cho tua vít tới
+  // Bốn ô khoét 24 mm chừa chỗ cho lưng cảm biến khoang, vì khay mica dày hơn khay nhôm cũ 3 mm
   // Mép trước lùi 4 mm và chừa hai lưỡi cài vào khe của cánh, vì hộc pin nằm sát cánh không còn chỗ cho vít
-  sketch v on xy { r = rect(270, 193, center: [0, 214.5]) - rect(24.8, 33, center: [123.6, 243]) - rect(38, 42.5, center: [-117, 247.75]) - rect(38, 12, center: [-117, 123]) - rect(4, 55.4, center: [133, 172.5]) + rect(5, 14.6, center: [132.5, 157.5]) + rect(5, 14.6, center: [132.5, 187.5]) }
-  tam = extrude(v, 2)
+  sketch v on xy(-3) { r = rect(270, 193, center: [0, 214.5]) - rect(34, 33, center: [129, 243], corner: 2) - rect(48, 42.5, center: [-122, 247.75], corner: 2) - rect(48, 22, center: [-122, 118], corner: 2) - rect(24, 25, center: [107, 120], corner: 2) - rect(30, 25, center: [-84, 120], corner: 2) - rect(24, 15, center: [107, 265], corner: 2) - rect(35, 15, center: [-86.5, 265], corner: 2) - rect(4, 55.4, center: [133, 172.5]) + rect(5, 14.6, center: [132.5, 157.5]) + rect(5, 14.6, center: [132.5, 187.5]) }
+  tam = extrude(v, 5)
   // Lỗ 3.4 bắt cột đệm đỡ mạch và đế cầu chì
-  lo_mach = hole(tam.top, at: [[35.5, 136.5], [35.5, 214.5], [125.5, 136.5], [125.5, 214.5], [1, 255], [1, 307], [93, 255], [93, 307], [-37.5, 214.5], [-7.5, 214.5]], d: 3.4)
-  // Vít M3 đầu chìm từ phía khoang vào ren đồng ở chân hai cánh
-  lo_canh = hole(tam.bottom, at: [[131, -266], [131, -304], [-131, -135], [-131, -178], [-131, -220], [-131, -276], [-131, -304]], d: 3.4, countersink_d: 6.4)
+  lo_mach = hole(tam.top, at: [[35.5, 136.5], [35.5, 214.5], [125.5, 136.5], [125.5, 214.5], [-3, 255], [-3, 307], [89, 255], [89, 307], [-37.5, 214.5], [-7.5, 214.5]], d: 3.4)
+  // Lỗ thẳng cho vít M3 đầu tròn có long đen, bắt từ phía khoang vào ren đồng ở chân hai cánh. Mica không khoét côn vì dễ nứt
+  lo_canh = hole(tam.top, at: [[129, 266], [129, 304], [-129, 135], [-129, 178], [-129, 220], [-129, 276], [-129, 304]], d: 3.4)
   // Bốn lỗ M4 bắt hộc pin
-  lo_hoc = hole(tam.top, at: [[-58.5, 136], [-58.5, 184], [13.5, 136], [13.5, 184]], d: 4.5)
+  lo_hoc = hole(tam.top, at: [[-58.5, 146], [-58.5, 184], [13.5, 146], [13.5, 184]], d: 4.5)
   // Bốn khe luồn dây rút giữ bộ nguồn Jetson
-  sketch kr on tam.top { r = repeat(slot(from: [0, -5], to: [0, 5], width: 4), at: [[-92, 248], [-92, 280], [-8, 248], [-8, 280]]) }
+  sketch kr on tam.top { r = repeat(slot(from: [0, -5], to: [0, 5], width: 4), at: [[-92, 247], [-92, 283], [-8, 247], [-8, 283]]) }
   khe_day_rut = cut(kr)
+  // Khe thoáng sau lưng bộ nguồn, vì mica không dẫn nhiệt như nhôm
+  sketch kt on tam.top { r = repeat(slot(from: [0, -20], to: [0, 20], width: 6), at: [[-62, 264], [-50, 264], [-38, 264], [-26, 264]]) }
+  khe_thoang = cut(kt)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

@@ -27,7 +27,7 @@
   },
   {
    "name": "Nhôm tấm cắt laser theo file",
-   "note": "Chỉ có tấm phẳng, không chấn, không phay: má khoang và má hông (5 mm), tấm xe ngang và tấm mũi tay (6 mm), tấm đuôi tay, gờ chặn, tấm treo GA25, tấm hông và tấm khay mạch (2 mm). Tải file ở mục Parts",
+   "note": "Chỉ có tấm phẳng, không chấn, không phay: má khoang và má hông (5 mm), tấm xe ngang và tấm mũi tay (6 mm), tấm đuôi tay (4 mm), gờ chặn và tấm treo GA25 (3 mm). Tải file ở mục Parts",
    "count": 1
   },
   {
@@ -87,7 +87,7 @@
   },
   {
    "name": "Vít M5x8 và M5x10 đầu nấm",
-   "note": "M5x8 kèm long đen cho tấm gá bánh và pad góc sau; còn lại cho tấm hông, gá in 3D, đế pad đầu má khoang",
+   "note": "M5x8 kèm long đen cho tấm gá bánh và pad góc sau; M5x10 cho tấm hông mica, còn lại cho gá in 3D, đế pad đầu má khoang",
    "count": 130
   },
   {
@@ -211,13 +211,13 @@
   },
   {
    "name": "Cột đệm nhựa M3",
-   "note": "Cho các mạch trong hai khay",
+   "note": "Cho các mạch trong hai khay mica 5 mm, kèm vít M3x10 đầu tròn bắt từ mặt sau",
    "count": 40
   },
   {
-   "name": "Gioăng cao su chữ U cho mép nhôm 2 mm, 1 m",
-   "note": "Bọc mép dưới và các góc khoét của hai khay mạch",
-   "count": 1
+   "name": "Long đen M5 rộng 15 mm",
+   "note": "Dưới đầu 16 vít của hai tấm hông mica, để lực siết trải đều",
+   "count": 16
   },
   {
    "name": "Vít M4x25 đầu nấm, long đen rộng M4 12 x 1 mm và đai ốc M4 tự hãm",
@@ -271,8 +271,8 @@
   },
   {
    "name": "Vít M3x8 đầu chìm",
-   "note": "Vành ép vào puly vành, cánh khay mạch, ke trên tấm xe nâng",
-   "count": 28
+   "note": "Vành ép vào puly vành, ke trên tấm xe nâng",
+   "count": 13
   },
   {
    "name": "Vít M3x5 đầu nấm và đầu chìm",
@@ -377,12 +377,12 @@
    "count": 2
   },
   {
-   "name": "Vít M3x5 đầu chìm lục giác 2 mm",
-   "note": "Bắt bốn thanh đỡ nắp pin vào tấm hông, cùng loại với vít nắp",
+   "name": "Vít M3x6 đầu dẹt mỏng, ren có sẵn lớp nylon chống lỏng",
+   "note": "Bắt bốn thanh đỡ nắp pin vào tấm hông mica. Đầu vít nằm trên mặt mica, không khoét côn",
    "count": 8
   },
   {
-   "name": "Vít M4x12 đầu chìm và đai ốc M4 tự hãm",
+   "name": "Vít M4x16 đầu chìm và đai ốc M4 tự hãm",
    "note": "Bắt hai hộc pin vào khay",
    "count": 8
   },
@@ -413,6 +413,21 @@
    "name": "Vít M2x16 đầu nấm và đai ốc M2",
    "note": "Bắt công tắc gốc trục quay dưới tấm đế trụ qua miếng đệm in",
    "count": 2
+  },
+  {
+   "name": "Mica đúc (cast acrylic) dày 3 mm, cắt laser",
+   "note": "Hai tấm hông 310 x 243 mm. Chọn mica đúc, không dùng loại đùn vì dễ nứt quanh lỗ",
+   "count": 1
+  },
+  {
+   "name": "Mica đúc (cast acrylic) dày 5 mm, cắt laser",
+   "note": "Hai khay mạch 270 x 193 mm",
+   "count": 1
+  },
+  {
+   "name": "Vít M3x10 đầu tròn kèm long đen M3",
+   "note": "Bắt hai khay mica vào ren đồng ở chân cánh in 3D",
+   "count": 15
   }
  ],
  "tools": [
@@ -2216,7 +2231,7 @@
   },
   {
    "title": "Bắt hộc pin và mạch vào khay phải",
-   "note": "Làm trên bàn. Ép ren đồng M3 vào chân hai cánh in 3D. Cánh trước: lùa hai khe của cánh vào hai lưỡi của tấm khay rồi bắt ba vít M3x8 đầu chìm từ mặt dưới. Cánh sau bắt năm vít như vậy.\nHộc pin in bằng PETG thường, không dùng PETG-CF vì sợi carbon không đáng tin làm chất cách điện. Bắt trước bằng bốn vít M4x12 đầu chìm từ trong hộc, đai ốc tự hãm ở mặt sau khay. Vuốt tay trong hộc: không được có đầu vít hay cạnh sắc nào nhô lên.\nBắt cột đệm nhựa M3 vào khay từ mặt sau, đầu vít thấp dưới 3 mm, rồi bắt mạch lên cột.\nBo nguồn nằm sau hộc pin, bo F4 phía trên hộc, bốn MiniPID phía sau. Cầu chì tổng 25 A và cầu chì 5 A của trục bước nằm ngay trên hộc pin. Chưa cho pin vào.",
+   "note": "Làm trên bàn. Ép ren đồng M3 vào chân hai cánh in 3D. Cánh trước: lùa hai khe của cánh vào hai lưỡi của tấm khay rồi bắt ba vít M3x10 đầu tròn có long đen từ mặt sau. Cánh sau bắt năm vít như vậy. Khay là mica 5 mm: siết vừa tay, không bôi keo khóa ren vì keo làm mica nứt.\nHộc pin in bằng PETG thường, không dùng PETG-CF vì sợi carbon không đáng tin làm chất cách điện. Bắt trước bằng bốn vít M4x16 đầu chìm từ trong hộc, đai ốc tự hãm ở mặt sau khay. Vuốt tay trong hộc: không được có đầu vít hay cạnh sắc nào nhô lên.\nBắt cột đệm nhựa M3 vào khay từ mặt sau, đầu vít thấp dưới 2,5 mm, rồi bắt mạch lên cột.\nBo nguồn dựng đứng ngay sau hộc pin, bo F4 phía trên hộc. Một MiniPID đứng sau bo nguồn, ba cái còn lại nằm phía trên. Bốn ô khoét ở khay là chỗ cho lưng cảm biến khoang, đừng để dây chèn vào. Cầu chì tổng 25 A và cầu chì 5 A của trục bước nằm ngay trên hộc pin. Chưa cho pin vào.",
    "moves": [
     {
      "add": "hop_phai.canh_truoc",
@@ -2265,7 +2280,7 @@
   },
   {
    "title": "Bắt hộc pin và mạch vào khay trái",
-   "note": "Cánh trước bên trái là loại riêng, có chỗ khoét mỏng cho mép Jetson và chỉ bắt hai vít M3x8; cánh sau năm vít. Sau đó mới tới hộc pin, giống bên phải. Jetson ở phía trước, cổng cắm quay xuống, quạt quay ra ngoài. Bốn driver TMC2209 ở hàng trên, cầu chì 5 A của Jetson ngay trên hộc pin.\nBộ nguồn 12 V giữ bằng hai dây rút luồn qua bốn khe, vỏ áp vào khay nhôm để tản nhiệt.",
+   "note": "Cánh trước bên trái là loại riêng, có chỗ khoét mỏng cho mép Jetson và chỉ bắt hai vít M3x10; cánh sau năm vít. Sau đó mới tới hộc pin, giống bên phải. Jetson ở phía trước, cổng cắm quay xuống, quạt quay ra ngoài. Bốn driver TMC2209 ở hàng trên, cầu chì 5 A của Jetson ngay trên hộc pin.\nBộ nguồn 12 V giữ bằng hai dây rút luồn qua bốn khe, nằm trên bốn khe thoáng. Mica không dẫn nhiệt như nhôm, nên chạy thử 30 phút rồi đo: vỏ bộ nguồn phải dưới 60 °C, nóng hơn thì kê cao bằng đệm hoặc gắn thêm lá tản nhiệt.",
    "moves": [
     {
      "add": "hop_trai.canh_truoc",
@@ -2312,7 +2327,7 @@
   },
   {
    "title": "Đưa hai khay mạch vào bên hông",
-   "note": "Đẩy khay từ ngoài vào giữa hai cột; động cơ băng tải hai tầng lọt qua hai góc khoét phía đuôi.\nMỗi khay sáu vít M5x10 và đai ốc T vào rãnh cột. Khay không được chạm má khoang. Sau đó mới lắp nút nguồn 19 mm (phải) và công tắc Jetson (trái) vào cánh sau, đút từ phía đuôi xe.\nLuồn dây động cơ, cảm biến dưới mép khay. Dây đi vào giữa xe thì luồn qua khe dưới má khoang: khe cao 17 mm tính từ mặt trên tay trượt, thông qua cả má giữa nên dây sang được khay bên kia. Bọc viền cao su vào mép nhôm và buộc dây sát mép dưới má, đừng để dây võng xuống chạm tay. Chưa đậy tấm hông sau.",
+   "note": "Đẩy khay từ ngoài vào giữa hai cột; động cơ băng tải hai tầng lọt qua hai góc khoét phía đuôi.\nMỗi khay sáu vít M5x10 và đai ốc T vào rãnh cột. Khay không được chạm má khoang. Sau đó mới lắp nút nguồn 19 mm (phải) và công tắc Jetson (trái) vào cánh sau, đút từ phía đuôi xe.\nLuồn dây động cơ, cảm biến dưới mép khay. Dây đi vào giữa xe thì luồn qua khe dưới má khoang: khe cao 17 mm tính từ mặt trên tay trượt, thông qua cả má giữa nên dây sang được khay bên kia. Buộc dây sát mép dưới má, đừng để dây võng xuống chạm tay. Chưa đậy tấm hông sau.",
    "moves": [
     {
      "add": "hop_phai.de",
@@ -3064,6 +3079,33 @@
       8,
       -35,
       20.6
+     ],
+     "via": [
+      [
+       165,
+       14,
+       225
+      ],
+      [
+       165,
+       100,
+       215
+      ],
+      [
+       165,
+       100,
+       112
+      ],
+      [
+       85,
+       60,
+       80
+      ],
+      [
+       -150,
+       150,
+       112
+      ]
      ]
     },
     {
@@ -3511,7 +3553,7 @@
   },
   {
    "title": "Đậy hai tấm hông sau",
-   "note": "Bắt hai thanh đỡ nắp pin vào mặt trong mỗi tấm hông: bốn vít M3x5 đầu chìm từ ngoài vào, bôi keo khóa ren. Đặt thử nắp pin vào cửa, nắp phải phẳng và hở đều quanh mép, rồi mới siết.\nBắt vòm bánh sau vào tấm hông, rồi bắt cả tấm vào cột bằng tám vít M5x8. Mép trên hở nẹp nóc 0,5 mm; chỉnh cho khe đều rồi mới siết. Mép dưới khoét theo bánh nên không phải tháo bánh.\nMuốn sửa mạch chỉ cần tháo tấm này, nhớ rút pin trước. Lúc tháo tấm, đừng đẩy hay nhấc robot vì khung mềm đi theo chiều dọc.\nKiểm tra không dây nào chạm quạt Jetson, đai hay động cơ. Đừng dán che khe gió.",
+   "note": "Bắt hai thanh đỡ nắp pin vào mặt trong mỗi tấm hông: bốn vít M3x6 đầu dẹt mỏng từ ngoài vào, loại ren có sẵn lớp nylon. Không bôi keo khóa ren, không lau mica bằng cồn hay axeton vì mica sẽ rạn. Đặt thử nắp pin vào cửa, nắp phải phẳng và hở đều quanh mép, rồi mới siết.\nBắt vòm bánh sau vào tấm hông, rồi bắt cả tấm vào cột bằng tám vít M5x10 có long đen rộng 15 mm, siết vừa tay cho mica không nứt. Mép trên hở nẹp nóc 0,5 mm; chỉnh cho khe đều rồi mới siết. Mép dưới khoét theo bánh nên không phải tháo bánh.\nMuốn sửa mạch chỉ cần tháo tấm này, nhớ rút pin trước. Lúc tháo tấm, đừng đẩy hay nhấc robot vì khung mềm đi theo chiều dọc.\nKiểm tra không dây nào chạm quạt Jetson, đai hay động cơ. Đừng dán che khe gió.",
    "moves": [
     {
      "add": "vo.thanh_phai",
@@ -3609,7 +3651,7 @@
   },
   {
    "title": "Cho pin vào và đậy nắp cửa",
-   "note": "Tắt nút nguồn bên phải và công tắc Jetson bên trái. Kiểm tra pin không móp, không phồng, màng co không rách.\nĐẩy pin vào hộc qua cửa ở tấm hông, đầu XT60 quay ra ngoài. Pin phải trượt nhẹ, không cọ mép nhôm.\nCắm XT60, gập dây lên phía trên và đi phía trong thanh đỡ thép, không để dây kẹt giữa nắp, thanh đỡ và pin.\nDán xốp 3 mm vào gân nắp. Đặt nắp lọt vào cửa cho tì lên hai thanh đỡ, rồi siết nhẹ hai vít M3x5 bằng lục giác 2 mm. Không bôi keo khóa ren vào hai vít này. Đầu vít phải chìm hết, mặt nắp phẳng với tấm hông.\nRút pin làm ngược lại: tháo hai vít, móc lục giác vào khe gió để kéo nắp ra. Không phải rút dây mạch nào. Nên để một cây lục giác 2 mm theo robot.\nRút cả hai pin khi cất xe hoặc sạc.",
+   "note": "Tắt nút nguồn bên phải và công tắc Jetson bên trái. Kiểm tra pin không móp, không phồng, màng co không rách.\nĐẩy pin vào hộc qua cửa ở tấm hông, đầu XT60 quay ra ngoài. Pin phải trượt nhẹ, không cọ mép mica.\nCắm XT60, gập dây lên phía trên và đi phía trong thanh đỡ thép, không để dây kẹt giữa nắp, thanh đỡ và pin.\nDán xốp 3 mm vào gân nắp. Đặt nắp lọt vào cửa cho tì lên hai thanh đỡ, rồi siết nhẹ hai vít M3x6 bằng lục giác 2 mm. Không bôi keo khóa ren vào hai vít này. Đầu vít phải chìm hết, mặt nắp phẳng với tấm hông.\nRút pin làm ngược lại: tháo hai vít, móc lục giác vào khe gió để kéo nắp ra. Không phải rút dây mạch nào. Nên để một cây lục giác 2 mm theo robot.\nRút cả hai pin khi cất xe hoặc sạc.",
    "moves": [
     {
      "add": "hop_phai.pin",

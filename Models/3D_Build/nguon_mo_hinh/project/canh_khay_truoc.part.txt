@@ -7,15 +7,15 @@ part "Cánh khay, phía trước" {
   or made by print(process: "MJF"), material "PA12"
 
   // Mặt x = 0 áp vào cột, y là cao độ tính từ sàn, z = 2 đặt trên tấm khay. Chừa khe cho ke tầng 2
-  sketch v on yz(0) { r = polygon([[118, 2], [226.5, 2], [226.5, 14], [259.5, 14], [259.5, 2], [311, 2], [311, 67], [118, 67]]) + rect(55, 7, center: [172.5, 0.5]) - rect(15, 2.2, center: [157.5, 1]) - rect(15, 2.2, center: [187.5, 1]) }
+  sketch v on yz(0) { r = polygon([[118, 2], [226.5, 2], [226.5, 14], [259.5, 14], [259.5, 2], [311, 2], [311, 67], [118, 67]]) + rect(55, 10, center: [172.5, -1]) - rect(15, 5.2, center: [157.5, -0.5]) - rect(15, 5.2, center: [187.5, -0.5]) }
   than = extrude(v, 4)
-  sketch f1 on xz(-204) { r = polygon([[0, 2], [8, 2], [8, 11], [4, 17], [0, 17]]) }
+  sketch f1 on xz(-204) { r = polygon([[0, 2], [11, 2], [11, 11], [4, 18], [0, 17]]) }
   chan_1 = extrude(f1, 22, down: true)
-  sketch f2 on xz(-260) { r = polygon([[0, 2], [8, 2], [8, 11], [4, 17], [0, 17]]) }
+  sketch f2 on xz(-260) { r = polygon([[0, 2], [11, 2], [11, 11], [4, 18], [0, 17]]) }
   chan_2 = extrude(f2, 50.5, down: true)
   lo_cot = hole(than.left, at: [[-140, 58], [-210, 58], [-290, 58]], d: 5.4)
   // Lỗ ép ren đồng M3
-  lo_ren = hole(chan_1.bottom, at: [[4, -216], [4, -266], [4, -304]], d: 4, depth: 7)
+  lo_ren = hole(chan_1.bottom, at: [[6, -216], [6, -266], [6, -304]], d: 4, depth: 7)
   // Nằm trên mặt áp cột để lớp in chạy dọc theo cánh
   frame print_bed = place(than.left, at: [0, 0])
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])

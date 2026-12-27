@@ -1,21 +1,20 @@
 partdown 2
 part "Tấm hông phải, có cửa pin" {
-  material "5052-H32" (density: 0.00268 g/mm3, modulus: 70000 MPa, yield: 193 MPa)
+  material "Cast acrylic" (density: 1190 kg/m3, modulus: 3000 MPa, yield: 40 MPa, ultimate: 70 MPa)
   color "#5f646b"
-  made by laser then coat
-  or made by waterjet then coat
+  made by laser
   or made by cnc_router
-  param day: length = 2 in 1.5..3 "Bề dày"
+  param day: length = 3 in 3..5 "Bề dày mica"
   // Tấm chịu cắt thay thanh chéo. x = chiều dọc robot, y = chiều cao. Mép dưới khoét theo bánh để tháo tấm mà không phải tháo bánh
-  // Cửa pin 97 x 113 để nắp nằm lọt vào trong; trên và dưới cửa có bốn lỗ M3 đầu chìm bắt hai thanh đỡ nắp ở mặt trong
+  // Cửa pin 97 x 113 để nắp nằm lọt vào trong; trên và dưới cửa có bốn lỗ thẳng cho vít M3 đầu dẹt mỏng bắt hai thanh đỡ nắp ở mặt trong. Mica không khoét côn vì dễ nứt
   // Mép trên và mép sau cách nẹp nóc, vỏ sau 0,5 mm để sườn xe liền một mặt phẳng; hai góc trên và góc dưới phía trước để vuông cho khít nẹp
   sketch v on xy { r = rect(309.8, 242.5, center: [143.9, 121.25], corner: 2) + repeat(rect(4, 4), at: [[-9, 240.5], [296.8, 240.5], [-9, 2]]) - circle(d: 106, center: [244, -39.5]) - rect(97, 113, center: [64, 70.25], corner: 4) }
   tam = extrude(v, day)
   // Khe gió dưới và trên cho mạch đặt bên trong. Tháo tấm này là tới được mọi mạch
   sketch thong_gio on tam.top { r = repeat(slot(from: [0, 0], to: [10, 22], width: 5), at: [[122.67, 46], [140, 46], [157.33, 46], [174.67, 46], [192, 46], [209.33, 46], [226.67, 46], [244, 46], [36, 190], [53.33, 190], [70.67, 190], [88, 190], [105.33, 190], [122.67, 190], [140, 190], [157.33, 190], [174.67, 190], [192, 190], [209.33, 190], [226.67, 190], [244, 190]]) }
   khe_gio = cut(thong_gio)
-  lo_vit = hole(tam.top, at: [[-1, 14], [-1, 86], [-1, 158], [-1, 230], [289, 14], [289, 86], [289, 158], [289, 230]], d: 5.4)
+  lo_vit = hole(tam.top, at: [[-1, 14], [-1, 125], [-1, 178], [-1, 230], [289, 14], [289, 125], [289, 178], [289, 230]], d: 5.4)
   lo_vom = hole(tam.top, at: [[228, 27.5], [260, 27.5]], d: 5.4)
-  lo_thanh = hole(tam.top, at: [[42, 133.75], [86, 133.75], [42, 6.75], [86, 6.75]], d: 3.4, countersink_d: 6.6)
+  lo_thanh = hole(tam.top, at: [[42, 133.75], [86, 133.75], [42, 6.75], [86, 6.75]], d: 3.4)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

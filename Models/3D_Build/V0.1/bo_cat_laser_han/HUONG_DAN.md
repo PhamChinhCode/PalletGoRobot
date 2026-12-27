@@ -18,8 +18,8 @@ Thay cho các chi tiết trước đây phải phay CNC hoặc chấn. Số đo 
 ## 2. Cắt laser
 
 - `inox304_2mm`, `inox304_1.5mm`: inox 304.
-- `nhom5052_2mm`: hai tấm khay mạch, để nhôm vì đổi sang inox làm robot nặng thêm khoảng 0,9 kg ở trên cao.
-- Không cần chấn. Lỗ khoét côn cho vít chìm làm tay sau khi hàn: tấm xe nâng (10 lỗ M3, 7 lỗ M4), vành ép (6 lỗ M3 lệch 30 độ), hai khay (lỗ bắt cánh). Mặt khoét xem trong mô hình 3D.
+- `mica`: hai tấm hông (3 mm) và hai khay mạch (5 mm). Dùng **mica đúc** (cast acrylic), không dùng loại đùn vì dễ nứt quanh lỗ. Không khoét côn, không bôi keo khóa ren, không lau bằng cồn hay axeton. Đo bề dày tấm thật trước khi cắt khe của cánh khay (khe 5,2 mm).
+- Không cần chấn. Lỗ khoét côn cho vít chìm làm tay sau khi hàn: tấm xe nâng (10 lỗ M3, 7 lỗ M4), vành ép (6 lỗ M3 lệch 30 độ). Mặt khoét xem trong mô hình 3D.
 - Pad bên trái và bên phải cùng một hình, chỉ lật lại.
 
 ## 3. Hàn (`han_xong_step` là hình sau khi hàn)

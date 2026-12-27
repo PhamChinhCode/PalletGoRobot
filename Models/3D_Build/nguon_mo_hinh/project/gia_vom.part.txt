@@ -7,7 +7,7 @@ part "Giá vòm bánh trước" {
   or made by print(process: "MJF"), material "PA12"
 
   // Gốc ở tâm bánh theo y; x, z theo robot (bên phải). Bắt trên mặt thanh dọc đáy. Chỉ đỡ vòm nên in 3D, ba gân giữ góc và dừng dưới cạnh vát
-  sketch v on xz(-28) { r = polygon([[171, 85], [188.5, 85], [192, 88.5], [192, 128], [188, 128], [188, 89], [171, 89]]) }
+  sketch v on xz(-28) { r = polygon([[171, 85], [188.5, 85], [193, 89.5], [193, 128], [188, 128], [188, 89], [171, 89]]) }
   than = extrude(v, 56)
   sketch g1 on xz(-28) { r = polygon([[173, 89], [188, 89], [188, 118]]) }
   gan_1 = extrude(g1, 3)

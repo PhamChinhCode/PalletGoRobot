@@ -1,0 +1,12 @@
+partdown 2
+part "Khối tiếp điểm nút dừng khẩn" {
+  material "ABS"
+  color "#5a5d62"
+  bought
+  designation "Khối tiếp điểm NC đi kèm nút dừng khẩn 22 mm"
+  mass 25 g
+  // z = 0 là mặt trên, gài vào ren của nút. rough: đo nút thật, cả cụm sâu nhất 48 mm dưới mặt bảng
+  sketch hop_v on xy { r = rect(38, 30, corner: 2) }
+  hop = extrude(hop_v, 32, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -81,4 +81,21 @@ assembly "Tấm hông và vòm bánh" {
   use nap_noc = part("nap_noc.part")
   frame cho_nap_noc = place(origin: [0, 0, 351], z: [0, 0, 1], x: [1, 0, 0])
   joint bat_nap_noc = fixed(cho_nap_noc, nap_noc.o, same_way: true)
+
+  // Bảng nút phẳng ở góc sau bên phải nắp nóc, bắt xuống nẹp nóc
+  use bang_nut = part("bang_nut.part")
+  frame cho_bang_nut = place(origin: [0, 0, 351], z: [0, 0, 1], x: [1, 0, 0])
+  joint bat_bang_nut = fixed(cho_bang_nut, bang_nut.o, same_way: true)
+  use dung_khan = part("nut_dung_khan.part")
+  frame cho_dung_khan = place(origin: [143.5, 230, 372], z: [0, 0, 1], x: [1, 0, 0])
+  joint bat_dung_khan = fixed(cho_dung_khan, dung_khan.o, same_way: true)
+  use tiep_diem = part("tiep_diem_dung_khan.part")
+  frame cho_tiep_diem = place(origin: [143.5, 230, 356], z: [0, 0, 1], x: [1, 0, 0])
+  joint bat_tiep_diem = fixed(cho_tiep_diem, tiep_diem.o, same_way: true)
+  use nut_nguon = part("nut_nguon.part")
+  frame cho_nut_nguon = place(origin: [143.5, 168, 372], z: [0, 0, 1], x: [1, 0, 0])
+  joint bat_nut_nguon = fixed(cho_nut_nguon, nut_nguon.o, same_way: true)
+  use cong_tac_jetson = part("cong_tac_jetson.part")
+  frame cho_cong_tac_jetson = place(origin: [143.5, 132, 372], z: [0, 0, 1], x: [1, 0, 0])
+  joint bat_cong_tac_jetson = fixed(cho_cong_tac_jetson, cong_tac_jetson.o, same_way: true)
 }

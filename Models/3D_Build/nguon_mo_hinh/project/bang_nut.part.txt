@@ -1,0 +1,32 @@
+partdown 2
+part "Bảng nút" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#5f646b"
+  made by print(walls: 6, infill: 100)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+
+  // x, y theo robot, z = 0 là mặt trên nẹp nóc. Góc phẳng ngang mặt nắp nóc, thay cho cạnh dốc ở góc sau bên phải
+  sketch v on xy { r = rect(47, 164, center: [143.5, 187]) }
+  khoi = extrude(v, 21)
+  // Vát 2 mm cạnh ngoài và cạnh sau
+  sketch v1 on xz { r = polygon([[165, 22], [168, 22], [168, 19]]) }
+  vat_ngoai = cut(v1, depth: 700, both: true)
+  sketch v2 on yz { r = polygon([[267, 22], [270, 22], [270, 19]]) }
+  vat_sau = cut(v2, depth: 700, both: true)
+  sketch l on xy { r = rect(42.2, 159.2, center: [143.5, 187]) }
+  long = cut(l, depth: 36, both: true)
+  // Ba trụ bắt vít M3 xuống tai của nẹp nóc, có gân nối sang thành trong
+  sketch t on xy { r = repeat(rect(13, 13), at: [[160, 113], [160, 200], [160, 259]]) + repeat(rect(34, 4), at: [[138, 113], [138, 200], [138, 259]]) }
+  tru_vit = extrude(t, 19)
+  sketch lv on xy { r = repeat(circle(d: 3.4), at: [[161, 113], [161, 200], [161, 259]]) }
+  lo_vit = cut(lv, depth: 60, both: true)
+  sketch lk on xy(22) { r = repeat(circle(d: 6.6), at: [[161, 113], [161, 200], [161, 259]]) }
+  lo_dau_vit = cut(lk, depth: 18)
+  // Lỗ nút dừng khẩn 22, nút nguồn 19 và công tắc Jetson 20
+  sketch n on xy { r = circle(d: 22.4, center: [143.5, 230]) + circle(d: 19.2, center: [143.5, 168]) + circle(d: 20.2, center: [143.5, 132]) }
+  lo_nut = cut(n, depth: 60, both: true)
+  // Mặt đặt xuống bàn in
+  frame print_bed = place(khoi.top, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

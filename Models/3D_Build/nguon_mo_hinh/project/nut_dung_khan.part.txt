@@ -4,15 +4,18 @@ part "Nút dừng khẩn cấp" {
   color "#d8b52a"
   bought
   designation "Nút dừng khẩn 22 mm, tiếp điểm NC"
-  mass 60 g
-  sketch hop_v on xy { r = rect(44, 40, corner: 4) }
-  hop = extrude(hop_v, 26)
-  sketch co_v on hop.top { c = circle(d: 22) }
-  co = extrude(co_v, 8)
-  sketch dau_v on co.top { c = circle(d: 34) }
-  dau = extrude(dau_v, 10)
+  mass 35 g
+  // z = 0 là mặt ngoài của bảng nút; ren thò xuống dưới, khối tiếp điểm gài vào ren từ dưới
+  sketch ren_v on xy { c = circle(d: 22) }
+  ren = extrude(ren_v, 16, down: true)
+  sketch vanh_v on xy { c = circle(d: 29) }
+  vanh = extrude(vanh_v, 2)
+  sketch co_v on vanh.top { c = circle(d: 24) }
+  co = extrude(co_v, 12)
+  sketch dau_v on co.top { c = circle(d: 40) }
+  dau = extrude(dau_v, 12)
   tron = fillet(edges(dau.top, dau.sides), 3)
   color dau "#cf2e26"
-  color co "#5a5d62"
+  color ren "#5a5d62"
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

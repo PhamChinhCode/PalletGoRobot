@@ -95,12 +95,7 @@
   {
    "name": "Vít M5x35 kèm long đen rộng 5x20x1,2",
    "note": "Nẹp nóc vào đỉnh cột",
-   "count": 3
-  },
-  {
-   "name": "Vít M5x30 đầu nấm kèm long đen 5x15x1,2",
-   "note": "Nẹp nóc sau bên phải, dưới hộp nút dừng",
-   "count": 1
+   "count": 4
   },
   {
    "name": "Vít M5x12 kèm đai ốc M5",
@@ -119,8 +114,8 @@
   },
   {
    "name": "Vít M3x8 đầu trụ và ren đồng ép M3 (lỗ 4 mm)",
-   "note": "Bắt nắp nóc vào bốn tai và vỏ sau vào đuôi hai nẹp nóc",
-   "count": 6
+   "note": "Bắt nắp nóc vào bốn tai, bảng nút vào ba tai của nẹp phải, vỏ sau vào đuôi hai nẹp nóc",
+   "count": 9
   },
   {
    "name": "Vít M5x8 đầu nấm kèm long đen M5 10 x 1 mm",
@@ -1526,7 +1521,7 @@
   },
   {
    "title": "Lắp nẹp nóc",
-   "note": "Nóc không dùng nhôm: mỗi bên một nẹp in PETG-CF dài 310 mm, bắt hai vít M5x35 có long đen rộng 20 mm vào lỗ taro ở đỉnh cột. Vít sau bên phải là M5x30 đầu nấm với long đen rộng 15 mm, chìm dưới hộp nút dừng.\nMặt ngoài hai nẹp nằm ngang mặt tấm hông. Nẹp mang nút dừng và nắp nóc, không phải tay nắm. Khi nhấc robot hãy nắm hai thanh dọc đáy, cần hai người.\nTrước khi bắt nẹp, ép ba ren đồng M3 bằng mỏ hàn: hai vào hai tai phía trong để bắt nắp nóc, một vào đuôi nẹp để bắt vỏ sau.",
+   "note": "Nóc không dùng nhôm: mỗi bên một nẹp in PETG-CF dài 310 mm, bắt hai vít M5x35 có long đen rộng 20 mm vào lỗ taro ở đỉnh cột.\nMặt ngoài hai nẹp nằm ngang mặt tấm hông. Nẹp mang bảng nút và nắp nóc, không phải tay nắm. Khi nhấc robot hãy nắm hai thanh dọc đáy, cần hai người.\nTrước khi bắt nẹp, ép ren đồng M3 bằng mỏ hàn. Nẹp trái ba cái: hai ở tai phía trong để bắt nắp nóc, một ở đuôi để bắt vỏ sau. Nẹp phải sáu cái: thêm ba ở tai để bắt bảng nút.",
    "moves": [
     {
      "add": "khung.nep_sau",
@@ -2341,7 +2336,7 @@
   },
   {
    "title": "Đưa hai khay mạch vào bên hông",
-   "note": "Đẩy khay từ ngoài vào giữa hai cột; động cơ băng tải hai tầng và giắc của nó lọt qua hai góc khoét phía đuôi.\nMỗi khay sáu vít M5x10 và đai ốc T vào rãnh cột. Khay không được chạm má khoang. Sau đó mới lắp nút nguồn 19 mm (phải) và công tắc Jetson (trái) vào cánh sau, đút từ phía đuôi xe.\nLuồn dây động cơ, cảm biến dưới mép khay. Dây đi vào giữa xe thì luồn qua khe dưới má khoang: khe cao 17 mm tính từ mặt trên tay trượt, thông qua cả má giữa nên dây sang được khay bên kia. Buộc dây sát mép dưới má, đừng để dây võng xuống chạm tay. Chưa đậy tấm hông sau.",
+   "note": "Đẩy khay từ ngoài vào giữa hai cột; động cơ băng tải hai tầng và giắc của nó lọt qua hai góc khoét phía đuôi.\nMỗi khay sáu vít M5x10 và đai ốc T vào rãnh cột. Khay không được chạm má khoang.\nLuồn dây động cơ, cảm biến dưới mép khay. Dây đi vào giữa xe thì luồn qua khe dưới má khoang: khe cao 17 mm tính từ mặt trên tay trượt, thông qua cả má giữa nên dây sang được khay bên kia. Buộc dây sát mép dưới má, đừng để dây võng xuống chạm tay. Chưa đậy tấm hông sau.",
    "moves": [
     {
      "add": "hop_phai.de",
@@ -2354,25 +2349,38 @@
      "on": "khung.cot[2]",
      "from": "-x",
      "by": "screw"
-    },
-    {
-     "add": "hop_phai.nut",
-     "on": "hop_phai.de",
-     "from": "+y"
-    },
-    {
-     "add": "hop_trai.nut",
-     "on": "hop_trai.de",
-     "from": "+y"
     }
    ]
   },
   {
-   "title": "Lắp nút dừng khẩn",
-   "note": "Nút dừng khẩn nằm trên nẹp nóc bên phải, ngay trên cột sau: hai vít M3 vào ren đồng ép sẵn. Dùng tiếp điểm thường đóng.",
+   "title": "Lắp bảng nút",
+   "note": "Bảng nút in 3D là góc phẳng bên phải phía sau nắp nóc. Đo ba nút thật trước khi in: lỗ hiện vẽ 22,4 mm (dừng khẩn), 19,2 mm (nguồn) và 20,2 mm (công tắc Jetson).\nTừ đuôi xe ra trước: nút dừng khẩn, nút nguồn chính, công tắc Jetson. Siết ốc hãm từ mặt dưới, vặn vừa tay, rồi gài khối tiếp điểm vào đuôi nút dừng khẩn. Dưới mặt bảng còn khoảng 55 mm; khối tiếp điểm của nút dừng khẩn không được sâu quá 48 mm, và phải lọt giữa hai gân, rộng tối đa 38 mm theo chiều ngang xe.\nBắt bảng xuống ba tai của nẹp nóc bằng ba vít M3x8, đầu vít chìm trong ba lỗ ở mép ngoài. Nút dừng dùng tiếp điểm thường đóng.\nChừa dây dài thêm 150 mm và nối qua giắc để nhấc bảng ra được.",
    "moves": [
     {
-     "add": "gam.dung_khan",
+     "add": "vo.dung_khan",
+     "on": "vo.bang_nut",
+     "from": "+z",
+     "by": "screw"
+    },
+    {
+     "add": "vo.tiep_diem",
+     "on": "vo.dung_khan",
+     "from": "-z"
+    },
+    {
+     "add": "vo.nut_nguon",
+     "on": "vo.bang_nut",
+     "from": "+z",
+     "by": "screw"
+    },
+    {
+     "add": "vo.cong_tac_jetson",
+     "on": "vo.bang_nut",
+     "from": "+z",
+     "by": "screw"
+    },
+    {
+     "add": "vo.bang_nut",
      "on": "khung.nep_sau",
      "from": "+z",
      "by": "screw"
@@ -2487,7 +2495,7 @@
   },
   {
    "title": "Nối dài công tắc nguồn SW1",
-   "note": "SW1 trên bo nguồn chỉ kéo chân EN nên dòng rất nhỏ. Hàn hai dây song song hai chân SW1 ra nút 19 mm ở cánh sau khay phải, để bật tắt mà không phải tháo tấm hông.\nĐể SW1 trên bo ở vị trí tắt. Nút phải là loại nhấn giữ.\nĐo thông mạch để tìm đúng hai chân trước khi hàn.",
+   "note": "SW1 trên bo nguồn chỉ kéo chân EN nên dòng rất nhỏ. Hàn hai dây song song hai chân SW1 ra nút 19 mm trên bảng nút, để bật tắt mà không phải tháo tấm hông.\nĐể SW1 trên bo ở vị trí tắt. Nút phải là loại nhấn giữ.\nĐo thông mạch để tìm đúng hai chân trước khi hàn.",
    "wires": [
     {
      "color": [
@@ -2500,7 +2508,7 @@
       "solder"
      ],
      "from": [
-      "hop_phai.nut",
+      "vo.nut_nguon",
       0,
       0,
       -24
@@ -2529,10 +2537,10 @@
       "plug"
      ],
      "from": [
-      "gam.dung_khan",
+      "vo.tiep_diem",
       0,
-      -18,
-      4
+      0,
+      -32
      ],
      "to": [
       "hop_phai.mach_nguon",
@@ -2911,7 +2919,7 @@
   },
   {
    "title": "Cấp nguồn cho Jetson từ pin trái",
-   "note": "Pin bên trái chỉ nuôi Jetson, nên động cơ kéo sụt áp không làm Jetson khởi động lại.\nTừ XT60 qua cầu chì 5 A trên hộc pin, công tắc riêng, bộ nguồn 12 V, rồi vào jack DC của Jetson.\nMột dây đen 16 AWG nối GND của bộ nguồn 12 V với GND của bo nguồn bên phải. Chỉ nối GND, không nối hai cực dương. Thiếu dây này thì dòng về chạy qua cáp USB.\nKhông dùng cổng USB-C 5V_HOST của bo nguồn: USB-C của Dev Kit chỉ truyền dữ liệu.\nTài liệu NVIDIA ghi jack DC nhận 9 đến 20 V, chân giữa 2,5 mm. Đo lại giắc và cực tính trước khi cắm.\nChỉnh bộ nguồn đúng 12 V khi chưa nối Jetson.\nSW1 và nút dừng khẩn không tắt nhánh này. Tắt công tắc riêng và rút pin khi cất xe, nếu không pin sẽ cạn dần.",
+   "note": "Pin bên trái chỉ nuôi Jetson, nên động cơ kéo sụt áp không làm Jetson khởi động lại.\nTừ XT60 qua cầu chì 5 A trên hộc pin, công tắc riêng trên bảng nút, bộ nguồn 12 V, rồi vào jack DC của Jetson.\nMột dây đen 16 AWG nối GND của bộ nguồn 12 V với GND của bo nguồn bên phải. Chỉ nối GND, không nối hai cực dương. Thiếu dây này thì dòng về chạy qua cáp USB.\nKhông dùng cổng USB-C 5V_HOST của bo nguồn: USB-C của Dev Kit chỉ truyền dữ liệu.\nTài liệu NVIDIA ghi jack DC nhận 9 đến 20 V, chân giữa 2,5 mm. Đo lại giắc và cực tính trước khi cắm.\nChỉnh bộ nguồn đúng 12 V khi chưa nối Jetson.\nSW1 và nút dừng khẩn không tắt nhánh này. Tắt công tắc riêng và rút pin khi cất xe, nếu không pin sẽ cạn dần.\nHai dây đỏ 16 AWG của công tắc này chạy từ khay trái sang bảng nút dưới mép sau nắp nóc, mỗi dây khoảng 0,8 m. Buộc dây sát vỏ sau, đừng để võng xuống tầng hai của khoang. Hai dây này luôn có điện từ pin trái: bọc kín đầu cốt.",
    "wires": [
     {
      "color": [
@@ -2951,10 +2959,27 @@
       14
      ],
      "to": [
-      "hop_trai.nut",
+      "vo.cong_tac_jetson",
       -4,
       0,
       -25
+     ],
+     "via": [
+      [
+       -140,
+       262,
+       325
+      ],
+      [
+       -60,
+       262,
+       340
+      ],
+      [
+       60,
+       262,
+       340
+      ]
      ]
     },
     {
@@ -2967,7 +2992,7 @@
       "screw"
      ],
      "from": [
-      "hop_trai.nut",
+      "vo.cong_tac_jetson",
       4,
       0,
       -25
@@ -2977,6 +3002,23 @@
       -37,
       -20,
       16
+     ],
+     "via": [
+      [
+       60,
+       262,
+       340
+      ],
+      [
+       -60,
+       262,
+       340
+      ],
+      [
+       -140,
+       262,
+       325
+      ]
      ]
     },
     {
@@ -3588,7 +3630,7 @@
   },
   {
    "title": "Lắp vỏ in",
-   "note": "Bốn loại chi tiết in PETG-CF, cạnh ngoài đã vát 45 độ. In úp mặt ngoài xuống bàn, không cần giá đỡ. Nắp nóc rộng 334 x 308 mm, gần kín bàn máy H2S, nên đừng thêm viền.\nVỏ chỉ để che: không nhấc, không kéo robot bằng vỏ.\nỐp mũi: lồng hốc vào đầu thanh dọc cho tì sát, bắt một vít M5x12 từ mặt trong vào đai ốc T đã luồn sẵn trong rãnh trong của thanh.\nNẹp góc trước: mặt trong có hai hốc ôm ke L và bốn hốc tròn cho đầu vít, ướm cho lọt hẳn rồi mới bắt. Mỗi bên ba vít M5x10 vào rãnh trước của cột, mặt ngoài nằm ngang mặt tấm hông, đầu trên trùm lên đầu nẹp nóc.\nVỏ sau: mỗi nửa bốn vít M5x10 vào hai thanh ngang và một vít M3x8 vào ren đồng ở đuôi nẹp nóc. Lỗ tròn phải trùng công tắc nguồn. Muốn tới mạch từ phía sau thì tháo nửa bên đó.\nNắp nóc: bốn vít M3x8 vào ren đồng ở tai nẹp nóc. Góc khuyết ôm hộp nút dừng khẩn, không được chạm nút.\nSiết vừa tay để nhựa không nứt. Chạy thử tay càng thật chậm hết hành trình, xem có chạm ốp mũi không.",
+   "note": "Bốn loại chi tiết in PETG-CF, cạnh ngoài đã vát 45 độ. In úp mặt ngoài xuống bàn, không cần giá đỡ. Nắp nóc rộng 334 x 308 mm, gần kín bàn máy H2S, nên đừng thêm viền.\nVỏ chỉ để che: không nhấc, không kéo robot bằng vỏ.\nỐp mũi: lồng hốc vào đầu thanh dọc cho tì sát, bắt một vít M5x12 từ mặt trong vào đai ốc T đã luồn sẵn trong rãnh trong của thanh.\nNẹp góc trước: mặt trong có hai hốc ôm ke L và bốn hốc tròn cho đầu vít, ướm cho lọt hẳn rồi mới bắt. Mỗi bên ba vít M5x10 vào rãnh trước của cột, mặt ngoài nằm ngang mặt tấm hông, đầu trên trùm lên đầu nẹp nóc.\nVỏ sau: mỗi nửa bốn vít M5x10 vào hai thanh ngang và một vít M3x8 vào ren đồng ở đuôi nẹp nóc. Muốn tới mạch từ phía sau thì tháo nửa bên đó.\nNắp nóc: bốn vít M3x8 vào ren đồng ở tai nẹp nóc. Góc khuyết ôm bảng nút, hở đều 0,3 mm, mặt trên hai chi tiết phải bằng nhau.\nSiết vừa tay để nhựa không nứt. Chạy thử tay càng thật chậm hết hành trình, xem có chạm ốp mũi không.",
    "moves": [
     {
      "add": "vo.mui_phai",
@@ -3644,7 +3686,7 @@
   },
   {
    "title": "Cho pin vào và đậy nắp cửa",
-   "note": "Tắt nút nguồn bên phải và công tắc Jetson bên trái. Kiểm tra pin không móp, không phồng, màng co không rách.\nĐẩy pin vào hộc qua cửa ở tấm hông, đầu XT60 quay ra ngoài. Pin phải trượt nhẹ, không cọ mép mica.\nCắm XT60, gập dây lên phía trên và đi phía trong thanh đỡ, không để dây kẹt giữa nắp, thanh đỡ và pin.\nDán xốp 3 mm vào gân nắp. Đặt nắp lọt vào cửa cho tì lên hai thanh đỡ, rồi siết nhẹ hai vít M3x8 bằng lục giác 2 mm. Không bôi keo khóa ren vào hai vít này. Đầu vít phải chìm hết, mặt nắp phẳng với tấm hông.\nRút pin làm ngược lại: tháo hai vít, móc lục giác vào khe gió để kéo nắp ra. Không phải rút dây mạch nào. Nên để một cây lục giác 2 mm theo robot.\nRút cả hai pin khi cất xe hoặc sạc.",
+   "note": "Tắt nút nguồn và công tắc Jetson trên bảng nút. Kiểm tra pin không móp, không phồng, màng co không rách.\nĐẩy pin vào hộc qua cửa ở tấm hông, đầu XT60 quay ra ngoài. Pin phải trượt nhẹ, không cọ mép mica.\nCắm XT60, gập dây lên phía trên và đi phía trong thanh đỡ, không để dây kẹt giữa nắp, thanh đỡ và pin.\nDán xốp 3 mm vào gân nắp. Đặt nắp lọt vào cửa cho tì lên hai thanh đỡ, rồi siết nhẹ hai vít M3x8 bằng lục giác 2 mm. Không bôi keo khóa ren vào hai vít này. Đầu vít phải chìm hết, mặt nắp phẳng với tấm hông.\nRút pin làm ngược lại: tháo hai vít, móc lục giác vào khe gió để kéo nắp ra. Không phải rút dây mạch nào. Nên để một cây lục giác 2 mm theo robot.\nRút cả hai pin khi cất xe hoặc sạc.",
    "moves": [
     {
      "add": "hop_phai.pin",
@@ -3706,7 +3748,7 @@
    "title": "Đặt dòng và tìm chiều quay",
    "note": "Kê robot cho bốn bánh hở khỏi sàn, tay cầm nút dừng khẩn.\nĐặt dòng TMC2209 bắt đầu từ khoảng một nửa dòng định mức của động cơ, loại 23 mm và 34 mm đều ghi 1,2 A. Động cơ băng tải kéo yếu thì tăng dần, thân động cơ không được nóng quá 70 °C.\nChạy từng trục một ở tốc độ thấp. Trục nào quay ngược thì đổi chiều trong phần mềm.\nVít me bước 2 được chọn để xe nâng không tự tụt khi mất điện. Thử với pallet đầy, tay để ngoài vùng càng.\nThử nút dừng: phải cắt nguồn mọi động cơ.",
    "show": [
-    "gam.dung_khan"
+    "vo.dung_khan"
    ]
   },
   {

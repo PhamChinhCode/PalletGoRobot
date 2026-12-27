@@ -129,9 +129,4 @@ assembly "Gầm xe và khoang điện" {
   joint bat_line_hong_0 = fixed(cho_line_hong_0, line_hong[0].o, same_way: true)
   frame cho_line_hong_1 = place(origin: [-198, 31.5, 9], z: [0, 0, 1], x: [0, -1, 0])
   joint bat_line_hong_1 = fixed(cho_line_hong_1, line_hong[1].o, same_way: true)
-
-  // Nút dừng khẩn trên nẹp nóc sau bên phải, ngay trên cột
-  use dung_khan = part("nut_dung_khan.part")
-  frame cho_dung_khan = place(origin: [168, 248, 351], z: [0, 0, 1], x: [1, 0, 0])
-  joint bat_dung_khan = fixed(cho_dung_khan, dung_khan.o, same_way: true)
 }

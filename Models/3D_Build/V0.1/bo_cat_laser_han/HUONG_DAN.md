@@ -46,7 +46,7 @@ Moay ơ **không hàn**: xếp lá theo số trong tên file từ dưới lên: 
 
 ## 4. In (`in_petg_cf`)
 
-File đã đặt sẵn mặt xuống bàn in. In 6 thành, đặc. Cánh khay cần 5 thành. Pad đầu má (loại A và B đối xứng nhau), gờ chặn cửa khoang, ke chặn cuối làn và thanh đỡ nắp pin phải in đặc 100 %, không xoay lại hướng; thanh đỡ nắp pin in đứng trên một đầu nên bật viền bám bàn (brim). Đáy hốc puly vành và gân giá vòm có thể cần giá đỡ. Ép ren đồng M3, M4 sau khi in.
+File đã đặt sẵn mặt xuống bàn in. In 6 thành, đặc. Đo ba nút thật trước khi in `bang_nut`: lỗ đang vẽ 22,4, 19,2 và 20,2 mm. Cánh khay cần 5 thành. Pad đầu má (loại A và B đối xứng nhau), gờ chặn cửa khoang, ke chặn cuối làn và thanh đỡ nắp pin phải in đặc 100 %, không xoay lại hướng; thanh đỡ nắp pin in đứng trên một đầu nên bật viền bám bàn (brim). Đáy hốc puly vành và gân giá vòm có thể cần giá đỡ. Ép ren đồng M3, M4 sau khi in.
 
 ## 5. Độ bền
 

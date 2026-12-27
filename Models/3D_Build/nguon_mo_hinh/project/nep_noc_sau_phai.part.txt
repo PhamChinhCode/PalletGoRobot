@@ -1,5 +1,5 @@
 partdown 2
-part "Nẹp nóc phải, đế nút dừng" {
+part "Nẹp nóc phải" {
   material "PETG-CF" (density: 0.00125 g/mm3)
   color "#585b60"
   made by print(walls: 6, infill: 100)
@@ -7,20 +7,20 @@ part "Nẹp nóc phải, đế nút dừng" {
   or made by print(process: "MJF"), material "PA12"
   // Gốc ở tâm cột (x), y theo robot, z = 0 là đỉnh cột. Gân dưới chui xuống giữa hai cột, mặt ngoài x = 13 nằm ngang mặt ngoài tấm hông
   // Mối ghép chồng trên cột giữa (dưới 11, trên 7 mm), vít M5 xuyên cả hai miếng
-  sketch v1 on xy { r = rect(25, 310, center: [0.5, 115]) + rect(46, 44, center: [-11, 248]) }
+  sketch v1 on xy { r = rect(25, 310, center: [0.5, 115]) }
   nua_duoi = extrude(v1, 11)
-  sketch v2 on xy(11) { r = rect(25, 310, center: [0.5, 115]) + rect(46, 44, center: [-11, 248]) }
+  sketch v2 on xy(11) { r = rect(25, 310, center: [0.5, 115]) }
   nua_tren = extrude(v2, 7)
   sketch g on xy(-20) { r = rect(14, 260, center: [0, 116]) }
   gan = extrude(g, 20)
-  lo_vit = hole(nua_tren.top, at: [[0, 260]], d: 5.4, counterbore_d: 16.4, counterbore_depth: 5)
-  lo_giua = hole(nua_tren.top, at: [0, -30], d: 5.4)
-  // Lỗ ép ren đồng M3 giữ hộp nút dừng
-  lo_nut = hole(nua_tren.top, at: [[-28, 248], [4, 236]], d: 4, depth: 7)
-  // Hai tai đỡ nắp nóc, lỗ ép ren đồng M3
-  sketch tn on xy(7) { r = rect(18, 18, center: [-18, 15]) + rect(18, 18, center: [-18, 200]) }
-  tai = extrude(tn, 11)
-  lo_tai = hole(nua_tren.top, at: [[-19, 15], [-19, 200]], d: 4, depth: 7)
+  // Hai đầu gân vát thoải để không gom ứng suất ở chỗ tì lên cột
+  sketch vg on yz { r = polygon([[247, -1], [247, -21], [227, -21]]) + polygon([[-15, -1], [-15, -21], [5, -21]]) }
+  vat_gan = cut(vg, depth: 60, both: true)
+  lo_vit = hole(nua_tren.top, at: [[0, -30], [0, 260]], d: 5.4)
+  // Tai đỡ nắp nóc (15, 88) và bảng nút (113, 200, 259), lỗ ép ren đồng M3
+  sketch tn on xy { r = rect(18, 18, center: [-18, 15]) + rect(18, 43, center: [-18, 100.5]) + rect(18, 18, center: [-18, 200]) + rect(18, 18, center: [-18, 259]) + rect(4, 70, center: [-13.5, 230]) }
+  tai = extrude(tn, 18)
+  lo_tai = hole(nua_tren.top, at: [[-19, 15], [-19, 88], [-19, 113], [-19, 200], [-19, 259]], d: 4, depth: 7)
   // Lỗ ép ren đồng M3 ở đuôi, giữ mép trên vỏ sau
   sketch ld on xz(-266.5) { r = circle(d: 4, center: [-5, 4]) }
   lo_duoi = cut(ld, depth: 7, both: true)

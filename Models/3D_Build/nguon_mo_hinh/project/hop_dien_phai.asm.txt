@@ -9,7 +9,7 @@ assembly "Khay phải: pin động lực, nguồn, bo F4, MiniPID, driver băng 
   use canh_truoc = part("canh_khay_truoc.part")
   frame cho_canh_truoc = place(origin: [122, -20, 0], z: [1, 0, 0], x: [0, 1, 0])
   joint bat_canh_truoc = fixed(cho_canh_truoc, canh_truoc.o, same_way: true)
-  use canh_sau = part("canh_khay_sau.part", d_nut: 19.2)
+  use canh_sau = part("canh_khay_sau.part")
   frame cho_canh_sau = place(origin: [122, 250, 0], z: [1, 0, 0], x: [0, 1, 0])
   joint bat_canh_sau = fixed(cho_canh_sau, canh_sau.o, same_way: true)
   use mach_nguon = part("mach_108x83.part")
@@ -44,9 +44,4 @@ assembly "Khay phải: pin động lực, nguồn, bo F4, MiniPID, driver băng 
   use xt60 = part("giac_xt60.part")
   frame cho_xt60 = place(origin: [184.6, 33, 185], z: [0, 1, 0], x: [1, 0, 0])
   joint bat_xt60 = fixed(cho_xt60, xt60.o, same_way: true)
-
-  // Nút ở cánh phía đuôi xe, với tới từ phía sau giữa hai thanh ngang
-  use nut = part("nut_nguon.part")
-  frame cho_nut = place(origin: [146, 250, 215], z: [0, 1, 0], x: [0, 0, 1])
-  joint bat_nut = fixed(cho_nut, nut.o, same_way: true)
 }

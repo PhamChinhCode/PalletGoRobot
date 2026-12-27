@@ -11,7 +11,7 @@ part "Vòm che bánh" {
   let quat = formula(r, is: path([r * cos(g), r * sin(g)], arc([-r * cos(g), r * sin(g)], through: [0, r])))
   sketch v on xy { r = quat(r_trong + 3) - quat(r_trong) }
   vo = extrude(v, 66)
-  sketch t on xy { r = quat(r_trong + 3) & rect(140, 40, center: [0, 62]) + rect(50, 24, center: [0, 63], corner: 3) - circle(d: 104) }
+  sketch t on xy { r = quat(r_trong + 3) & rect(140, 40, center: [0, 62]) + rect(50, 30, center: [0, 60], corner: 3) - circle(d: 104) }
   vach = extrude(t, 3)
   lo_vit = hole(vach.top, at: [[-16, 67], [16, 67]], d: 5.4)
   // Vạch cam nhận diện

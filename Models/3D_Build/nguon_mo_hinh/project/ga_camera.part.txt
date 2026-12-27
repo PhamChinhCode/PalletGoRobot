@@ -6,9 +6,9 @@ part "Đế camera" {
   or made by print(process: "SLS"), material "PA12"
   or made by print(process: "MJF"), material "PA12"
   // Bắt mặt trước tấm xe nâng, hai tai ôm hai đầu camera. Nới hai vít M3 ở tai để chỉnh góc nhìn lên xuống
-  sketch b on xz(51) { r = rect(109, 17, center: [0, 124.5], corner: 2) }
+  sketch b on xz(51) { r = rect(109, 17, center: [0, 124.5]) }
   de = extrude(b, 8)
-  sketch t on yz(50.5) { r = polygon([[-59, 116], [-52, 116], [-52, 158], [-69, 158], [-69, 134]], corner: 2) }
+  sketch t on yz(50.5) { r = polygon([[-59, 116], [-51, 116], [-51, 156], [-53, 158], [-67, 158], [-69, 156], [-69, 134]]) }
   tai_phai = extrude(t, 4)
   tai_trai = mirror(tai_phai, across: yz)
   lo = hole(de.front, at: [[-24, 128], [24, 128]], d: 3.4)

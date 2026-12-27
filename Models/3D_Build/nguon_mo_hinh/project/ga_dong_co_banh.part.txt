@@ -6,8 +6,8 @@ part "Tấm gá động cơ bánh trước" {
   made by weld
   or made by machine
   // Gốc ở trục bánh, mặt z = 0 tì vào mặt ngoài thanh dọc, z âm là phía trong gầm
-  // Góc dưới phía đuôi khuyết để vặn vít vào đầu dầm ray từ ngoài
-  sketch v on xy { r = round(rect(72, 63.7, center: [0, 5.05]) - rect(10, 16, center: [37, -19.8]), 4) }
+  // Góc dưới phía đuôi khuyết để vặn vít vào đầu dầm ray từ ngoài. Góc chỗ vách đáp xuống để vuông cho mép vách không thò ra
+  sketch v on xy { r = round(rect(72, 63.7, center: [0, 5.05]) - rect(10, 16, center: [37, -19.8]), 4) + rect(4, 4, center: [30, -24.8]) }
   tam = extrude(v, 2)
   // Tai trên cao vừa chạm mặt dưới thanh dọc, hở động cơ 2,7 mm
   sketch t on xy { r = rect(72, 2, center: [0, 15.2]) }

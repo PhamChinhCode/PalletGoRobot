@@ -11,7 +11,7 @@ part "Gối trên vít me" {
   tai_trai = extrude(a, 31)
   sketch c on xy { r = rect(2, 19.9, center: [11, -25.95]) }
   tai_phai = extrude(c, 31)
-  sketch b on xy(29) { r = circle(d: 22, center: [26, -27.5]) - circle(d: 16.1, center: [26, -28]) }
+  sketch b on xy(29) { r = circle(d: 22, center: [26, -27]) - circle(d: 16.1, center: [26, -28]) }
   o_bi = extrude(b, 2)
   lo_tai = hole(tai_phai.right, at: [[-26, 5], [-26, 17]], d: 5.4)
   // Vít giữa xuống lỗ taro ở đầu trụ

@@ -9,7 +9,7 @@ part "Tấm kẹp camera" {
   frame lung = place(origin: [0, -48.926, 155.235], z: [0, 0.9659258, 0.2588190], x: [1, 0, 0])
   sketch v on lung { r = rect(100, 24, corner: 1) - rect(30, 20, center: [0, 8.5]) }
   tuong = extrude(v, 3.4)
-  sketch m on yz(46) { r = polygon([[-67, 146], [-55, 146], [-48, 148], [-48, 160], [-55, 158], [-67, 158]], corner: 1) }
+  sketch m on yz(46) { r = polygon([[-67, 146], [-55, 146], [-45.5, 148], [-47.5, 160], [-55, 158], [-67, 158]], corner: 1) }
   ma_phai = extrude(m, 4)
   ma_trai = mirror(ma_phai, across: yz)
   lo_cam = hole(lung, at: [[-22.5, 0], [22.5, 0]], d: 3.4)

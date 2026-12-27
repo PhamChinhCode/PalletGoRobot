@@ -5,9 +5,9 @@ part "Ke bắt má khoang" {
   made by weld
 
   // Gốc ở góc má - thanh ngang, z = 0 là mặt đai. Lỗ cánh thanh ngang trúng tâm rãnh 2020
-  sketch a on xz { r = rect(20, 27, center: [10, -16.5], corner: 1) }
+  sketch a on xz { r = rect(20, 27, center: [10, -16.5], corner: 1) + rect(2, 2, center: [1, -29]) }
   canh_ngang = extrude(a, 2, down: true)
-  sketch b on yz { r = rect(22, 15.5, center: [11, -22.25], corner: 1) }
+  sketch b on yz { r = rect(22, 15.5, center: [11, -22.25], corner: 1) + rect(2, 15.5, center: [1, -22.25]) }
   canh_ma = extrude(b, 2)
   lo_ngang = hole(canh_ngang.front, at: [12, -12], d: 5.4)
   lo_ma = hole(canh_ma.right, at: [12, -23], d: 5.4)

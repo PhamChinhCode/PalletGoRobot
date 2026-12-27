@@ -6,14 +6,14 @@ part "Giá vòm bánh trước" {
   or made by print(process: "SLS"), material "PA12"
   or made by print(process: "MJF"), material "PA12"
 
-  // Gốc ở tâm bánh theo y; x, z theo robot (bên phải). Bắt trên mặt thanh dọc đáy. Chỉ đỡ vòm nên in 3D, ba gân giữ góc
+  // Gốc ở tâm bánh theo y; x, z theo robot (bên phải). Bắt trên mặt thanh dọc đáy. Chỉ đỡ vòm nên in 3D, ba gân giữ góc và dừng dưới cạnh vát
   sketch v on xz(-28) { r = polygon([[171, 85], [188.5, 85], [192, 88.5], [192, 128], [188, 128], [188, 89], [171, 89]]) }
   than = extrude(v, 56)
-  sketch g1 on xz(-28) { r = polygon([[173, 89], [188, 89], [188, 124]]) }
+  sketch g1 on xz(-28) { r = polygon([[173, 89], [188, 89], [188, 118]]) }
   gan_1 = extrude(g1, 3)
-  sketch g2 on xz(-1.5) { r = polygon([[173, 89], [188, 89], [188, 124]]) }
+  sketch g2 on xz(-1.5) { r = polygon([[173, 89], [188, 89], [188, 118]]) }
   gan_2 = extrude(g2, 3)
-  sketch g3 on xz(25) { r = polygon([[173, 89], [188, 89], [188, 124]]) }
+  sketch g3 on xz(25) { r = polygon([[173, 89], [188, 89], [188, 118]]) }
   gan_3 = extrude(g3, 3)
   lo_doc = hole(than.top.near([178, 0, 89]), at: [[180, -18], [180, 18]], d: 5.4)
   sketch lv on yz(190) { r = repeat(circle(d: 5.4), at: [[-16, 117.5], [16, 117.5]]) }

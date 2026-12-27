@@ -82,8 +82,8 @@
   },
   {
    "name": "Vít M5x12 đầu nấm lục giác",
-   "note": "Cho các mối nối ngầm",
-   "count": 45
+   "note": "Cho các mối nối ngầm; 4 con kèm long đen cho ke góc dầm ray vào dầm",
+   "count": 49
   },
   {
    "name": "Vít M5x8 và M5x10 đầu nấm",
@@ -92,7 +92,7 @@
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6, M5",
-   "count": 134
+   "count": 137
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6, M3",
@@ -253,6 +253,11 @@
    "name": "Vít M3x20 đầu trụ cho ổ xoay",
    "note": "Xuyên vành ép inox và ổ xoay vào ren tấm mũi tay",
    "count": 6
+  },
+  {
+   "name": "Vít M5x16 đầu nấm kèm long đen M5",
+   "note": "Bốn ke góc dầm ray vào má hông, mỗi ke một con",
+   "count": 4
   },
   {
    "name": "Vít M5x16 đầu nấm và đai ốc M5",
@@ -1534,7 +1539,7 @@
   },
   {
    "title": "Lắp cụm dầm ray trên bàn",
-   "note": "Hai dầm 330 mm nối hai má hông: vít M5x12 xuyên má vào lỗ taro ở đầu dầm; hai vít ở dầm trước chỉ vặn tạm, sau sẽ thay bằng M5x20 xuyên qua bích tấm gá bánh. Bắt hai ray MGN12 dài 300 lên dầm bằng vít M3x8 và đai ốc T M3.\nLùa hai con trượt vào mỗi ray trước khi bắt má trái, giữ thanh nhựa đi kèm sát đầu ray để bi không rơi ra.\nTim hai ray cách nhau 169 mm và phải song song, lệch không quá 0,1 mm.",
+   "note": "Hai dầm 330 mm nối hai má hông: vít M5x12 xuyên má vào lỗ taro ở đầu dầm; hai vít ở dầm trước chỉ vặn tạm, sau sẽ thay bằng M5x20 xuyên qua bích tấm gá bánh. Bắt hai ray MGN12 dài 300 lên dầm bằng vít M3x8 và đai ốc T M3.\nLùa hai con trượt vào mỗi ray trước khi bắt má trái, giữ thanh nhựa đi kèm sát đầu ray để bi không rơi ra.\nTim hai ray cách nhau 169 mm và phải song song, lệch không quá 0,1 mm.\nBốn góc trong bắt ke in 3D, ke có vấu công tắc nằm ở góc trước bên phải. Mỗi ke hai vít có long đen: M5x12 vào đai ốc T ở rãnh trong của dầm, M5x16 vào lỗ taro M5 ở má. Đặt ke tì sát cả hai mặt, đo hai đường chéo khung cho bằng nhau rồi mới siết. Nhựa bị vít ép sẽ lún dần, nên siết lại sau vài giờ chạy.",
    "moves": [
     {
      "add": "ngang_tinh.ma_treo[0]",
@@ -1575,6 +1580,30 @@
      "on": "ngang_tinh.dam[0]",
      "from": "-x",
      "by": "screw"
+    },
+    {
+     "add": "ngang_tinh.ke_dam_ct",
+     "on": "ngang_tinh.dam[0]",
+     "from": "+z",
+     "by": "screw"
+    },
+    {
+     "add": "ngang_tinh.ke_dam[1]",
+     "on": "ngang_tinh.dam[0]",
+     "from": "+z",
+     "by": "screw"
+    },
+    {
+     "add": "ngang_tinh.ke_dam[0]",
+     "on": "ngang_tinh.dam[1]",
+     "from": "+z",
+     "by": "screw"
+    },
+    {
+     "add": "ngang_tinh.ke_dam[2]",
+     "on": "ngang_tinh.dam[1]",
+     "from": "+z",
+     "by": "screw"
     }
    ],
    "show": [
@@ -1583,7 +1612,7 @@
   },
   {
    "title": "Lắp puly căng và công tắc trục ngang",
-   "note": "Puly trơn 16 răng có vòng bi, chốt 5 mm được đỡ cả hai đầu. Bắt gá vào má hông phải bằng hai vít M5x20 và đai ốc tự hãm.\nĐặt sẵn đai kín 760 mm quanh puly, luồn đầu kia qua cửa nhỏ của má hông trái. Động cơ lắp sau, khi cụm đã treo vào khung.\nCông tắc gốc bắt vào mặt sau dầm trước.",
+   "note": "Puly trơn 16 răng có vòng bi, chốt 5 mm được đỡ cả hai đầu. Bắt gá vào má hông phải bằng hai vít M5x20 và đai ốc tự hãm.\nĐặt sẵn đai kín 760 mm quanh puly, luồn đầu kia qua cửa nhỏ của má hông trái. Động cơ lắp sau, khi cụm đã treo vào khung.\nCông tắc gốc bắt vào vấu của ke góc trước bên phải bằng hai vít M2.",
    "moves": [
     {
      "add": "ngang_tinh.puly_cang",
@@ -1604,13 +1633,7 @@
     },
     {
      "add": "ngang_tinh.cong_tac",
-     "on": "ngang_tinh.ga_cong_tac",
-     "from": "+z",
-     "by": "screw"
-    },
-    {
-     "add": "ngang_tinh.ga_cong_tac",
-     "on": "ngang_tinh.dam[0]",
+     "on": "ngang_tinh.ke_dam_ct",
      "from": "+z",
      "by": "screw"
     }

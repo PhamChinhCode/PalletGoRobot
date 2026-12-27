@@ -1,0 +1,21 @@
+partdown 2
+part "Ke góc dầm ray" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 6, infill: 100)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+  // Gốc ở góc trong giữa má hông (mặt x = 0) và hông dầm ray (mặt y = 0), z = 0 là tâm rãnh nhôm. Cao 20 mm bằng thanh nhôm, trên dưới giống nhau nên một mẫu dùng cho ba góc
+  sketch v on xy(-10) { r = polygon([[1, 0], [31, 0], [31, 5], [10, 19.5], [0, 19.5], [0, 1]]) }
+  than = extrude(v, 20)
+  // Lỗ M5 vào rãnh nhôm và lỗ M5 vào má, mỗi lỗ có hốc tròn cho đầu vít, đế còn 6 mm phía dầm và 10 mm phía má
+  lo_dam = hole(than.front, at: [20, 0], d: 5.5)
+  lo_ma = hole(than.left, at: [-11.5, 0], d: 5.5)
+  sketch a on xz(-6) { r = circle(d: 11, center: [20, 0]) }
+  hoc_dam = cut(a, depth: 30)
+  sketch b on yz(42) { r = circle(d: 11, center: [11.5, 0]) }
+  hoc_ma = cut(b, depth: 32)
+  // Mặt áp dầm đặt xuống bàn in: không cần giá đỡ, hốc vít vẫn tròn
+  frame print_bed = place(than.front, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,25 @@
+partdown 2
+part "Ke góc dầm ray có gá công tắc" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 6, infill: 100)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+  // Góc trước phải: thân giống ke góc dầm ray, thêm vấu đứng mang công tắc gốc trục ngang. x, y theo robot, z từ sàn
+  sketch v on xy(20) { r = polygon([[164, -105], [134, -105], [134, -100], [155, -85.5], [165, -85.5], [165, -104]]) }
+  than = extrude(v, 20)
+  lo_dam = hole(than.front, at: [145, 30], d: 5.5)
+  sketch a on xz(99) { r = circle(d: 11, center: [145, 30]) }
+  hoc_dam = cut(a, depth: 30)
+  sketch b on yz(155) { r = circle(d: 11, center: [-93.5, 30]) }
+  hoc_ma = cut(b, depth: 34)
+  sketch c on yz(170) { r = circle(d: 5.5, center: [-93.5, 30]) }
+  lo_ma = cut(c, depth: 20)
+  // Vấu dày 3 mm, chân dày dần xuống thân cho cứng; công tắc bắt vào mặt sau vấu bằng hai vít M2
+  sketch t on yz(153.6) { r = polygon([[-105, 40], [-97, 40], [-102, 45], [-102, 66], [-105, 66]]) }
+  vau = extrude(t, 11.4)
+  lo_m2 = hole(vau.front, at: [[159.6, 51.25], [159.6, 60.75]], d: 2.4)
+  // Mặt áp dầm đặt xuống bàn in: không cần giá đỡ, hốc vít vẫn tròn
+  frame print_bed = place(than.front, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

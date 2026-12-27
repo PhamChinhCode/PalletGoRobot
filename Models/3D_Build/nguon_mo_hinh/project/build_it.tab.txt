@@ -27,7 +27,7 @@
   },
   {
    "name": "Nhôm tấm cắt laser theo file",
-   "note": "Chỉ có tấm phẳng, không chấn, không phay: má khoang (5 mm), tấm xe ngang và tấm mũi tay (6 mm), tấm đuôi tay (4 mm), tấm treo GA25 (3 mm). Tải file ở mục Parts",
+   "note": "Chỉ có tấm phẳng, không chấn, không phay: má khoang (5 mm), tấm đuôi tay và hai tấm đệm xe ngang (4 mm), tấm treo GA25 (3 mm). Tải file ở mục Parts",
    "count": 1
   },
   {
@@ -123,8 +123,8 @@
    "count": 6
   },
   {
-   "name": "Vít M5x10 đầu chìm",
-   "note": "Tấm mũi tay",
+   "name": "Vít M5x8 đầu nấm kèm long đen M5 10 x 1 mm",
+   "note": "Tấm mũi tay vào hai nhôm 380 mm",
    "count": 12
   },
   {
@@ -144,7 +144,7 @@
   },
   {
    "name": "Inox 304 dày 2 mm, cắt laser theo file DXF",
-   "note": "Tấm gá bánh, đế trụ, tấm xe nâng, ke đỡ tay, ke đai ốc, gối vít me, gá động cơ ngang, má hông đỡ tay, ke bắt má khoang, pad góc sau, lá moay ơ, vành ép, cữ trôi",
+   "note": "Tấm gá bánh, đế trụ, tấm xe nâng, ke đỡ tay, ke đai ốc, gối vít me, gá động cơ ngang, má hông đỡ tay, tấm xe ngang, tấm mũi tay, ke bắt má khoang, pad góc sau, lá moay ơ, vành ép, cữ trôi",
    "count": 1
   },
   {
@@ -239,8 +239,18 @@
   },
   {
    "name": "Vít M3x20 đầu trụ cho ổ xoay",
-   "note": "Xuyên vành ép inox và ổ xoay vào ren tấm mũi tay",
+   "note": "Xuyên vành ép inox, ổ xoay và tấm mũi tay, đai ốc tự hãm M3 ở mặt dưới",
    "count": 6
+  },
+  {
+   "name": "Đai ốc M3 tự hãm",
+   "note": "Sáu vít ổ xoay ở mặt dưới tấm mũi tay",
+   "count": 6
+  },
+  {
+   "name": "Vít M5x8 đầu nấm và đai ốc M5 thường, cao 4 mm",
+   "note": "Hai ke L vào tấm xe ngang. Đừng dùng đai ốc tự hãm hay vít dài hơn: dưới tấm chỉ còn 2 mm khi xe chạy hết sang phải",
+   "count": 8
   },
   {
    "name": "Vít M5x16 đầu nấm kèm long đen M5 và đai ốc M5 tự hãm",
@@ -399,8 +409,8 @@
   },
   {
    "name": "Vít M2x16 đầu nấm và đai ốc M2",
-   "note": "Bắt công tắc gốc trục quay dưới tấm đế trụ qua miếng đệm in",
-   "count": 2
+   "note": "Bắt công tắc gốc trục quay dưới tấm đế trụ và công tắc gốc trục tay trên tấm xe ngang, đều qua miếng đệm in",
+   "count": 4
   },
   {
    "name": "Mica đúc (cast acrylic) dày 3 mm, cắt laser",
@@ -495,21 +505,41 @@
    ],
    "steps": [
     {
-     "title": "Khoan sáu lỗ cho ren M3",
-     "note": "Mũi khoan 2,5 mm, sáu lỗ trên vòng tròn 57 mm quanh lỗ giữa. Nếu đã cắt laser lỗ nhỏ thì khoan lại cho sạch mép cứng.",
+     "title": "Khoét côn hai lỗ M3 ở mặt dưới",
+     "note": "Hai lỗ của kẹp đai trước, khoét vừa đủ cho đầu vít bằng mặt. Tấm chỉ dày 2 mm, đừng khoét thủng rộng lỗ. Kiểm tra tấm phẳng trong 0,1 mm trước khi lắp ổ xoay.",
      "by": "drill",
      "with": "machine"
-    },
+    }
+   ]
+  },
+  {
+   "parts": [
+    "tam_xe_ngang.part"
+   ],
+   "inputs": [
+    "method = laser"
+   ],
+   "steps": [
     {
-     "title": "Taro ren M3 suốt bề dày",
-     "note": "Nhỏ dầu hoặc cồn, quay tới nửa vòng thì lùi lại để bẻ phoi. Giữ thật thẳng, vì vít còn phải xuyên qua ổ xoay và puly vành.",
+     "title": "Khoét côn 22 lỗ M3 ở mặt trên",
+     "note": "16 lỗ con trượt, 4 lỗ động cơ và 2 lỗ kẹp đai. Khoét vừa đủ cho đầu vít bằng mặt.",
+     "by": "drill",
+     "with": "machine"
+    }
+   ]
+  },
+  {
+   "parts": [
+    "dem_xe_sau.part"
+   ],
+   "inputs": [
+    "method = laser"
+   ],
+   "steps": [
+    {
+     "title": "Khoan 2,5 mm rồi taro hai lỗ M3",
+     "note": "Hai lỗ cạnh lỗ lớn, cho trục con lăn dẫn đai. Taro suốt bề dày 4 mm, giữ thật thẳng.",
      "by": "thread"
-    },
-    {
-     "title": "Khoét côn 14 lỗ ở mặt dưới",
-     "note": "12 lỗ M5 dọc hai nhôm và 2 lỗ M3 của kẹp đai trước. Đầu vít phải chìm hẳn, vì mặt dưới tấm chỉ cách tấm xe ngang 2 mm.",
-     "by": "drill",
-     "with": "machine"
     }
    ]
   },
@@ -1631,11 +1661,16 @@
   },
   {
    "title": "Lắp tấm xe ngang",
-   "note": "Bắt động cơ kéo tay (thân 34 mm, lấy lại từ trục đẩy cũ) dưới tấm, đặt puly 20 răng.\nHai trục nhỏ M3 mang ống đệm 7,8 mm và hai vòng bi 3x10x4 chồng nhau, làm con lăn dẫn đai.\nBắt ụ chặn, dán đệm cao su 1 mm hai mặt; bắt công tắc gốc và kẹp đai ngang.\nKẹp đai giữ nhánh trên của đai 760 mm; để hờ, chỉnh cho tấm vuông rồi mới siết.\nĐặt tấm lên bốn con trượt, 16 vít M3x8 đầu chìm. Đầu vít không được nhô vì tay lướt ngay phía trên.",
+   "note": "Tấm xe là inox 2 mm, kê trên hai tấm đệm nhôm 4 mm. Đặt đệm sau vào mặt dưới tấm rồi bắt động cơ kéo tay (thân 34 mm, lấy lại từ trục đẩy cũ) xuyên qua cả hai, đặt puly 20 răng.\nHai trục nhỏ M3 vặn vào ren của đệm sau, mang ống đệm 7,8 mm và hai vòng bi 3x10x4 chồng nhau, làm con lăn dẫn đai.\nBắt ụ chặn bằng hai vít M4x8 từ dưới lên, dán đệm cao su 1 mm hai mặt. Bắt công tắc gốc bằng hai vít M2x16, kê miếng đệm in 4 mm ở dưới. Bắt kẹp đai ngang bằng hai vít M3x8 đầu chìm.\nKẹp đai giữ nhánh trên của đai 760 mm; để hờ, chỉnh cho tấm vuông rồi mới siết.\nĐặt đệm trước lên hai con trượt trước, đặt tấm lên bốn con trượt, 16 vít M3x8 đầu chìm xuyên cả tấm và đệm. Đầu vít không được nhô vì tay lướt ngay phía trên.",
    "moves": [
     {
-     "add": "ngang.dc_tay",
+     "add": "ngang.dem_sau",
      "on": "ngang.tam",
+     "from": "-z"
+    },
+    {
+     "add": "ngang.dc_tay",
+     "on": "ngang.dem_sau",
      "from": "-z",
      "by": "screw"
     },
@@ -1668,10 +1703,20 @@
      "by": "screw"
     },
     {
-     "add": "ngang.cong_tac",
+     "add": "ngang.dem_cong_tac",
      "on": "ngang.tam",
+     "from": "+z"
+    },
+    {
+     "add": "ngang.cong_tac",
+     "on": "ngang.dem_cong_tac",
      "from": "+z",
      "by": "screw"
+    },
+    {
+     "add": "ngang.dem_truoc",
+     "on": "ngang.con_truot[0]",
+     "from": "+z"
     },
     {
      "add": "ngang.tam",
@@ -1683,7 +1728,7 @@
   },
   {
    "title": "Ráp tay chữ L",
-   "note": "Đặt hai nhôm 380 mm song song, tim cách nhau 92 mm. Bắt tấm mũi 6 mm vào mặt dưới bằng 12 vít M5x10 đầu chìm và đai ốc T.\nBắt hai ray MGN9 dài 375 vào hai mặt ngoài bằng vít M3x8 và đai ốc T M3. Hai ray phải song song trong 0,05 mm: đo bằng thước cặp ở ba chỗ.\nLùa hai con trượt MGN9H vào mỗi ray từ phía đuôi, rồi mới bắt tấm nối đuôi (hai vít M5x12 vào lỗ taro) để chặn chúng.",
+   "note": "Đặt hai nhôm 380 mm song song, tim cách nhau 92 mm. Bắt tấm mũi inox 2 mm vào mặt dưới bằng 12 vít M5x8 đầu nấm có long đen 10 x 1 mm và đai ốc T. Kẹp đai trước bắt bằng hai vít M3x8 đầu chìm từ dưới lên.\nBắt hai ray MGN9 dài 375 vào hai mặt ngoài bằng vít M3x8 và đai ốc T M3. Hai ray phải song song trong 0,05 mm: đo bằng thước cặp ở ba chỗ.\nLùa hai con trượt MGN9H vào mỗi ray từ phía đuôi, rồi mới bắt tấm nối đuôi (hai vít M5x12 vào lỗ taro) để chặn chúng.",
    "moves": [
     {
      "add": "tay.nhom",
@@ -1742,7 +1787,7 @@
   },
   {
    "title": "Lắp ổ xoay và puly vành lên mũi tay",
-   "note": "Đo ổ con lăn chéo RU42 trước: vành ngoài phải là sáu lỗ trơn 3,4 mm trên vòng 57 mm, vành trong sáu lỗ ren M3 trên vòng 28 mm.\nĐặt ổ giữa hai nhôm, hốc đầu vít quay xuống, sáu lỗ vành ngoài trùng sáu lỗ ren M3 của tấm mũi. Chưa bắt vít vành ngoài.\nXếp moay ơ lên vành trong, từ dưới lên: lá trơn lỗ 3,4; lá có vấu, vấu hướng sang phải; lá lục giác; bỏ bốn đai ốc M4 thường vào bốn hốc; đậy lá trơn lỗ 3,4. Siết sáu vít M3x14 đầu trụ. Đặt tiếp năm lá 2 mm và hai lá 1,5 mm có lỗ 6,4: chúng nằm lỏng tới khi đặt trụ.\nĐặt cữ trôi chữ C quanh moay ơ, miệng quay về phía vấu, chấm ít mỡ. Cữ này nằm lỏng, không bắt vít.\nTrên bàn: ép sáu ren đồng M3 vào mặt dưới puly vành in 3D, bắt vành ép inox vào bằng sáu vít M3x8 đầu chìm, đầu vít không được nhô lên.\nChụp cả cụm lên ổ, vấu trong hốc cũng hướng sang phải. Sáu vít M3x20 đầu trụ thả qua lỗ 6 mm của puly, đầu vít tì lên vành inox, xuyên vành ngoài rồi vào ren của tấm mũi. Bôi keo khóa ren loại vừa, siết đều theo hình sao. Đầu dưới vít không được lòi khỏi mặt dưới tấm.\nQuay moay ơ bằng tay: từ vị trí vấu sang phải, mỗi chiều phải đi quá nửa vòng một chút, khoảng 183 độ, rồi mới chạm cữ.",
+   "note": "Đo ổ con lăn chéo RU42 trước: vành ngoài phải là sáu lỗ trơn 3,4 mm trên vòng 57 mm, vành trong sáu lỗ ren M3 trên vòng 28 mm.\nĐặt ổ giữa hai nhôm, hốc đầu vít quay xuống, sáu lỗ vành ngoài trùng sáu lỗ 3,4 mm của tấm mũi. Chưa bắt vít vành ngoài.\nXếp moay ơ lên vành trong, từ dưới lên: lá trơn lỗ 3,4; lá có vấu, vấu hướng sang phải; lá lục giác; bỏ bốn đai ốc M4 thường vào bốn hốc; đậy lá trơn lỗ 3,4. Siết sáu vít M3x14 đầu trụ. Đặt tiếp năm lá 2 mm và hai lá 1,5 mm có lỗ 6,4: chúng nằm lỏng tới khi đặt trụ.\nĐặt cữ trôi chữ C quanh moay ơ, miệng quay về phía vấu, chấm ít mỡ. Cữ này nằm lỏng, không bắt vít.\nTrên bàn: ép sáu ren đồng M3 vào mặt dưới puly vành in 3D, bắt vành ép inox vào bằng sáu vít M3x8 đầu chìm, đầu vít không được nhô lên.\nChụp cả cụm lên ổ, vấu trong hốc cũng hướng sang phải. Sáu vít M3x20 đầu trụ thả qua lỗ 6 mm của puly, đầu vít tì lên vành inox, xuyên vành ngoài rồi qua tấm mũi vào sáu đai ốc M3 tự hãm ở mặt dưới. Siết đều theo hình sao. Đai ốc và vít không được thò quá 4 mm dưới tấm.\nQuay moay ơ bằng tay: từ vị trí vấu sang phải, mỗi chiều phải đi quá nửa vòng một chút, khoảng 183 độ, rồi mới chạm cữ.",
    "moves": [
     {
      "add": "tay.o_xoay",
@@ -1801,7 +1846,7 @@
   },
   {
    "title": "Đặt tay lên xe ngang",
-   "note": "Bắt mỗi ke L vào hai con trượt MGN9H bằng tám vít M3x5 đầu nấm (không dài hơn, kẻo chạm đáy lỗ), rồi hạ cả tay xuống tấm xe ngang, tám vít M5x8 vào lỗ taro của tấm.\nĐẩy tay hết hành trình 192 mm trước khi siết: chỗ nào nặng thì nới ke bên đó cho tự lựa rồi siết lại.\nLuồn đai GT2 hở: kẹp trước, con lăn, vòng qua puly, con lăn, kẹp sau.\nThử hai đầu: tấm mũi phải chạm ụ khi thụt hết, tấm đuôi chạm ụ khi thò hết.",
+   "note": "Bắt mỗi ke L vào hai con trượt MGN9H bằng tám vít M3x5 đầu nấm (không dài hơn, kẻo chạm đáy lỗ), rồi hạ cả tay xuống tấm xe ngang, tám vít M5x8 với đai ốc M5 thường ở mặt dưới tấm, bôi keo khóa ren loại vừa.\nĐẩy tay hết hành trình 192 mm trước khi siết: chỗ nào nặng thì nới ke bên đó cho tự lựa rồi siết lại.\nLuồn đai GT2 hở: kẹp trước, con lăn, vòng qua puly, con lăn, kẹp sau.\nThử hai đầu: tấm mũi phải chạm ụ khi thụt hết, tấm đuôi chạm ụ khi thò hết.",
    "moves": [
     {
      "add": "ngang.ke_ray",

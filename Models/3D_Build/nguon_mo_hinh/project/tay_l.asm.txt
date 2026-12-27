@@ -15,7 +15,7 @@ assembly "Tay chữ L trượt" {
   frame cho_ray_1 = place(origin: [-56, 144, 77], z: [-1, 0, 0], x: [0, -1, 0])
   joint bat_ray_1 = fixed(cho_ray_1, ray[1].o, same_way: true)
   use mui = part("tam_mui_tay.part")
-  frame cho_mui = place(origin: [0, 0, 61], z: [0, 0, 1], x: [1, 0, 0])
+  frame cho_mui = place(origin: [0, 0, 65], z: [0, 0, 1], x: [1, 0, 0])
   joint bat_mui = fixed(cho_mui, mui.o, same_way: true)
   use duoi = part("tam_duoi_tay.part")
   frame cho_duoi = place(origin: [0, 0, 67], z: [0, 0, 1], x: [1, 0, 0])

@@ -1,0 +1,15 @@
+partdown 2
+part "Đệm công tắc tay" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 4, infill: 100)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+  // Kê công tắc gốc trục tay lên 4 mm cho cần ngang tầm tấm mũi tay 2 mm. x, y theo robot
+  sketch v on xy { r = rect(20, 10, center: [-25, 7.5], corner: 1) }
+  than = extrude(v, 4)
+  lo = hole(than.top, at: [[-29.75, 9.5], [-20.25, 9.5]], d: 2.4)
+  // Mặt đặt xuống bàn in
+  frame print_bed = place(than.bottom, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

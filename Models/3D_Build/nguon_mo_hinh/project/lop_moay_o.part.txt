@@ -6,11 +6,9 @@ part "Lá moay ơ" {
   or made by waterjet
 
   // Moay ơ là chồng lá inox cắt laser siết bằng vít, không hàn nên không cong. Sáu lỗ bắt vành trong ổ xoay, bốn lỗ M4 giữ đế trụ
-  param day: length = 2 in 1..3 "Bề dày"
-  param lo_vit: length = 3.4 in 3..7 "Lỗ vít M3, 6.4 ở các lá trên để chui lọt đầu vít"
   sketch v on xy { c = circle(r: 21.5) - circle(d: 16) }
-  than = extrude(v, day)
-  lo_o_xoay = hole(than.top, at: ring(center: [0, 0], d: 28, count: 6, start: 30 deg), d: lo_vit)
+  than = extrude(v, 2)
+  lo_o_xoay = hole(than.top, at: ring(center: [0, 0], d: 28, count: 6, start: 30 deg), d: 3.4)
   lo_de = hole(than.top, at: [[15.000, 0.000], [7.500, 12.990], [-7.500, 12.990], [-15.000, 0.000]], d: 4.4)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

@@ -148,9 +148,9 @@
    "count": 1
   },
   {
-   "name": "Inox 304 dày 1,5 mm, cắt laser",
-   "note": "Hai lá trên cùng của moay ơ",
-   "count": 1
+   "name": "Ống đệm M4 lỗ suốt, ngoài 7 mm, dài 13 mm",
+   "note": "Kim loại, nằm trong vòng kê moay ơ. Không có loại 13 mm thì chồng ống 8 và ống 5 mm. Bốn bộ phải cao bằng nhau",
+   "count": 4
   },
   {
    "name": "Long đen M5 10 x 1 mm, inox",
@@ -1782,7 +1782,7 @@
   },
   {
    "title": "Lắp ổ xoay và puly vành lên mũi tay",
-   "note": "Đo ổ con lăn chéo RU42 trước: vành ngoài phải là sáu lỗ trơn 3,4 mm trên vòng 57 mm, vành trong sáu lỗ ren M3 trên vòng 28 mm.\nĐặt ổ giữa hai nhôm, hốc đầu vít quay xuống, sáu lỗ vành ngoài trùng sáu lỗ 3,4 mm của tấm mũi. Chưa bắt vít vành ngoài.\nXếp moay ơ lên vành trong, từ dưới lên: lá trơn lỗ 3,4; lá có vấu, vấu hướng sang phải; lá lục giác; bỏ bốn đai ốc M4 thường vào bốn hốc; đậy lá trơn lỗ 3,4. Siết sáu vít M3x14 đầu trụ. Đặt tiếp năm lá 2 mm và hai lá 1,5 mm có lỗ 6,4: chúng nằm lỏng tới khi đặt trụ.\nĐặt cữ trôi chữ C quanh moay ơ, miệng quay về phía vấu, chấm ít mỡ. Cữ này nằm lỏng, không bắt vít.\nTrên bàn: ép sáu ren đồng M3 vào mặt dưới puly vành in 3D, bắt vành ép inox vào bằng sáu vít M3x8 đầu chìm, đầu vít không được nhô lên.\nChụp cả cụm lên ổ, vấu trong hốc cũng hướng sang phải. Sáu vít M3x20 đầu trụ thả qua lỗ 6 mm của puly, đầu vít tì lên vành inox, xuyên vành ngoài rồi qua tấm mũi vào sáu đai ốc M3 tự hãm ở mặt dưới. Siết đều theo hình sao. Đai ốc và vít không được thò quá 4 mm dưới tấm.\nQuay moay ơ bằng tay: từ vị trí vấu sang phải, mỗi chiều phải đi quá nửa vòng một chút, khoảng 183 độ, rồi mới chạm cữ.",
+   "note": "Đo ổ con lăn chéo RU42 trước: vành ngoài phải là sáu lỗ trơn 3,4 mm trên vòng 57 mm, vành trong sáu lỗ ren M3 trên vòng 28 mm.\nĐặt ổ giữa hai nhôm, hốc đầu vít quay xuống, sáu lỗ vành ngoài trùng sáu lỗ 3,4 mm của tấm mũi. Chưa bắt vít vành ngoài.\nXếp moay ơ lên vành trong, từ dưới lên: lá trơn lỗ 3,4; lá có vấu, vấu hướng sang phải; lá lục giác; bỏ bốn đai ốc M4 thường vào bốn hốc; đậy lá trơn lỗ 3,4. Siết sáu vít M3x14 đầu trụ.\nĐặt cữ trôi chữ C quanh moay ơ, miệng quay về phía vấu, chấm ít mỡ. Cữ này nằm lỏng, không bắt vít.\nTrên bàn: ép sáu ren đồng M3 vào mặt dưới puly vành in 3D, bắt vành ép inox vào bằng sáu vít M3x8 đầu chìm, đầu vít không được nhô lên.\nChụp cả cụm lên ổ, vấu trong hốc cũng hướng sang phải. Sáu vít M3x20 đầu trụ thả qua lỗ 6 mm của puly, đầu vít tì lên vành inox, xuyên vành ngoài rồi qua tấm mũi vào sáu đai ốc M3 tự hãm ở mặt dưới. Siết đều theo hình sao. Đai ốc và vít không được thò quá 4 mm dưới tấm.\nQuay moay ơ bằng tay: từ vị trí vấu sang phải, mỗi chiều phải đi quá nửa vòng một chút, khoảng 183 độ, rồi mới chạm cữ.",
    "moves": [
     {
      "add": "tay.o_xoay",
@@ -1808,16 +1808,6 @@
     {
      "add": "tru.lop_4",
      "on": "tru.lop_dai_oc",
-     "from": "+z"
-    },
-    {
-     "add": "tru.lop_tren",
-     "on": "tru.lop_4",
-     "from": "+z"
-    },
-    {
-     "add": "tru.lop_mong",
-     "on": "tru.lop_tren[4]",
      "from": "+z"
     },
     {
@@ -2073,7 +2063,7 @@
   },
   {
    "title": "Đặt trụ lên ổ xoay",
-   "note": "Bắt vấu công tắc gốc (in 3D) lên nhôm trái bằng một vít M3x8 đầu nấm và đai ốc T, gờ dưới lọt vào rãnh nhôm để vấu không xoay. Chưa siết chặt.\nLồng đai kín 260 mm quanh vành răng của puly trên tay. Puly này đứng yên, đai không kẹp vào đâu cả: chỉ ăn răng, nhờ vậy trụ quay được trọn vòng.\nHạ tấm đế cùng trụ xuống moay ơ, cho puly động cơ lọt vào vòng đai, rồi siết bốn vít M4x20 đầu nấm từ trên, xuyên tấm đế và các lá moay ơ xuống bốn đai ốc nằm trong hốc. Siết chéo, bôi keo khóa ren loại vừa.\nKéo động cơ quay ra ngoài khoảng 0,3 mm cho đai căng rồi siết bốn vít. Đai chùng sẽ nhảy răng và mất vị trí.\nQuay càng thẳng ra trước, trượt vấu dọc rãnh tới khi công tắc kêu tách rồi siết. Vít nằm sau mép tấm đế nên vặn được từ trên.\nThử xoay tay từ 0 tới 180 độ về cả hai phía: puly nhỏ và đai phải lướt trên nhôm tay, hở khoảng 1 mm, con lăn phải trèo qua vấu êm từ cả hai phía.",
+   "note": "Bắt vấu công tắc gốc (in 3D) lên nhôm trái bằng một vít M3x8 đầu nấm và đai ốc T, gờ dưới lọt vào rãnh nhôm để vấu không xoay. Chưa siết chặt.\nLồng đai kín 260 mm quanh vành răng của puly trên tay. Puly này đứng yên, đai không kẹp vào đâu cả: chỉ ăn răng, nhờ vậy trụ quay được trọn vòng.\nÚp vòng kê in 3D lên lá inox trên cùng, sáu hốc trùm kín sáu đầu vít M3. Thả bốn ống đệm 13 mm vào bốn lỗ. Ống phải bằng mặt vòng hoặc thấp hơn tối đa 0,1 mm; ống cao hơn thì vòng không đỡ được trụ, giũa bớt ống.\nHạ tấm đế cùng trụ xuống vòng kê, cho puly động cơ lọt vào vòng đai, rồi siết bốn vít M4x20 đầu nấm từ trên, xuyên tấm đế và bốn ống xuống bốn đai ốc nằm trong hốc. Siết chéo, bôi keo khóa ren loại vừa.\nKéo động cơ quay ra ngoài khoảng 0,3 mm cho đai căng rồi siết bốn vít. Đai chùng sẽ nhảy răng và mất vị trí.\nQuay càng thẳng ra trước, trượt vấu dọc rãnh tới khi công tắc kêu tách rồi siết. Vít nằm sau mép tấm đế nên vặn được từ trên.\nThử xoay tay từ 0 tới 180 độ về cả hai phía: puly nhỏ và đai phải lướt trên nhôm tay, hở khoảng 1 mm, con lăn phải trèo qua vấu êm từ cả hai phía.",
    "moves": [
     {
      "add": "tay.vau_goc",
@@ -2084,6 +2074,16 @@
     {
      "add": "tru.dai_quay",
      "on": "tay.mam",
+     "from": "+z"
+    },
+    {
+     "add": "tru.vong_ke",
+     "on": "tru.lop_4",
+     "from": "+z"
+    },
+    {
+     "add": "tru.ong_ke",
+     "on": "tru.lop_4",
      "from": "+z"
     },
     {

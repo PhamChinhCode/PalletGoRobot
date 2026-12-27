@@ -1,0 +1,18 @@
+partdown 2
+part "Vòng kê moay ơ" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 6, infill: 100)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+
+  // Kê đế trụ cao hơn puly vành, thay bảy lá inox. Bốn ống kim loại trong lỗ 7.2 chịu lực siết của vít M4, nhựa chỉ đỡ nửa trước khi trụ ngả
+  sketch v on xy { c = circle(r: 21.5) - circle(d: 16) }
+  than = extrude(v, 13)
+  lo_ong = hole(than.top, at: [[15.000, 0.000], [7.500, 12.990], [-7.500, 12.990], [-15.000, 0.000]], d: 7.2)
+  // Hốc trùm đầu vít M3 của ổ xoay, đầu vít rộng 5.5 cao 3
+  hoc_dau_vit = hole(than.bottom, at: ring(center: [0, 0], d: 28, count: 6, start: 30 deg), d: 6, depth: 3.6)
+  // Mặt đặt xuống bàn in, hốc quay lên
+  frame print_bed = place(than.top, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

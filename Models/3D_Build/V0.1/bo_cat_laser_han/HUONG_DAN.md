@@ -13,12 +13,12 @@ Thay cho các chi tiết trước đây phải phay CNC hoặc chấn. Số đo 
 | Vòng bi F688ZZ | 8 x 16 x 5, vành 18 x 1,1 | đế trụ, gối trên vít me |
 | Ống đồng 8 x 5 | lọt trục thép 5 mm và trục động cơ 5 mm, chạy trong ổ MR128 | trục băng tải |
 | Động cơ NEMA17 | thân tối đa 42,3 mm, trục dài 22 mm, lỗ M3 sâu 3,5 mm | má khoang ngoài, khay mạch, đế trụ |
-| Bề dày inox thật | 2,0 và 1,5 mm | chồng lá moay ơ phải cao 21 mm; lệch quá 0,2 mm thì thêm, bớt lá đệm |
+| Bề dày inox thật | 2,0 mm | bốn lá moay ơ cộng vòng kê in phải cao 21 mm; tấm mỏng hay dày hơn thì in vòng kê và cắt ống đệm cao bù |
 | Lỗ sau khi cắt laser | đúng số trong file | cắt thử một miếng để biết bù vết cắt |
 
 ## 2. Cắt laser
 
-- `inox304_2mm`, `inox304_1.5mm`: inox 304. Má hông đỡ tay là tấm phẳng, cắt xong dùng luôn, không hàn; tấm mỏng nên hai dầm ray phải dài 336 mm.
+- `inox304_2mm`: inox 304. Má hông đỡ tay là tấm phẳng, cắt xong dùng luôn, không hàn; tấm mỏng nên hai dầm ray phải dài 336 mm.
 - `dem_xe_truoc`, `dem_xe_sau` (trong `inox304_2mm`): mỗi loại hai lá chồng nhau thành 4 mm, không hàn. Hai lỗ 2,5 mm ở đệm sau là lỗ mồi ren M3: kẹp chặt hai lá với nhau, khoan lại cho sạch mép rồi taro một lần suốt 4 mm, đánh dấu chiều để lắp lại đúng như vậy.
 - Tấm mũi tay và tấm xe ngang không hàn. Tấm phải phẳng trong 0,1 mm; khoét côn lỗ M3 bằng tay sau khi cắt: tấm xe ngang 22 lỗ ở mặt trên, tấm mũi tay 2 lỗ ở mặt dưới.
 - `mica`: hai tấm hông (3 mm) và hai khay mạch (5 mm). Dùng **mica đúc** (cast acrylic), không dùng loại đùn vì dễ nứt quanh lỗ. Không khoét côn, không bôi keo khóa ren, không lau bằng cồn hay axeton. Đo bề dày tấm thật trước khi cắt khe của cánh khay (khe 5,2 mm).
@@ -42,7 +42,7 @@ Hàn TIG, đính trước, hàn từng đoạn ngắn so le cho đỡ vênh. L�
 | Cữ trôi | 1 | 4 lá chữ C, chỉ hàn đính ở miệng | hai mặt cong |
 | Lá càng | 2 | thép dẹt 15 x 5 mua sẵn: đoạn 120 và 65,5 mm | xem `la_cang.step` |
 
-Moay ơ **không hàn**: xếp lá theo số trong tên file từ dưới lên: 1 lá trơn, lá vấu, lá lục giác, 1 lá trơn, 5 lá trên, 2 lá mỏng 1,5 mm.
+Moay ơ **không hàn**: xếp lá theo số trong tên file từ dưới lên: 1 lá trơn, lá vấu, lá lục giác, 1 lá trơn. Trên cùng là vòng kê in 3D (`vong_ke_moay_o`) với bốn ống đệm kim loại M4, ngoài 7 mm, dài 13 mm; ống không được cao hơn vòng.
 
 ## 4. In (`in_petg_cf`)
 

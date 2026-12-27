@@ -1,0 +1,13 @@
+partdown 2
+part "Lá moay ơ giữ đai ốc" {
+  material "304 stainless"
+  color "#c4c8cc"
+  made by laser
+  or made by waterjet
+
+  // Bốn lỗ lục giác giữ đai ốc M4 nằm chìm trong chồng lá
+  sketch v on xy { r = circle(r: 21.5) - circle(d: 16) - polygon([[19.157, 0.000], [17.078, 3.600], [12.922, 3.600], [10.843, 0.000], [12.922, -3.600], [17.078, -3.600]]) - polygon([[9.579, 16.590], [5.422, 16.590], [3.343, 12.990], [5.421, 9.390], [9.578, 9.390], [11.657, 12.990]]) - polygon([[-9.579, 16.590], [-11.657, 12.990], [-9.578, 9.390], [-5.421, 9.390], [-3.343, 12.990], [-5.422, 16.590]]) - polygon([[-19.157, 0.000], [-17.078, -3.600], [-12.922, -3.600], [-10.843, -0.000], [-12.922, 3.600], [-17.078, 3.600]]) }
+  than = extrude(v, 2)
+  lo_o_xoay = hole(than.top, at: ring(center: [0, 0], d: 28, count: 6, start: 30 deg), d: 3.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

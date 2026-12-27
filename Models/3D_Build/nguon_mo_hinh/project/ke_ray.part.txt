@@ -1,16 +1,26 @@
 partdown 2
 part "Ke L đỡ con trượt tay" {
-  material "6061-T6"
+  material "304 stainless"
   color "#c4c8cc"
-  made by machine
+  made by weld
 
-  // Nhôm góc 30x30x5, hạ còn 22 x 28. x, y theo robot (bên phải), z = 0 là mặt trên tấm xe ngang
-  sketch v on xz(130) { r = polygon([[66, 0], [88, 0], [88, 5], [71, 5], [71, 28], [66, 28]]) }
-  than = extrude(v, 173, down: true)
-  lo_truot = hole(than.right.near([71, 0, 20]), at: [[-126, 10.5], [-110, 10.5], [-126, 25.5], [-110, 25.5], [14, 10.5], [30, 10.5], [14, 25.5], [30, 25.5]], d: 3.4)
-  lo_de = hole(than.top.near([80, 0, 5]), at: [[80, -123], [80, -72], [80, -16], [80, 32]], d: 5.4)
-  // Khuyết cho công tắc gốc trục ngang
-  sketch n on xy { r = rect(20, 14, center: [84, -99], corner: 2) }
-  khuyet = cut(n, depth: 12, both: true)
+  // Đế, vách và năm gân inox 2 mm hàn lại. x, y theo robot (bên phải), z = 0 là mặt trên tấm xe ngang. Mặt trong vách bắt con trượt nên phải phẳng
+  sketch d on xy { r = rect(22, 173, center: [77, -43.5]) - rect(20, 14, center: [84, -99], corner: 2) }
+  de = extrude(d, 2)
+  sketch v on yz(66) { r = rect(173, 26, center: [-43.5, 15]) }
+  vach = extrude(v, 2)
+  sketch g1 on xz(115) { r = polygon([[68, 2], [87, 2], [87, 5], [71, 27], [68, 27]]) }
+  gan_1 = extrude(g1, 2)
+  sketch g2 on xz(85) { r = polygon([[68, 2], [87, 2], [87, 5], [71, 27], [68, 27]]) }
+  gan_2 = extrude(g2, 2)
+  sketch g3 on xz(44) { r = polygon([[68, 2], [87, 2], [87, 5], [71, 27], [68, 27]]) }
+  gan_3 = extrude(g3, 2)
+  sketch g4 on xz(-9) { r = polygon([[68, 2], [87, 2], [87, 5], [71, 27], [68, 27]]) }
+  gan_4 = extrude(g4, 2)
+  // Gân sau thấp để gá dây ở đuôi tay lướt qua khi tay thò hết
+  sketch g5 on xz(-23) { r = polygon([[68, 2], [87, 2], [87, 4], [72, 10], [68, 10]]) }
+  gan_5 = extrude(g5, 2)
+  lo_truot = hole(vach.right, at: [[-126, 10.5], [-110, 10.5], [-126, 25.5], [-110, 25.5], [14, 10.5], [30, 10.5], [14, 25.5], [30, 25.5]], d: 3.4)
+  lo_de = hole(de.top, at: [[80, -123], [80, -72], [80, -16], [80, 32]], d: 5.4)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

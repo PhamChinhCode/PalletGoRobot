@@ -1,20 +1,26 @@
 partdown 2
 part "Puly vành cố định" {
-  material "6061-T6"
-  color "#c4c8cc"
-  made by machine
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 6, infill: 100)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
 
-  // Đứng yên trên vành ngoài ổ xoay, đai kín ôm quanh; động cơ trên đế trụ chạy vòng quanh vành này
-  sketch g on xy { c = circle(r: 35) - circle(r: 22.5) }
-  go = extrude(g, 10)
+  // Đứng yên trên vành ép của ổ xoay, đai kín ôm quanh; động cơ trên đế trụ chạy vòng quanh vành này
+  sketch g on xy(2) { c = circle(r: 35) - circle(r: 22.5) }
+  go = extrude(g, 8)
   // 107 răng GT2: đai chạy trọn vòng nên không kẹp đai vào vành được nữa. rough: rãnh răng vẽ thẳng cạnh, bề rộng 1,14 mm
   sketch v on xy(10) { c = circle(r: 33.805) - circle(r: 22.5) - spin(slot(from: [33.61, 0], to: [35.5, 0], width: 1.14), count: 107) }
   than = extrude(v, 6)
   // Hốc mặt dưới chạy trọn vòng cho vấu của moay ơ và cữ trôi. Vấu cố định ở nửa trên hốc chỉ chặn cữ trôi, vấu moay ơ chui qua dưới nó
-  sketch h on xy { c = circle(r: 25.8) - rect(5, 8, center: [24.5, 0]) + repeat(circle(d: 2.4), at: [[25.9, 4.9], [25.9, -4.9]]) }
+  sketch h on xy { c = circle(r: 25.8) - rect(5, 8, center: [24.5, 0]) }
   hoc = cut(h, depth: 20.8, both: true)
   sketch t on xy { c = circle(r: 25.8) }
   hoc_duoi = cut(t, depth: 10.4, both: true)
-  lo_o_xoay = hole(than.top, at: ring(center: [0, 0], d: 57, count: 6), d: 3.4, counterbore_d: 6.2, counterbore_depth: 9)
+  // Lỗ suốt cho đầu vít ổ xoay và tua vít, sáu lỗ mặt dưới ép ren đồng M3
+  lo_o_xoay = hole(than.top, at: ring(center: [0, 0], d: 57, count: 6), d: 6)
+  lo_ren = hole(go.bottom, at: ring(center: [0, 0], d: 60.4, count: 6, start: 30 deg), d: 4, depth: 7)
+  // Mặt đặt xuống bàn in
+  frame print_bed = place(than.top, at: [0, 0])
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

@@ -1,0 +1,12 @@
+partdown 2
+part "Vòng bi có vành" {
+  material "1018 steel"
+  color "#b4bac0"
+  bought
+  designation "Vòng bi có vành F688ZZ, 8x16x5, vành 18x1,1"
+  sketch v on xy { c = circle(d: 16) - circle(d: 8) }
+  than = extrude(v, 5)
+  sketch b on xy(3.9) { c = circle(d: 18) - circle(d: 15) }
+  vanh = extrude(b, 1.1)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

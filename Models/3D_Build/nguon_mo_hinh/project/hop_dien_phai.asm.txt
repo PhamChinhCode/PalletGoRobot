@@ -2,10 +2,16 @@ partdown 2
 assembly "Khay phải: pin động lực, nguồn, bo F4, MiniPID" {
   frame goc = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 
-  // Khay nhôm bắt vào hai cột bằng sáu vít M5, tấm hông là nắp
+  // Tấm khay phẳng và hai cánh in 3D, bắt vào hai cột bằng sáu vít M5, tấm hông là nắp
   use de = part("khay_mach_phai.part")
   frame cho_de = place(origin: [122, 115, 0], z: [1, 0, 0], x: [0, 1, 0])
   joint bat_de = fixed(cho_de, de.o, same_way: true)
+  use canh_truoc = part("canh_khay_truoc.part")
+  frame cho_canh_truoc = place(origin: [122, -20, 0], z: [1, 0, 0], x: [0, 1, 0])
+  joint bat_canh_truoc = fixed(cho_canh_truoc, canh_truoc.o, same_way: true)
+  use canh_sau = part("canh_khay_sau.part", d_nut: 19.2)
+  frame cho_canh_sau = place(origin: [122, 250, 0], z: [1, 0, 0], x: [0, 1, 0])
+  joint bat_canh_sau = fixed(cho_canh_sau, canh_sau.o, same_way: true)
   use mach_nguon = part("mach_108x83.part")
   frame cho_mach_nguon = place(origin: [124, 141, 160], z: [1, 0, 0], x: [0, 1, 0])
   joint bat_mach_nguon = fixed(cho_mach_nguon, mach_nguon.o, same_way: true)

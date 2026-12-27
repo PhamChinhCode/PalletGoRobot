@@ -2,10 +2,16 @@ partdown 2
 assembly "Khay trái: pin Jetson, Jetson, driver bước" {
   frame goc = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 
-  // Khay nhôm bắt vào hai cột bằng sáu vít M5, tấm hông là nắp
+  // Tấm khay phẳng và hai cánh in 3D, bắt vào hai cột bằng sáu vít M5, tấm hông là nắp
   use de = part("khay_mach_trai.part")
   frame cho_de = place(origin: [-122, 115, 0], z: [-1, 0, 0], x: [0, -1, 0])
   joint bat_de = fixed(cho_de, de.o, same_way: true)
+  use canh_truoc = part("canh_khay_truoc_trai.part")
+  frame cho_canh_truoc = place(origin: [-122, -20, 0], z: [-1, 0, 0], x: [0, -1, 0])
+  joint bat_canh_truoc = fixed(cho_canh_truoc, canh_truoc.o, same_way: true)
+  use canh_sau = part("canh_khay_sau.part", d_nut: 20.2, mirror: yz)
+  frame cho_canh_sau = place(origin: [-122, 250, 0], z: [-1, 0, 0], x: [0, 1, 0])
+  joint bat_canh_sau = fixed(cho_canh_sau, canh_sau.o, same_way: true)
   use jetson = part("jetson_orin_nano.part")
   frame cho_jetson = place(origin: [-124, 34.5, 175.5], z: [-1, 0, 0], x: [0, -1, 0])
   joint bat_jetson = fixed(cho_jetson, jetson.o, same_way: true)

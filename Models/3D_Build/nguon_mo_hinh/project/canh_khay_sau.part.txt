@@ -1,0 +1,28 @@
+partdown 2
+part "Cánh khay, phía đuôi" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 5, infill: 100)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+
+  // Mặt x = 0 áp vào cột, y là cao độ tính từ sàn, z = 2 đặt trên tấm khay. Chừa khe cho ke tầng 2
+  param d_nut: length = 19.2 in 10..30 "Lỗ nút"
+  sketch v on yz(-4) { r = polygon([[129, 2], [226.5, 2], [226.5, 14], [269, 14], [269, 2], [311, 2], [311, 67], [118, 67], [118, 45], [129, 45]]) }
+  than = extrude(v, 4)
+  sketch f1 on xz(-129.5) { r = polygon([[0, 2], [-8, 2], [-8, 11], [-4, 17], [0, 17]]) }
+  chan_1 = extrude(f1, 96.5, down: true)
+  sketch f2 on xz(-269.5) { r = polygon([[0, 2], [-8, 2], [-8, 11], [-4, 17], [0, 17]]) }
+  chan_2 = extrude(f2, 41.0, down: true)
+  lo_cot = hole(than.right, at: [[140, 58], [210, 58], [290, 58]], d: 5.4)
+  // Khoét mặt trong quanh nút cho thành còn 2 mm, vừa tầm ốc hãm của nút
+  sketch kn on yz(-6) { c = circle(d: 26, center: [215, 24]) }
+  khoet_nut = cut(kn, depth: 8, both: true)
+  sketch ln on yz(-1) { c = circle(d: d_nut, center: [215, 24]) }
+  lo_nut = cut(ln, depth: 4, both: true)
+  // Lỗ ép ren đồng M3
+  lo_ren = hole(chan_1.bottom, at: [[-4, -135], [-4, -178], [-4, -220], [-4, -276], [-4, -304]], d: 4, depth: 7)
+  // Nằm trên mặt áp cột để lớp in chạy dọc theo cánh
+  frame print_bed = place(than.right, at: [0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

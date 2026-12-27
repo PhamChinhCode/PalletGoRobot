@@ -72,7 +72,7 @@ assembly "Một tầng khoang hai làn băng tải" {
   frame cho_puly_7 = place(origin: [-98, 230, -7], z: [1, 0, 0], x: [0, 1, 0])
   joint bat_puly_7 = fixed(cho_puly_7, puly[7].o, same_way: true)
 
-  // Động cơ GA25-370 cũ nằm đồng trục với trục sau, nối thẳng qua khớp thép 8 mm chạy trong ổ MR128 của má ngoài
+  // Động cơ GA25-370 cũ nằm đồng trục với trục sau, nối thẳng qua ống đồng 8 mm chạy trong ổ MR128 của má ngoài
   use dc = part("dong_co_ga25.part", copies: 2)
   frame cho_dc_0 = place(origin: [119, 230, -7], z: [-1, 0, 0], x: [0, 1, 0])
   joint bat_dc_0 = fixed(cho_dc_0, dc[0].o, same_way: true)
@@ -83,6 +83,11 @@ assembly "Một tầng khoang hai làn băng tải" {
   joint bat_khop_0 = fixed(cho_khop_0, khop[0].o, same_way: true)
   frame cho_khop_1 = place(origin: [-98.3, 230, -7], z: [-1, 0, 0], x: [0, 1, 0])
   joint bat_khop_1 = fixed(cho_khop_1, khop[1].o, same_way: true)
+  use lot_truc = part("ong_dem.part", d_trong: 4, d_ngoai: 5, dai: 8, copies: 2)
+  frame cho_lot_truc_0 = place(origin: [104.7, 230, -7], z: [1, 0, 0], x: [0, 1, 0])
+  joint bat_lot_truc_0 = fixed(cho_lot_truc_0, lot_truc[0].o, same_way: true)
+  frame cho_lot_truc_1 = place(origin: [-104.7, 230, -7], z: [-1, 0, 0], x: [0, 1, 0])
+  joint bat_lot_truc_1 = fixed(cho_lot_truc_1, lot_truc[1].o, same_way: true)
   use ga_dc = part("ga_ga25.part")
   frame cho_ga_dc = place(origin: [116, 230, -7], z: [1, 0, 0], x: [0, 1, 0])
   joint bat_ga_dc = fixed(cho_ga_dc, ga_dc.o, same_way: true)

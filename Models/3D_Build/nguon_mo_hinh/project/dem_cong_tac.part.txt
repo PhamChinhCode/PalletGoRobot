@@ -1,0 +1,15 @@
+partdown 2
+part "Đệm công tắc quay" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#585b60"
+  made by print(walls: 4, infill: 100)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+
+  // Kê công tắc gốc trục quay xuống 4 mm dưới tấm đế. Gốc ở trục quay, z = 0 là mặt trên công tắc
+  sketch v on xy { r = slot(from: [-39.58, 37.46], to: [-33.48, 44.73], width: 6) - circle(d: 2.4, center: [-39.58, 37.46]) - circle(d: 2.4, center: [-33.48, 44.73]) }
+  than = extrude(v, 4)
+  // Mặt đặt xuống bàn in
+  frame print_bed = place(than.bottom, at: [-36, 41])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

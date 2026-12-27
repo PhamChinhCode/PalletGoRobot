@@ -1,25 +1,40 @@
 partdown 2
-part "Tấm đế trụ" {
-  material "6061-T6"
+part "Đế trụ hàn" {
+  material "304 stainless"
   color "#c4c8cc"
-  made by machine
+  made by weld
 
-  param day: length = 6 in 5..10 "Bề dày"
-  // Gốc ở trục quay. Mang trụ, vít me, động cơ nâng (phải) và động cơ quay (trái). Hai bên cân nhau, góc sau bo theo vòng quay bán kính 86.
+  // Gốc ở trục quay. Tấm inox 2 mm nằm trên moay ơ (z = 4 tới 6), trên đó hàn hộp hở ôm ba mặt trụ nhôm và hai gân. Mang trụ, vít me, động cơ nâng (phải) và động cơ quay (trái)
   // Khuyết trước cho đầu dưới ray trụ và con trượt, cửa giữa để luồn dây
   let vien = [[-38.5, -40.5], [-16, -40.5], [-16, -36], [16, -36], [16, -40.5], [38.5, -40.5], [77, 5], [77, 49], [-77, 49], [-77, 5]]
-  sketch v on xy { r = round(polygon(vien) & circle(r: 86), 2) - rect(44, 14, center: [0, 33.5], corner: 5) }
-  tam = extrude(v, day)
+  sketch v on xy(4) { r = round(polygon(vien) & circle(r: 86), 2) - rect(44, 14, center: [0, 33.5], corner: 5) }
+  tam = extrude(v, 2)
+  // Hai vòng 2 mm hàn dưới tấm làm ổ cho vòng bi có vành F688; vành nằm lọt trong bề dày tấm
+  sketch b on xy { r = circle(d: 24, center: [26, -28]) - circle(d: 16.1, center: [26, -28]) }
+  o_bi = extrude(b, 4)
+  // Hộp hở ôm trụ. Bên phải chỉ cao 10 mm để chừa đai nâng, puly vít me và ke đai ốc ở vị trí thấp nhất
+  sketch s on xy(6) { r = rect(29, 2, center: [-0.5, -14.95]) }
+  vach_sau = extrude(s, 90)
+  sketch t on xy(6) { r = rect(2, 20.05, center: [-11.05, -25.975]) }
+  vach_trai = extrude(t, 50)
+  sketch p on xy(6) { r = rect(2, 20.05, center: [11.05, -25.975]) }
+  vach_phai = extrude(p, 10)
+  // Hai gân đứng ngay trên moay ơ, ở giữa chừa chỗ cho đầu vít M5
+  sketch g on yz(6.6) { r = polygon([[-13.95, 6], [8.5, 6], [8.5, 16], [-10.95, 78], [-13.95, 78]]) }
+  gan_phai = extrude(g, 2)
+  sketch h on yz(-8.6) { r = polygon([[-13.95, 6], [8.5, 6], [8.5, 16], [-10.95, 78], [-13.95, 78]]) }
+  gan_trai = extrude(h, 2)
   lo_moay_o = hole(tam.top, at: [[15.000, 0.000], [7.500, 12.990], [-7.500, 12.990], [-15.000, 0.000]], d: 4.4)
-  lo_tru = hole(tam.bottom, at: [0, 26], d: 5.4, countersink_d: 10.5)
-  lo_ke = hole(tam.bottom, at: [[-20, 26], [0, 6]], d: 4.4, countersink_d: 8.6)
-  lo_bi = hole(tam.top, at: [26, -28], d: 10, counterbore_d: 16, counterbore_depth: 5)
+  lo_vanh_bi = hole(tam.top, at: [26, -28], d: 18.3, depth: 2)
+  lo_tru = hole(tam.bottom, at: [0, 26], d: 5.4)
+  lo_ranh_sau = hole(vach_sau.back, at: [[0, 30], [0, 56], [0, 86]], d: 5.4)
+  lo_ranh_trai = hole(vach_trai.left, at: [[26, 30], [26, 48]], d: 5.4)
   // Hai động cơ treo ngược trên cột đồng, lỗ dài để căng đai. Mỗi động cơ ba cột: góc thứ tư chừa cho đai (phải) và cho công tắc gốc (trái)
   lo_truc = hole(tam.top, at: [[53.50, 25.34], [-56.10, 20.42]], d: 12)
-  sketch l on xy { r = repeat(slot(from: [-0.90, -1.75], to: [0.90, 1.75], width: 3.4), at: [[69.00, 9.84], [38.00, 40.84], [69.00, 40.84]]) + repeat(slot(from: [1.79, -0.65], to: [-1.79, 0.65], width: 3.4), at: [[-71.60, 4.92], [-40.60, 4.92], [-71.60, 35.92]]) }
-  lo_cot = cut(l)
-  // Công tắc gốc trục quay nằm úp dưới tấm
-  lo_goc = hole(tam.bottom, at: [[-39.58, -37.46], [-33.48, -44.73]], thread: "M2")
-  lo_cong_tac = hole(tam.top, at: [-23.5, -10], thread: "M3")
+  sketch l on xy(5) { r = repeat(slot(from: [-0.90, -1.75], to: [0.90, 1.75], width: 3.4), at: [[69.00, 9.84], [38.00, 40.84], [69.00, 40.84]]) + repeat(slot(from: [1.79, -0.65], to: [-1.79, 0.65], width: 3.4), at: [[-71.60, 4.92], [-40.60, 4.92], [-71.60, 35.92]]) }
+  lo_cot = cut(l, depth: 6, both: true)
+  // Công tắc gốc trục quay treo dưới tấm qua miếng đệm in 4 mm
+  lo_goc = hole(tam.bottom, at: [[-39.58, -37.46], [-33.48, -44.73]], d: 2.4)
+  lo_cong_tac = hole(tam.top, at: [-23.5, -10], d: 3.4)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

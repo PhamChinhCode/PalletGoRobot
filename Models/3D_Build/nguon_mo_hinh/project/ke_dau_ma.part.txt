@@ -1,15 +1,15 @@
 partdown 2
 part "Pad chữ L đầu má khoang" {
-  material "5052-H32" (density: 0.00268 g/mm3, modulus: 70000 MPa, yield: 193 MPa)
+  material "304 stainless"
   color "#c4c8cc"
-  made by laser then bend
+  made by weld
 
   // Gốc ở mặt má, y = 0 trúng tâm rãnh trên của thanh ngang, z = 0 là mặt đai. Đế nằm trên thanh ngang, cánh áp mặt má
   // Lỗ M4 lệch 3 mm vào phía trong khoang để cách xa góc vát ở đầu má
-  sketch a on xz(-9) { r = polygon([[0, -2], [20, -2], [20, 1], [3, 1], [3, 1.2], [0, 1.2]]) }
-  de = extrude(a, 18)
+  sketch a on xy(-2) { r = rect(20, 18, center: [10, 0]) }
+  de = extrude(a, 2)
   sketch b on yz { r = polygon([[-6, -2], [9, -2], [9, 13], [2, 13], [-6, 5]], corner: 1) }
-  canh = extrude(b, 3)
+  canh = extrude(b, 2)
   lo_thanh = hole(de.top, at: [14, 0], d: 5.4)
   lo_ma = hole(canh.right, at: [3, 6.5], d: 4.5)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])

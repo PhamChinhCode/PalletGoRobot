@@ -1,0 +1,14 @@
+partdown 2
+part "Vành ép ổ xoay" {
+  material "304 stainless"
+  color "#c4c8cc"
+  made by laser then drill
+  or made by waterjet then drill
+
+  // Sáu vít M3 của ổ xoay siết trên vành thép này, không siết qua nhựa. Sáu lỗ côn còn lại bắt ngược lên puly vành in 3D
+  sketch v on xy { c = circle(r: 35) - circle(r: 25.8) }
+  than = extrude(v, 2)
+  lo_o_xoay = hole(than.top, at: ring(center: [0, 0], d: 57, count: 6), d: 3.4)
+  lo_puly = hole(than.bottom, at: ring(center: [0, 0], d: 60.4, count: 6, start: 30 deg), d: 3.4, countersink_d: 6.4)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

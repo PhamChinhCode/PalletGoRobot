@@ -8,10 +8,10 @@ part "Cữ chặn pallet" {
   // Mặt trước chạm hông pallet khi càng vào hết, cách trục quay 85 mm. Nằm trên lá càng 30 mm nên lọt qua răng gờ chặn
   sketch m on xz(80) { r = rect(80, 20, center: [0, 40], corner: 2) }
   mat = extrude(m, 5)
-  sketch c on xz(55) { r = rect(12, 20, center: [0, 40]) + rect(11, 20, center: [-33.5, 40]) + rect(11, 20, center: [33.5, 40]) }
-  chan = extrude(c, 25)
+  sketch c on xz(51) { r = rect(12, 20, center: [0, 40]) + rect(9.5, 20, center: [-32.75, 40]) + rect(9.5, 20, center: [32.75, 40]) }
+  chan = extrude(c, 29)
   // Lỗ ép ren đồng M4
-  sketch l on xz(55) { r = repeat(circle(d: 5.6), at: [[0, 40], [-33.5, 40], [33.5, 40]]) }
+  sketch l on xz(51) { r = repeat(circle(d: 5.6), at: [[0, 40], [-33.5, 40], [33.5, 40]]) }
   lo = cut(l, depth: 18, both: true)
   // Mặt đặt xuống bàn in
   frame print_bed = place(mat.front, at: [0, 0])

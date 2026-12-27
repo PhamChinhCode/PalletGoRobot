@@ -1,17 +1,20 @@
 partdown 2
 part "Tấm xe nâng" {
-  material "6061-T6"
+  material "304 stainless"
   color "#c4c8cc"
-  made by machine
+  made by weld
 
-  param day: length = 6 in 5..8 "Bề dày"
-  // Lá càng thép bắt thẳng vào tấm này; tấm bắt thẳng lên con trượt MGN12H của trụ
+  // Tấm inox 2 mm bắt thẳng lên con trượt MGN12H của trụ; hai gân mặt trước giữ cho tấm không võng quanh cửa giữa. Mặt sau phải phẳng vì lướt sát tấm mũi tay
   sketch v on xz(49) { r = rect(80, 106, center: [0, 81], corner: 4) - rect(44, 18, center: [0, 80], corner: 4) }
-  tam = extrude(v, day)
-  lo_truot = hole(tam.front, at: grid(center: [0, 111], count: [2, 2], step: [20, 20]), d: 3.4, countersink_d: 6.5)
-  lo_cang = hole(tam.back, at: [[-19.5, 45], [-19.5, 61], [19.5, 45], [19.5, 61]], d: 4.4, countersink_d: 8.6)
-  lo_ke = hole(tam.front, at: [[33, 114], [33, 128], [-33.2, 114], [-33.2, 125]], d: 3.4, countersink_d: 6.5)
-  lo_chan = hole(tam.back, at: [[0, 40], [-33.5, 40], [33.5, 40]], d: 4.4, countersink_d: 8.6)
-  lo_camera = hole(tam.back, at: [[-24, 128], [24, 128]], d: 3.4, countersink_d: 6.5)
+  tam = extrude(v, 2)
+  sketch g on yz(38) { r = polygon([[-51, 29], [-56, 34], [-59, 55], [-59, 100], [-52, 115], [-51, 115]]) }
+  gan_phai = extrude(g, 2)
+  sketch h on yz(-40) { r = polygon([[-51, 29], [-56, 34], [-59, 55], [-59, 100], [-52, 115], [-51, 115]]) }
+  gan_trai = extrude(h, 2)
+  lo_truot = hole(tam.front, at: grid(center: [0, 111], count: [2, 2], step: [20, 20]), d: 3.4, countersink_d: 6.4)
+  lo_cang = hole(tam.back, at: [[-19.5, 45], [-19.5, 61], [19.5, 45], [19.5, 61]], d: 4.4, countersink_d: 8.2)
+  lo_ke = hole(tam.front, at: [[32, 114], [32, 128], [-33.2, 114.5], [-33.2, 125]], d: 3.4, countersink_d: 6.4)
+  lo_chan = hole(tam.back, at: [[0, 40], [-33.5, 40], [33.5, 40]], d: 4.4, countersink_d: 8.2)
+  lo_camera = hole(tam.back, at: [[-24, 128], [24, 128]], d: 3.4, countersink_d: 6.4)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

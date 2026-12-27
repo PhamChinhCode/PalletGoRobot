@@ -25,6 +25,9 @@ assembly "Tay chữ L trượt" {
   joint bat_o_xoay = fixed(cho_o_xoay, o_xoay.o, same_way: true)
 
   // Puly vành đứng yên trên vành ngoài ổ xoay; động cơ quay nằm trên đế trụ, tự kéo mình chạy quanh vành này
+  use vanh_ep = part("vanh_ep.part")
+  frame cho_vanh_ep = place(origin: [0, 0, 79], z: [0, 0, 1], x: [1, 0, 0])
+  joint bat_vanh_ep = fixed(cho_vanh_ep, vanh_ep.o, same_way: true)
   use mam = part("puly_mam.part")
   frame cho_mam = place(origin: [0, 0, 79], z: [0, 0, 1], x: [1, 0, 0])
   joint bat_mam = fixed(cho_mam, mam.o, same_way: true)

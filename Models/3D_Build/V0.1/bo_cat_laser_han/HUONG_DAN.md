@@ -21,7 +21,7 @@ Thay cho các chi tiết trước đây phải phay CNC hoặc chấn. Số đo 
 - `inox304_2mm`: inox 304. Má hông đỡ tay là tấm phẳng, cắt xong dùng luôn, không hàn; tấm mỏng nên hai dầm ray phải dài 336 mm.
 - `dem_xe_truoc`, `dem_xe_sau` (trong `inox304_2mm`): mỗi loại hai lá chồng nhau thành 4 mm, không hàn. Hai lỗ 2,5 mm ở đệm sau là lỗ mồi ren M3: kẹp chặt hai lá với nhau, khoan lại cho sạch mép rồi taro một lần suốt 4 mm, đánh dấu chiều để lắp lại đúng như vậy.
 - Tấm mũi tay và tấm xe ngang không hàn. Tấm phải phẳng trong 0,1 mm; khoét côn lỗ M3 bằng tay sau khi cắt: tấm xe ngang 22 lỗ ở mặt trên, tấm mũi tay 2 lỗ ở mặt dưới.
-- `mica`: hai tấm hông (3 mm) và hai khay mạch (5 mm). Dùng **mica đúc** (cast acrylic), không dùng loại đùn vì dễ nứt quanh lỗ. Không khoét côn, không bôi keo khóa ren, không lau bằng cồn hay axeton. Đo bề dày tấm thật trước khi cắt khe của cánh khay (khe 5,2 mm).
+- `mica`: hai tấm hông (3 mm, cùng một hình, tấm trái lật mặt) và hai khay mạch (5 mm). Dùng **mica đúc** (cast acrylic), không dùng loại đùn vì dễ nứt quanh lỗ. Không khoét côn, không bôi keo khóa ren, không lau bằng cồn hay axeton. Đo bề dày tấm thật trước khi cắt khe của cánh khay (khe 5,2 mm).
 - `nhom_5mm`: má khoang ngoài (4 tấm cùng hình, hai tấm lật mặt) và má khoang giữa (2 tấm). Lỗ nhỏ ở lớp `KHOAN_TAY` thì khoan tay. Ba lỗ 3,6 mm ở má ngoài khoét hốc đáy phẳng 7 mm sâu 1 mm, hai lỗ 4,5 mm khoét côn, đều ở mặt quay vào làn hàng.
 - Không cần chấn. Lỗ khoét côn cho vít chìm làm tay sau khi hàn: tấm xe nâng (10 lỗ M3, 7 lỗ M4), vành ép (6 lỗ M3 lệch 30 độ). Mặt khoét xem trong mô hình 3D.
 - Pad bên trái và bên phải cùng một hình, chỉ lật lại.

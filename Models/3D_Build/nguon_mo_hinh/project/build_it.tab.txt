@@ -415,7 +415,7 @@
   {
    "name": "Vít M3x10 đầu tròn kèm long đen M3",
    "note": "Bắt hai khay mica vào ren đồng ở chân cánh in 3D",
-   "count": 15
+   "count": 16
   }
  ],
  "tools": [
@@ -2289,7 +2289,7 @@
   },
   {
    "title": "Bắt hộc pin và mạch vào khay trái",
-   "note": "Cánh trước bên trái là loại riêng, có chỗ khoét mỏng cho mép Jetson và chỉ bắt hai vít M3x10; cánh sau năm vít. Sau đó mới tới hộc pin, giống bên phải. Jetson ở phía trước, cổng cắm quay xuống, quạt quay ra ngoài. Bốn driver TMC2209 ở hàng trên, cầu chì 5 A của Jetson ngay trên hộc pin.\nBộ nguồn 12 V giữ bằng hai dây rút bắt chéo, luồn qua bốn khe, nằm trên bốn khe thoáng. Mica không dẫn nhiệt như nhôm, nên chạy thử 30 phút rồi đo: vỏ bộ nguồn phải dưới 60 °C, nóng hơn thì kê cao bằng đệm hoặc gắn thêm lá tản nhiệt.",
+   "note": "Làm giống bên phải: cánh trước ba vít M3x10, cánh sau năm vít, rồi tới hộc pin ở phía trước, đối xứng với hộc pin bên phải. Cầu chì 5 A của Jetson ngay trên hộc pin, bộ nguồn 12 V ở trên cùng.\nJetson ở phía sau hộc pin, cổng cắm quay xuống, quạt quay ra ngoài, đối diện hàng khe gió dưới của tấm hông. Bốn driver TMC2209 ở ngay trên Jetson.\nBộ nguồn 12 V giữ bằng hai dây rút bắt chéo, luồn qua bốn khe, nằm trên bốn khe thoáng. Mica không dẫn nhiệt như nhôm, nên chạy thử 30 phút rồi đo: vỏ bộ nguồn phải dưới 60 °C, nóng hơn thì kê cao bằng đệm hoặc gắn thêm lá tản nhiệt.",
    "moves": [
     {
      "add": "hop_trai.canh_truoc",
@@ -3345,6 +3345,28 @@
       -46,
       -22,
       16.6
+     ],
+     "via": [
+      [
+       165,
+       100,
+       215
+      ],
+      [
+       165,
+       100,
+       112
+      ],
+      [
+       85,
+       60,
+       80
+      ],
+      [
+       -150,
+       150,
+       112
+      ]
      ]
     },
     {

@@ -1,5 +1,5 @@
 partdown 2
-part "Tấm hông phải, có cửa pin" {
+part "Tấm hông, có cửa pin" {
   material "Cast acrylic" (density: 1190 kg/m3, modulus: 3000 MPa, yield: 40 MPa, ultimate: 70 MPa)
   color "#5f646b"
   made by laser

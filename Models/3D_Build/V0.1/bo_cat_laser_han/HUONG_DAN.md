@@ -21,7 +21,7 @@ Thay cho các chi tiết trước đây phải phay CNC hoặc chấn. Số đo 
 - `inox304_2mm`: inox 304. Má hông đỡ tay là tấm phẳng, cắt xong dùng luôn, không hàn; tấm mỏng nên hai dầm ray phải dài 336 mm.
 - `dem_xe_truoc`, `dem_xe_sau` (trong `inox304_2mm`): mỗi loại hai lá chồng nhau thành 4 mm, không hàn. Hai lỗ 2,5 mm ở đệm sau là lỗ mồi ren M3: kẹp chặt hai lá với nhau, khoan lại cho sạch mép rồi taro một lần suốt 4 mm, đánh dấu chiều để lắp lại đúng như vậy.
 - Tấm mũi tay và tấm xe ngang không hàn. Tấm phải phẳng trong 0,1 mm; khoét côn lỗ M3 bằng tay sau khi cắt: tấm xe ngang 22 lỗ ở mặt trên, tấm mũi tay 2 lỗ ở mặt dưới.
-- `mica`: hai tấm hông (3 mm, cùng một hình, tấm trái lật mặt; tám lỗ 11,2 mm cài vào chốt) và hai khay mạch (5 mm). Dùng **mica đúc** (cast acrylic), không dùng loại đùn vì dễ nứt quanh lỗ. Không khoét côn, không bôi keo khóa ren, không lau bằng cồn hay axeton. Đo bề dày tấm thật trước khi cắt khe của cánh khay (khe 5,2 mm).
+- `mica`: hai tấm hông (3 mm, cùng một hình, tấm trái lật mặt; tám lỗ khóa móc vào chốt) và hai khay mạch (5 mm). Dùng **mica đúc** (cast acrylic), không dùng loại đùn vì dễ nứt quanh lỗ. Không khoét côn, không bôi keo khóa ren, không lau bằng cồn hay axeton. Đo bề dày tấm thật trước khi cắt khe của cánh khay (khe 5,2 mm).
 - `nhom_5mm`: má khoang ngoài (4 tấm cùng hình, hai tấm lật mặt) và má khoang giữa (2 tấm). Lỗ nhỏ ở lớp `KHOAN_TAY` thì khoan tay. Ba lỗ 3,6 mm ở má ngoài khoét hốc đáy phẳng 7 mm sâu 1 mm, hai lỗ 4,5 mm khoét côn, đều ở mặt quay vào làn hàng.
 - Không cần chấn. Lỗ khoét côn cho vít chìm làm tay sau khi hàn: tấm xe nâng (10 lỗ M3, 7 lỗ M4), vành ép (6 lỗ M3 lệch 30 độ). Mặt khoét xem trong mô hình 3D.
 - Pad bên trái và bên phải cùng một hình, chỉ lật lại.
@@ -46,7 +46,7 @@ Moay ơ **không hàn**: xếp lá theo số trong tên file từ dưới lên: 
 
 ## 4. In (`in_petg_cf`)
 
-File đã đặt sẵn mặt xuống bàn in. **In thử 2 `chot_cai` và cắt thử một miếng mica có lỗ 11,2 mm trước khi làm cả bộ**: ấn vào phải khít, kéo ra bằng tay được. Chặt quá thì cạo chốt hoặc nới lỗ 0,1 mm. In 6 thành, đặc. Đo ba nút thật trước khi in `bang_nut`: lỗ đang vẽ 22,4, 19,2 và 20,2 mm. Cánh khay cần 5 thành. Pad đầu má (loại A và B đối xứng nhau), gờ chặn cửa khoang, ke chặn cuối làn và thanh đỡ nắp pin phải in đặc 100 %, không xoay lại hướng; thanh đỡ nắp pin in đứng trên một đầu nên bật viền bám bàn (brim). Đáy hốc puly vành và gân giá vòm có thể cần giá đỡ. Ép ren đồng M3, M4 sau khi in.
+File đã đặt sẵn mặt xuống bàn in. **In thử 2 `chot_moc`, 1 `lay_khoa_tam_hong` và cắt thử một miếng mica có hai lỗ khóa cách nhau 60 mm trước khi làm cả bộ**: mũ phải lọt lỗ tròn, tấm trượt xuống bằng tay được, lẫy tự bật và ấn lún được. `lay_khoa_tam_hong` in nằm nghiêng như trong file, đừng xoay lại. In 6 thành, đặc. Đo ba nút thật trước khi in `bang_nut`: lỗ đang vẽ 22,4, 19,2 và 20,2 mm. Cánh khay cần 5 thành. Pad đầu má (loại A và B đối xứng nhau), gờ chặn cửa khoang, ke chặn cuối làn phải in đặc 100 %, không xoay lại hướng. Đáy hốc puly vành và gân giá vòm có thể cần giá đỡ. Ép ren đồng M3, M4 sau khi in.
 
 ## 5. Độ bền
 

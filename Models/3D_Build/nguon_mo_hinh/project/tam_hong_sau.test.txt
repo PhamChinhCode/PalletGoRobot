@@ -7,14 +7,15 @@
  "inputs": [],
  "partMaterial": "Cast acrylic",
  "madeFor": {
-  "loads": "source=d1ei0np53345610868;axis=z;parts=01e7y,7,0 021mu,9,0 0438j,1,0 0lk1z,1,0 0lx4i,3,0 0ovco,4,2 0rpjz,1,0 0tpdm,1,0 0x1xg,1,0 17as2,3,0 1ba7m,4,0 1ftq9,2,0 1q9b4,2,0 26bsk,1,0 298fn,1,0 2goxd,1,0 32t38,4,0 3fi8a,12,0 3nxl1,4,2 45rx1,1,0 4h6hs,4,0 4mgcx,2,0 5nh61,4,0 5rm1c,1,0 5uu5k,1,0 67ym4,8,0 7c1d4,22,0 7c97l,1,0 7f4x8,1,0 7iwz0,2,0 7ze9d,1,1 85t90,2,0 8zp3s,4,0 9dly4,1,0 9n9i4,4,0 9tu6z,2,1 a7llz,2,0 a9fwt,8,0 asdao,2,1 aux6b,1,0 axrmv,1,0 b1fog,1,0 bmazg,1,0 bqpnk,2,0 bw8w9,18,0 c0nza,1,0 cm0gs,2,1 d032v,4,0 dvidh,1,0 e0py4,28,8 ebd0z,1,0 efauo,2,1 f34mh,4,0 f9ao4,2,0 fdta9,12,0 fdu5c,2,0 ff9km,1,0 fmn5t,1,0 g6p13,1,0 gbpj6,1,0 gnm1q,1,0 hh42l,2,1 hjqh3,6,0 hs2ug,1,0 i26s2,18,0 iveck,4,1 iw3o2,2,0 j5vm2,1,0 jy82d,12,2 kaofq,1,0 kbst6,2,0 kdkte,1,0 kp5mt,1,0 kvf50,1,0 l5ism,28,8 lc8ja,1,0 lcdej,2,0 m7l5v,1,0 mfwqf,15,2 mgpkc,2,0 n536x,10,0 n5l9z,1,0 nayfb,2,1 o6xdn,1,0 oly6a,8,0 onpi5,1,0 oozbh,1,0 os578,4,0 p6wkx,4,0 p9nh9,2,0 pa5w5,1,1 qgw7x,1,0 qh42z,2,0 r8zyv,24,0 rdfa3,2,1 s1owl,4,0 sk27b,1,0 spq63,1,0 szc9e,1,0 td667,1,0 txxp5,5,0 uq4ci,4,0 uxr4d,2,1 v8fdj,1,0 w9ddu,1,0 wtv4f,8,4 ww0yh,2,0 x2xw6,1,0 xdkh1,1,0 xlvf9,1,0 xpmtq,1,0 yjceu,2,0 yzn02,2,0 zc866,3,0 zhnak,1,0 zt17e,1,0 zt1d8,1,0 zt7eo,1,0 zzwhl,2,0;0ovco:contact=-11,298.8,61,61,67,67 0,242.5,17.8,116.8,23.7,122.7 0,3,0,0,3,3;3nxl1:contact=-11,298.8,34,34,94,94 0,242.5,0.8,113.3,27.3,139.8 0,3,0,0,0,0;7ze9d:contact=-11,298.8,-11,29 0,242.5,0,26 0,3,0,2;9tu6z:contact=-11,298.8,16,112 0,242.5,14.3,126.3 0,3,0,3;asdao:contact=-11,298.8,268,279 0,242.5,28,221 0,3,0,0;cm0gs:contact=-11,298.8,13.6,114.4 0,242.5,28,112.9 0,3,0,0;e0py4:contact=-11,298.8,-6.5,-6.5,-6.5,-6.5,283.5,283.5,283.5,283.5,4.5,4.5,4.5,4.5,294.5,294.5,294.5,294.5 0,242.5,8.5,32.5,119.5,119.5,172.5,172.5,224.5,224.5,19.5,43.5,130.5,130.5,183.5,183.5,235.5,235.5 0,3,0,0,0,0,0,0,0,0,3,3,3,3,3,3,3,3;efauo:contact=-11,298.8,9,20 0,242.5,28,221 0,3,0,0;hh42l:contact=-11,298.8,17,111 0,242.5,31,109 0,3,0,0;iveck:contact=-11,298.8,190.6,297.4 0,242.5,0,35.5 0,3,3,3;jy82d:contact=-11,298.8,9,259,29,279 0,242.5,0,0,15,15 0,3,0,0,0,0;l5ism:contact=-11,298.8,-6.6,-6.6,-6.6,-6.6,283.4,283.4,283.4,283.4,4.6,4.6,4.6,4.6,294.6,294.6,294.6,294.6 0,242.5,8.3,32.3,119.3,119.3,172.3,172.3,224.3,224.3,19.7,43.7,130.7,130.7,183.7,183.7,235.7,235.7 0,3,2.7,2.7,2.7,2.7,2.7,2.7,2.7,2.7,3,3,3,3,3,3,3,3;mfwqf:contact=-11,298.8,-11,279,9,298.8 0,242.5,0,0,242.5,242.5 0,3,0,0,0,0;nayfb:contact=-11,298.8,62,84 0,242.5,87,103 0,3,0,0;pa5w5:contact=-11,298.8,-11,298.8 0,242.5,223,242.5 0,3,0,3;rdfa3:contact=-11,298.8,-11,-11 0,242.5,0,242.5 0,3,0,3;uxr4d:contact=-11,298.8,298.8,298.8 0,242.5,0,242.5 0,3,0,3;wtv4f:contact=-11,298.8,-11,-11,298.8,298.8,-11,-11,298.8,298.8 0,242.5,7,7,147,147,52,52,192,192 0,3,0,0,0,0,0,0,0,0;mfwqf:material=6063-T5;e0py4:material=PETG-CF;l5ism:material=Nitrile rubber;iveck:material=PETG-CF;mfwqf:layout=101000,182.3,89.9,54.8,-190,309.8,242.5,3;pa5w5:layout=12400,0,144,242,-17,309.8,242.5,3;e0py4:layout=3390,220.6,211.6,124.7,-190,309.8,242.5,3;l5ism:layout=3570,221.1,211.9,124.7,-190,309.8,242.5,3;#=q5azk5",
-  "touches": "0=1;0:mfwqf=0.67;0:e0py4=1;0:l5ism=0.74;1=1;1:mfwqf=0.67;1:e0py4=1;1:l5ism=0.74;2=1;2:mfwqf=0.67;2:iveck=0.64;2:e0py4=1;2:l5ism=0.74;3=1;3:mfwqf=0.67;3:e0py4=1;3:l5ism=0.74;4=1;4:mfwqf=0.64;4:pa5w5=1;4:e0py4=1;4:l5ism=0.76",
+  "loads": "source=dwmt4og3345610868;axis=z;parts=01e7y,7,0 021mu,9,0 0438j,1,0 0lk1z,1,0 0lx4i,3,0 0rpjz,1,0 0tpdm,1,0 0x1xg,1,0 17as2,3,0 1ba7m,4,0 1ftq9,2,0 1q9b4,2,0 26bsk,1,0 298fn,1,0 2goxd,1,0 32t38,4,0 3fi8a,12,0 45rx1,1,0 4h6hs,4,0 4mgcx,2,0 5nh61,4,0 5rm1c,1,0 5uu5k,1,0 67ym4,8,0 7c1d4,22,0 7c97l,1,0 7f4x8,1,0 7iwz0,2,0 7ze9d,1,1 85t90,2,0 8zp3s,4,0 9dly4,1,0 9n9i4,4,0 a5g4g,4,2 a7llz,2,1 a9fwt,8,0 asdao,2,1 aux6b,1,0 axrmv,1,0 b1fog,1,0 bmazg,1,0 bqpnk,2,0 bw8w9,18,0 c0nza,1,0 cm0gs,2,1 d032v,4,0 dvidh,1,0 e0py4,28,8 ebd0z,1,0 efauo,2,1 f34mh,4,0 f9ao4,2,0 fdta9,12,0 fdu5c,2,0 ff9km,1,0 fmn5t,1,0 g6p13,1,0 gbpj6,1,0 gnm1q,1,0 hh42l,2,1 hjqh3,6,0 hs2ug,1,0 i26s2,18,0 iveck,4,1 iw3o2,2,0 j5vm2,1,0 jy82d,12,2 kaofq,1,0 kbst6,2,0 kdkte,1,0 kp5mt,1,0 kvf50,1,0 l5ism,28,8 lc8ja,1,0 lcdej,2,0 m7l5v,1,0 mfwqf,15,2 mgpkc,2,0 n536x,10,0 n5l9z,1,0 nayfb,2,1 o6xdn,1,0 oly6a,8,0 onpi5,1,0 oozbh,1,0 os578,4,0 p6wkx,4,0 p9nh9,2,0 pa5w5,1,1 qgw7x,1,0 qh42z,2,0 r8zyv,24,0 rdfa3,2,1 s1owl,4,0 sk27b,1,0 spq63,1,0 szc9e,1,0 td667,1,0 txxp5,5,0 uq4ci,4,0 uxr4d,2,1 v8fdj,1,0 w9ddu,1,0 wtv4f,8,4 ww0yh,2,0 x2xw6,1,0 xdkh1,1,0 xlvf9,1,0 xpmtq,1,0 yjceu,2,0 yzn02,2,0 zc866,3,0 zhnak,1,0 zt17e,1,0 zt1d8,1,0 zt7eo,1,0 zzwhl,2,0;7ze9d:contact=-11,298.8,-11,29 0,259,0,26 0,3,0,2;a5g4g:contact=-11,298.8,-3.9,286.1,1.9,291.9 0,259,103,103,159,159 0,3,0,0,3,3;a7llz:contact=-11,298.8,20,108 0,259,43.3,96.3 0,3,0,0;asdao:contact=-11,298.8,268,279 0,259,28,221 0,3,0,0;cm0gs:contact=-11,298.8,13.6,114.4 0,259,28,112.9 0,3,0,0;e0py4:contact=-11,298.8,-7.3,-7.3,-7.3,-7.3,282.7,282.7,282.7,282.7,5.3,5.3,5.3,5.3,295.3,295.3,295.3,295.3 0,259,17.7,43.7,103.7,103.7,163.7,163.7,223.7,223.7,30.3,56.3,116.3,116.3,176.3,176.3,236.3,236.3 0,3,0,0,0,0,0,0,0,0,3,3,3,3,3,3,3,3;efauo:contact=-11,298.8,9,20 0,259,28,221 0,3,0,0;hh42l:contact=-11,298.8,17,111 0,259,31,109 0,3,0,0;iveck:contact=-11,298.8,190.6,297.4 0,259,0,35.5 0,3,3,3;jy82d:contact=-11,298.8,9,259,29,279 0,259,0,0,15,15 0,3,0,0,0,0;l5ism:contact=-11,298.8,-7.1,-7.1,-7.1,-7.1,282.9,282.9,282.9,282.9,5.1,5.1,5.1,5.1,295.1,295.1,295.1,295.1 0,259,17.8,43.8,103.8,103.8,163.8,163.8,223.8,223.8,30.1,56.1,116.1,116.1,176.1,176.1,236.1,236.1 0,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3;mfwqf:contact=-11,298.8,-11,279,9,298.8 0,259,0,0,243,243 0,3,0,0,0,0;nayfb:contact=-11,298.8,62,84 0,259,87,103 0,3,0,0;pa5w5:contact=-11,298.8,-11,298.8 0,259,223,259 0,3,0,0;rdfa3:contact=-11,298.8,-11,-11 0,259,0,259 0,3,0,3;uxr4d:contact=-11,298.8,298.8,298.8 0,259,0,259 0,3,0,3;wtv4f:contact=-11,298.8,-11,-11,298.8,298.8,-11,-11,298.8,298.8 0,259,7,7,147,147,52,52,192,192 0,3,0,0,0,0,0,0,0,0;mfwqf:material=6063-T5;e0py4:material=PETG-CF;l5ism:material=Nitrile rubber;a5g4g:material=PETG-CF;iveck:material=PETG-CF;mfwqf:layout=101000,182.3,89.9,54.8,-190,309.8,259,3;pa5w5:layout=11800,0,144,242,-18.6,309.8,259,3;e0py4:layout=4440,219.9,211.8,123.7,-190,309.8,259,3;l5ism:layout=4230,220.4,212.1,123.7,-190,309.8,259,3;#=gl7th7",
+  "touches": "0=1;0:mfwqf=0.68;0:e0py4=0.99;0:l5ism=0.64;1=1;1:mfwqf=0.66;1:e0py4=0.99;1:l5ism=0.66;1:a5g4g=1;2=1;2:mfwqf=0.68;2:iveck=0.66;2:e0py4=0.99;2:l5ism=0.64;3=1;3:mfwqf=0.66;3:e0py4=0.99;3:l5ism=0.66;3:a5g4g=1;4=1;4:mfwqf=0.92;5=1;5:mfwqf=0.94;6=1;6:e0py4=1;6:l5ism=1;7=1;7:e0py4=1;7:l5ism=1;8=1;8:mfwqf=0.69;8:pa5w5=0.65;8:e0py4=1;8:l5ism=0.65;9=1;9:mfwqf=0.69;9:pa5w5=0.65;9:e0py4=1;9:l5ism=0.65",
   "strength": "formed=;settings=1o5yncp;layers=;figures=450096883;yield=40",
-  "answer": "source=d1ei0np53345610868;axis=z;solid=1131387116;strength=2688076781;up=[0,1,0];asked=2106622447;seconds=7"
+  "answer": "source=dwmt4og3345610868;axis=z;solid=2505289567;strength=2688076781;up=[0,1,0];asked=3344800330;seconds=76",
+  "edges": "19w3f54=x -11~9 -11~298.8 near min0:-1.63 max0:-0.21|tam concave [0,0,1] from [-1.63,25.91,0] to [-0.21,26.5,3] 0t7z-b6gb-111-qjoy-jisx-@fmr4;m8p6of=x 279~298.8 -11~298.8 middle min0:284.1 max1:293.9|lo_khoa flat [1,0,0] from [284.1,221.57,0] to [284.1,230,3] 0t7z-ukzo-100-1nye-r6f3-@0x5t|lo_khoa concave [0,0,-1] from [284.1,24,0] to [293.9,28.9,3] 0t7z-6bge-96-u9qn-wcey-@cldj;qvm471=x -7.3~5.3 -11~298.8 middle min0:-5.9 min1:3.9,y 224~236 0~259 median min2:230 max:259|lo_khoa flat [1,0,0] from [-5.9,221.57,0] to [-5.9,230,3] 0t7z-zgqg-100-up0s-oi4h-@zvcl|lo_khoa flat [-1,0,0] from [3.9,221.57,0] to [3.9,230,3] 0t7z-zgqg-100-jkw4-6u3d-@a4y6|lo_khoa concave [0,0,-1] from [-5.9,230,0] to [3.9,234.9,3] 0t7z-zgqg-96-zalr-zty6-@web6;njg4ye=x 282.7~295.3 -11~298.8 middle min0:284.1 min1:293.9,y 224~236 0~259 median min2:230 max:259|lo_khoa flat [1,0,0] from [284.1,221.57,0] to [284.1,230,3] 0t7z-ukzo-100-1nye-r6f3-@0x5t|lo_khoa flat [-1,0,0] from [293.9,221.57,0] to [293.9,230,3] 0t7z-ukzo-100-4qob-1kge-@umxu|lo_khoa concave [0,0,-1] from [284.1,230,0] to [293.9,234.9,3] 0t7z-ukzo-96-wcey-u9qn-@he9i"
  },
  "partBox": [
   [-11,0,0],
-  [298.8,242.5,3]
+  [298.8,259,3]
  ],
  "partUp": [0,1,0],
  "down": [0,-1,0],
@@ -33,36 +34,93 @@
   {
    "name": "Chốt cột 1",
    "faces": [
-    "lo_vit hole [0,0,-1] from [-6.6,32.4,0] to [4.6,43.6,3] 0t7z-lql9-84-h8dx-05ok-@90ao"
+    "lo_khoa concave [0,0,-1] from [-5.9,50,0] to [3.9,54.9,3] 0t7z-lql9-96-zty6-zalr-@lftf",
+    "lo_khoa flat [1,0,0] from [-5.9,41.57,0] to [-5.9,50,3] 0t7z-lql9-100-oi4h-up0s-@1lhe",
+    "lo_khoa flat [-1,0,0] from [3.9,41.57,0] to [3.9,50,3] 0t7z-lql9-100-6u3d-jkw4-@rf5n"
    ]
   },
   {
    "name": "Chốt cột 2",
    "faces": [
-    "lo_vit hole [0,0,-1] from [-6.6,119.4,0] to [4.6,130.6,3] 0t7z-9zj8-84-05ok-3ha3-@5qon"
+    "lo_khoa concave [0,0,-1] from [-5.9,110,0] to [3.9,114.9,3] 0t7z-9zj8-96-zlvt-zalr-@ga4w",
+    "lo_khoa flat [1,0,0] from [-5.9,101.57,0] to [-5.9,110,3] 0t7z-9zj8-100-up0s-l5dr-@sj87",
+    "lo_khoa flat [-1,0,0] from [3.9,101.57,0] to [3.9,110,3] 0t7z-9zj8-100-jkw4-8own-@ptoo"
    ]
   },
   {
    "name": "Chốt cột 3",
    "faces": [
-    "lo_vit hole [0,0,-1] from [283.4,8.4,0] to [294.6,19.6,3] 0t7z-6bge-84-455s-uyl5-@gnec"
+    "lo_khoa concave [0,0,-1] from [284.1,24,0] to [293.9,28.9,3] 0t7z-6bge-96-u9qn-wcey-@cldj",
+    "lo_khoa flat [1,0,0] from [284.1,15.57,0] to [284.1,24,3] 0t7z-6bge-100-r6f3-1nye-@0wji",
+    "lo_khoa flat [-1,0,0] from [293.9,15.57,0] to [293.9,24,3] 0t7z-6bge-100-1kge-4qob-@thlr"
    ]
   },
   {
    "name": "Chốt cột 4",
    "faces": [
-    "lo_vit hole [0,0,-1] from [283.4,119.4,0] to [294.6,130.6,3] 0t7z-ns0o-84-uyl5-257p-@7o2j"
+    "lo_khoa concave [0,0,-1] from [284.1,110,0] to [293.9,114.9,3] 0t7z-ns0o-96-wcey-8yfi-@pfok",
+    "lo_khoa flat [1,0,0] from [284.1,101.57,0] to [284.1,110,3] 0t7z-ns0o-100-1nye-9wmn-@4r9f",
+    "lo_khoa flat [-1,0,0] from [293.9,101.57,0] to [293.9,110,3] 0t7z-ns0o-100-4qob-9alg-@0mek"
    ]
+  },
+  {
+   "name": "Tì cột trước",
+   "faces": [
+    "tam flat [0,0,-1] from [-11,0,0] to [298.8,259,0] 0t7z-lpm3-89-@u67r"
+   ],
+   "rests": true,
+   "between": {
+    "x": ["-11 mm","9 mm"]
+   }
+  },
+  {
+   "name": "Tì cột sau",
+   "faces": [
+    "tam flat [0,0,-1] from [-11,0,0] to [298.8,259,0] 0t7z-lpm3-89-@u67r"
+   ],
+   "rests": true,
+   "between": {
+    "x": ["279 mm","298.8 mm"]
+   }
+  },
+  {
+   "name": "Mũ chốt trên trước",
+   "faces": [
+    "tam flat [0,0,1] from [-11,0,3] to [298.8,259,3] 0t7z-lpm3-89-@o76a"
+   ],
+   "rests": true,
+   "between": {
+    "x": ["-7.3 mm","5.3 mm"],
+    "y": ["224 mm","236 mm"]
+   }
+  },
+  {
+   "name": "Mũ chốt trên sau",
+   "faces": [
+    "tam flat [0,0,1] from [-11,0,3] to [298.8,259,3] 0t7z-lpm3-89-@o76a"
+   ],
+   "rests": true,
+   "between": {
+    "x": ["282.7 mm","295.3 mm"],
+    "y": ["224 mm","236 mm"]
+   }
   }
  ],
  "forces": [
   {
-   "name": "Khoang hàng xô dọc",
+   "name": "Khoang hàng xô dọc cột trước",
    "faces": [
-    "lo_vit hole [0,0,-1] from [-6.6,224.4,0] to [4.6,235.6,3] 0t7z-zgqg-84-05ok-h8dx-@temt",
-    "lo_vit hole [0,0,-1] from [283.4,224.4,0] to [294.6,235.6,3] 0t7z-ukzo-84-uyl5-455s-@9r0p"
+    "lo_khoa concave [0,0,-1] from [-5.9,230,0] to [3.9,234.9,3] 0t7z-zgqg-96-zalr-zty6-@web6"
    ],
-   "force": ["100 N",0,0],
+   "force": ["50 N",0,0],
+   "supports": false
+  },
+  {
+   "name": "Khoang hàng xô dọc cột sau",
+   "faces": [
+    "lo_khoa concave [0,0,-1] from [284.1,230,0] to [293.9,234.9,3] 0t7z-ukzo-96-wcey-u9qn-@he9i"
+   ],
+   "force": ["50 N",0,0],
    "supports": false
   }
  ]

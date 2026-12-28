@@ -5,25 +5,22 @@ part "Nẹp nóc phải" {
   made by print(walls: 6, infill: 100)
   or made by print(process: "SLS"), material "PA12"
   or made by print(process: "MJF"), material "PA12"
-  // Gốc ở tâm cột (x), y theo robot, z = 0 là đỉnh cột. Gân dưới chui xuống giữa hai cột, mặt ngoài x = 13 nằm ngang mặt ngoài tấm hông
+  // Gốc ở tâm cột (x), y theo robot, z = 0 là đỉnh cột. Gân dưới chui xuống giữa hai cột, mặt ngoài x = 9.9 nằm sau tấm hông, tấm hông phủ ra ngoài
   // Mối ghép chồng trên cột giữa (dưới 11, trên 7 mm), vít M5 xuyên cả hai miếng
-  sketch v1 on xy { r = rect(25, 310, center: [0.5, 115]) }
+  sketch v1 on xy { r = rect(24.9, 310, center: [-2.55, 115]) }
   nua_duoi = extrude(v1, 11)
-  sketch v2 on xy(11) { r = rect(25, 310, center: [0.5, 115]) }
+  sketch v2 on xy(11) { r = rect(24.9, 310, center: [-2.55, 115]) }
   nua_tren = extrude(v2, 7)
-  sketch g on xy(-20) { r = rect(14, 260, center: [0, 116]) }
+  sketch g on xy(-20) { r = rect(19.9, 260, center: [-0.05, 116]) }
   gan = extrude(g, 20)
   // Hai đầu gân vát thoải để không gom ứng suất ở chỗ tì lên cột
-  sketch vg on yz { r = polygon([[247, -1], [247, -21], [227, -21]]) + polygon([[-15, -1], [-15, -21], [5, -21]]) }
+  sketch vg on yz { r = polygon([[247, -5], [247, -21], [231, -21]]) + polygon([[-15, -1], [-15, -21], [5, -21]]) }
   vat_gan = cut(vg, depth: 60, both: true)
   lo_vit = hole(nua_tren.top, at: [[0, -30], [0, 260]], d: 5.4)
   // Tai đỡ nắp nóc (15, 88) và bảng nút (113, 200, 259), lỗ ép ren đồng M3
   sketch tn on xy { r = rect(18, 18, center: [-18, 15]) + rect(18, 43, center: [-18, 100.5]) + rect(18, 18, center: [-18, 200]) + rect(18, 18, center: [-18, 259]) + rect(4, 70, center: [-13.5, 230]) }
   tai = extrude(tn, 18)
   lo_tai = hole(nua_tren.top, at: [[-19, 15], [-19, 88], [-19, 113], [-19, 200], [-19, 259]], d: 4, depth: 7)
-  // Vát 45 độ mép ngoài. Đầu trước để phẳng vì nẹp góc trước trùm lên
-  sketch vn on xz { r = polygon([[10, 19], [14, 19], [14, 15]]) }
-  vat_ngoai = cut(vn, depth: 700, both: true)
   // Mặt đặt xuống bàn in
   frame print_bed = place(nua_tren.top, at: [0, 0])
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])

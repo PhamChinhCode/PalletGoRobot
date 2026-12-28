@@ -1,0 +1,17 @@
+partdown 2
+part "Lẫy khóa tấm hông" {
+  material "PETG-CF" (density: 0.00125 g/mm3)
+  color "#f0701e"
+  made by print(walls: 6, infill: 100)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "MJF"), material "PA12"
+  // Lá lò xo nằm chìm trong rãnh ngoài của cột. Gốc ở vít của chốt móc bên dưới (kẹp giữa chốt và đai ốc T), x hướng lên dọc cột, z = 0 là mặt nhôm
+  // Tấm hạ hết thì lỗ tròn của chốt trên trùm lên nút, nút tự bật ra và chặn không cho tấm nhấc lên. Ấn nút vào 1.5 mm rồi nhấc, mặt vát đẩy nốt phần còn lại
+  sketch v on xz { r = polygon([[-7, -1.7], [49, -1.7], [49, 2], [48, 3], [42.7, 3], [41.3, 1.6], [41.3, -0.3], [7, -0.3], [6, 0], [-7, 0]]) }
+  la = extrude(v, 5.8, both: true)
+  sketch l on xy { r = circle(d: 3.4) }
+  lo_vit = cut(l, depth: 10, both: true)
+  // In nằm nghiêng trên cạnh để lớp in chạy dọc lá
+  frame print_bed = place(origin: [20, -2.9, 0], z: [0, 1, 0], x: [1, 0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,15 +1,15 @@
 partdown 2
-part "Chốt cài" {
+part "Chốt móc" {
   material "PETG-CF" (density: 0.00125 g/mm3)
   color "#e0a030"
   made by print(walls: 6, infill: 100)
   or made by print(process: "SLS"), material "PA12"
   or made by print(process: "MJF"), material "PA12"
   // Bắt sẵn vào rãnh nhôm bằng vít M3x8 đầu chìm và đai ốc T M3. z = 0 áp mặt nhôm, trục là z
-  // Thân 11 mm cao 2.5 chịu lực xô của tấm; rãnh 8 mm giữ gioăng cao su 7.8 x 1.9; vành trên giữ gioăng, mép vát dẫn tấm vào
-  sketch v on xz { r = polygon([[1.7, 0], [5.5, 0], [5.5, 2.5], [4, 2.5], [4, 4.0], [5, 4.6], [5, 4.9], [4.4, 5.5], [3.2, 5.5], [3.2, 3.1], [1.7, 1.6]]) }
+  // Tấm có lỗ khóa úp qua mũ 12.6 rồi hạ xuống 13 mm: cổ 9.5 nằm trong khe 9.8, mũ giữ tấm. Rãnh dưới mũ mang gioăng cao su để tấm không rung
+  sketch v on xz { r = polygon([[1.7, 0], [4.75, 0], [4.75, 3], [4.5, 3], [4.5, 4.6], [6.3, 4.6], [6.3, 5.2], [5.3, 6.2], [3.2, 6.2], [3.2, 3.2], [1.7, 1.7]]) }
   than = revolve(v, axis: y)
-  // Mặt đặt xuống bàn in
-  frame print_bed = place(origin: [0, 0, 0], z: [0, 0, -1], x: [1, 0, 0])
+  // Mặt đặt xuống bàn in: úp mũ xuống nên không cần giá đỡ
+  frame print_bed = place(origin: [0, 0, 6.2], z: [0, 0, 1], x: [1, 0, 0])
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

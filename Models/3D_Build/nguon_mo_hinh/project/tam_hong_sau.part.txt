@@ -1,22 +1,24 @@
 partdown 2
-part "Tấm hông, có cửa pin" {
+part "Tấm hông" {
   material "Cast acrylic" (density: 1190 kg/m3, modulus: 3000 MPa, yield: 40 MPa, ultimate: 70 MPa)
   color "#5f646b"
   made by laser
   or made by cnc_router
   param day: length = 3 in 3..5 "Bề dày mica"
   // Tấm chịu cắt thay thanh chéo. x = chiều dọc robot, y = chiều cao. Mép dưới khoét theo bánh để tháo tấm mà không phải tháo bánh
-  // Cửa pin 97 x 113 để nắp nằm lọt vào trong; trên và dưới cửa có bốn lỗ thẳng cho vít M3 đầu dẹt mỏng bắt hai thanh đỡ nắp ở mặt trong. Mica không khoét côn vì dễ nứt
-  // Mép trên và mép sau cách nẹp nóc, vỏ sau 0,5 mm để sườn xe liền một mặt phẳng; hai góc trên để vuông cho khít nẹp
+  // Mép trên phủ ra ngoài nẹp nóc và để trống phía trên, nên nhấc tấm lên được 13 mm. Muốn thay pin thì tháo cả tấm, không còn cửa pin
   // Góc dưới phía trước khuyết ôm ke T inox ở chân cột, hở 0,5 mm
-  sketch v on xy { r = rect(309.8, 242.5, center: [143.9, 121.25], corner: 2) + repeat(rect(4, 4), at: [[-9, 240.5], [296.8, 240.5]]) - round(polygon([[-20, -10], [8.5, -10], [8.5, 17.2], [-0.8, 26.5], [-20, 26.5]]), 2) - circle(d: 106, center: [244, -39.5]) - rect(97, 113, center: [64, 70.25], corner: 4) - rect(26, 18, center: [150, 0], corner: 8) }
+  sketch v on xy { r = rect(309.8, 259, center: [143.9, 129.5], corner: 2) - round(polygon([[-20, -10], [8.5, -10], [8.5, 17.2], [-0.8, 26.5], [-20, 26.5]]), 2) - circle(d: 106, center: [244, -39.5]) }
   tam = extrude(v, day)
-  // Khe gió dưới và trên cho mạch đặt bên trong. Tháo tấm này là tới được mọi mạch
-  sketch thong_gio on tam.top { r = repeat(slot(from: [0, 0], to: [10, 22], width: 5), at: [[122.67, 46], [140, 46], [157.33, 46], [174.67, 46], [192, 46], [209.33, 46], [226.67, 46], [244, 46], [36, 190], [53.33, 190], [70.67, 190], [88, 190], [105.33, 190], [122.67, 190], [140, 190], [157.33, 190], [174.67, 190], [192, 190], [209.33, 190], [226.67, 190], [244, 190]]) }
+  // Khe gió dưới và trên cho mạch và pin đặt bên trong. Tháo tấm này là tới được mọi mạch
+  sketch thong_gio on tam.top { r = repeat(slot(from: [0, 0], to: [10, 22], width: 5), at: [[36, 46], [53.33, 46], [70.67, 46], [88, 46], [105.33, 46], [122.67, 46], [140, 46], [157.33, 46], [174.67, 46], [192, 46], [209.33, 46], [226.67, 46], [244, 46], [36, 190], [53.33, 190], [70.67, 190], [88, 190], [105.33, 190], [122.67, 190], [140, 190], [157.33, 190], [174.67, 190], [192, 190], [209.33, 190], [226.67, 190], [244, 190]]) }
   khe_gio = cut(thong_gio)
-  // Tám lỗ 11.2 cài vào tám chốt 11 mm bắt sẵn ở rãnh cột, giữ bằng gioăng cao su, không vặn vít. Khoét ở mép dưới để luồn ngón tay kéo tấm ra
-  lo_vit = hole(tam.top, at: [[-1, 38], [-1, 125], [-1, 178], [-1, 230], [289, 14], [289, 125], [289, 178], [289, 230]], d: 11.2)
+  // Tám lỗ khóa: úp lỗ tròn 13.4 qua mũ chốt rồi hạ tấm 13 mm cho cổ chốt lên hết khe 9.8
+  sketch lk on tam.top { r = repeat(circle(d: 13.4, center: [0, -13]) + slot(from: [0, -13], to: [0, 0], width: 9.8), at: [[-1, 50], [-1, 110], [-1, 170], [-1, 230], [289, 24], [289, 110], [289, 170], [289, 230]]) }
+  lo_khoa = cut(lk)
+  // Hai khe luồn ngón tay để nhấc tấm, nằm ngang tầm hai lẫy để ngón cái ấn lẫy
+  sketch tn on tam.top { r = repeat(slot(from: [-15, 0], to: [15, 0], width: 20), at: [[56, 152], [232, 152]]) }
+  tay_nam = cut(tn)
   lo_vom = hole(tam.top, at: [[228, 27.5], [260, 27.5]], d: 5.4)
-  lo_thanh = hole(tam.top, at: [[42, 133.75], [86, 133.75], [42, 6.75], [86, 6.75]], d: 3.4)
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

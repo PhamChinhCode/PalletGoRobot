@@ -70,8 +70,8 @@
   },
   {
    "name": "Vít M5x8 và M5x10 đầu nấm",
-   "note": "M5x8 kèm long đen cho tấm gá bánh, pad góc sau và má hông đỡ tay; M5x10 cho tấm hông mica, gá in 3D, đế pad đầu má khoang ke chặn cuối làn và tấm đuôi tay",
-   "count": 164
+   "note": "M5x8 kèm long đen cho tấm gá bánh, pad góc sau và má hông đỡ tay; M5x10 cho gá in 3D, đế pad đầu má khoang ke chặn cuối làn và tấm đuôi tay",
+   "count": 140
   },
   {
    "name": "Vít M5x10 đầu chìm",
@@ -85,7 +85,7 @@
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6, M5",
-   "count": 171
+   "count": 147
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6 ren M4, vít M4x10 đầu nấm và long đen M4 9 x 0,8 mm",
@@ -94,8 +94,8 @@
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6, M3",
-   "note": "Cho ray MGN12, bốn con cho vỏ sau vào cột",
-   "count": 54
+   "note": "Cho ray MGN12, 28 con cho chốt cài tấm hông và vỏ sau",
+   "count": 78
   },
   {
    "name": "Bộ vít M3 dài 8, 10, 12 mm",
@@ -124,8 +124,8 @@
   },
   {
    "name": "Vít M3x8 đầu trụ và ren đồng ép M3 (lỗ 4 mm)",
-   "note": "Bắt nắp nóc vào bốn tai, bảng nút vào ba tai của nẹp phải, vỏ sau vào đuôi hai nẹp nóc",
-   "count": 9
+   "note": "Bắt nắp nóc vào bốn tai, bảng nút vào ba tai của nẹp phải",
+   "count": 7
   },
   {
    "name": "Vít M5x8 đầu nấm kèm long đen M5 10 x 1 mm",
@@ -199,18 +199,13 @@
   },
   {
    "name": "Ốc cấy nhiệt M3 và M4 cho nhựa",
-   "note": "M3 khoảng 61 con, loại dài 4 mm; M4 khoảng 30 con",
+   "note": "M3 khoảng 59 con, loại dài 4 mm; M4 khoảng 30 con",
    "count": 1
   },
   {
    "name": "Cột đệm nhựa M3",
    "note": "Cho các mạch trong hai khay mica 5 mm, kèm vít M3x10 đầu tròn bắt từ mặt sau",
    "count": 40
-  },
-  {
-   "name": "Long đen M5 rộng 15 mm",
-   "note": "Dưới đầu 16 vít của hai tấm hông mica, để lực siết trải đều",
-   "count": 16
   },
   {
    "name": "Vít M4x25 đầu nấm, long đen rộng M4 12 x 1 mm và đai ốc M4 tự hãm",
@@ -274,8 +269,8 @@
   },
   {
    "name": "Vít M3x8 đầu chìm",
-   "note": "Vành ép vào puly vành, ke trên tấm xe nâng",
-   "count": 13
+   "note": "Vành ép vào puly vành, ke trên tấm xe nâng, chốt cài tấm hông và vỏ sau",
+   "count": 41
   },
   {
    "name": "Vít M3x5 đầu nấm và đầu chìm",
@@ -426,6 +421,11 @@
    "name": "Vít M3x10 đầu tròn kèm long đen M3",
    "note": "Bắt hai khay mica vào ren đồng ở chân cánh in 3D",
    "count": 16
+  },
+  {
+   "name": "Gioăng O-ring P8 (trong 7,8 mm, dây 1,9 mm), cao su NBR 70A",
+   "note": "Mỗi chốt cài một cái, tổng 28, mua dư để thay khi chai cứng",
+   "count": 40
   }
  ],
  "tools": [
@@ -1531,7 +1531,7 @@
   },
   {
    "title": "Lắp nẹp nóc",
-   "note": "Nóc không dùng nhôm: mỗi bên một nẹp in PETG-CF dài 310 mm, bắt hai vít M5x35 có long đen rộng 20 mm vào lỗ taro ở đỉnh cột.\nMặt ngoài hai nẹp nằm ngang mặt tấm hông. Nẹp mang bảng nút và nắp nóc, không phải tay nắm. Khi nhấc robot hãy nắm hai thanh dọc đáy, cần hai người.\nTrước khi bắt nẹp, ép ren đồng M3 bằng mỏ hàn. Nẹp trái ba cái: hai ở tai phía trong để bắt nắp nóc, một ở đuôi để bắt vỏ sau. Nẹp phải sáu cái: thêm ba ở tai để bắt bảng nút.",
+   "note": "Nóc không dùng nhôm: mỗi bên một nẹp in PETG-CF dài 310 mm, bắt hai vít M5x35 có long đen rộng 20 mm vào lỗ taro ở đỉnh cột.\nMặt ngoài hai nẹp nằm ngang mặt tấm hông. Nẹp mang bảng nút và nắp nóc, không phải tay nắm. Khi nhấc robot hãy nắm hai thanh dọc đáy, cần hai người.\nTrước khi bắt nẹp, ép ren đồng M3 bằng mỏ hàn. Nẹp trái hai cái, ở tai phía trong để bắt nắp nóc. Nẹp phải năm cái: thêm ba ở tai để bắt bảng nút.",
    "moves": [
     {
      "add": "khung.nep_sau",
@@ -3620,7 +3620,7 @@
   },
   {
    "title": "Đậy hai tấm hông sau",
-   "note": "Bắt hai thanh đỡ nắp pin vào mặt trong mỗi tấm hông: bốn vít M3x8 đầu dẹt mỏng từ ngoài vào ren đồng trong thanh, loại ren có sẵn lớp nylon. Không bôi keo khóa ren, không lau mica bằng cồn hay axeton vì mica sẽ rạn. Đặt thử nắp pin vào cửa, nắp phải phẳng và hở đều quanh mép, rồi mới siết.\nBắt vòm bánh sau vào tấm hông, rồi bắt cả tấm vào cột bằng tám vít M5x10 có long đen rộng 15 mm, siết vừa tay cho mica không nứt. Mép trên hở nẹp nóc 0,5 mm; chỉnh cho khe đều rồi mới siết. Góc dưới phía trước khuyết ôm ke T inox, hở 0,5 mm; dải mica giữa khuyết và cửa pin chỉ rộng 7 mm, cầm nhẹ tay. Mép dưới khoét theo bánh nên không phải tháo bánh.\nMuốn sửa mạch chỉ cần tháo tấm này, nhớ rút pin trước. Lúc tháo tấm, đừng đẩy hay nhấc robot vì khung mềm đi theo chiều dọc.\nKiểm tra không dây nào chạm quạt Jetson, đai hay động cơ. Đừng dán che khe gió.",
+   "note": "Bắt hai thanh đỡ nắp pin vào mặt trong mỗi tấm hông: bốn vít M3x8 đầu dẹt mỏng từ ngoài vào ren đồng trong thanh, loại ren có sẵn lớp nylon. Không bôi keo khóa ren, không lau mica bằng cồn hay axeton vì mica sẽ rạn. Đặt thử nắp pin vào cửa, nắp phải phẳng và hở đều quanh mép, rồi mới siết.\nBắt vòm bánh sau vào tấm hông.\nTấm hông cài vào tám chốt in 3D, không vặn vít. Bắt tám chốt vào rãnh ngoài của hai cột, mỗi chốt một vít M3x8 đầu chìm và đai ốc T M3, siết hờ, chưa lắp gioăng. Úp tấm hông vào để làm dưỡng, chỉnh khe mép trên với nẹp nóc còn 0,5 mm, rồi siết vít qua lỗ giữa chốt. Nhấc tấm ra, lồng vào rãnh mỗi chốt một gioăng cao su P8.\nTừ đó về sau chỉ việc đặt tấm vào tám chốt rồi ấn mạnh lần lượt ở từng chốt cho tới khi mica áp sát cột. Góc dưới phía trước khuyết ôm ke T inox, hở 0,5 mm; dải mica giữa khuyết và cửa pin chỉ rộng 7 mm, cầm nhẹ tay. Mép dưới khoét theo bánh nên không phải tháo bánh.\nMuốn sửa mạch thì rút pin trước, móc ngón tay vào khuyết ở giữa mép dưới, kéo thẳng ra ngoài từng góc một; đừng bẩy bằng tua vít vì mica giòn. Lúc tháo tấm, đừng đẩy hay nhấc robot vì khung mềm đi theo chiều dọc.\nKiểm tra không dây nào chạm quạt Jetson, đai hay động cơ. Đừng dán che khe gió.",
    "moves": [
     {
      "add": "vo.thanh_phai",
@@ -3635,10 +3635,51 @@
      "by": "screw"
     },
     {
-     "add": "vo.hong_sau",
+     "add": [
+      "vo.chot_ben[0]",
+      "vo.chot_ben[1]",
+      "vo.chot_ben[2]",
+      "vo.chot_ben[3]"
+     ],
      "on": "khung.cot[0]",
      "from": "+x",
      "by": "screw"
+    },
+    {
+     "add": [
+      "vo.gioang_ben[0]",
+      "vo.gioang_ben[1]",
+      "vo.gioang_ben[2]",
+      "vo.gioang_ben[3]"
+     ],
+     "on": "vo.chot_ben[0]",
+     "from": "+x"
+    },
+    {
+     "add": [
+      "vo.chot_ben[4]",
+      "vo.chot_ben[5]",
+      "vo.chot_ben[6]",
+      "vo.chot_ben[7]"
+     ],
+     "on": "khung.cot[1]",
+     "from": "+x",
+     "by": "screw"
+    },
+    {
+     "add": [
+      "vo.gioang_ben[4]",
+      "vo.gioang_ben[5]",
+      "vo.gioang_ben[6]",
+      "vo.gioang_ben[7]"
+     ],
+     "on": "vo.chot_ben[4]",
+     "from": "+x"
+    },
+    {
+     "add": "vo.hong_sau",
+     "on": "khung.cot[0]",
+     "from": "+x"
     },
     {
      "add": "vo.thanh_trai",
@@ -3653,16 +3694,57 @@
      "by": "screw"
     },
     {
-     "add": "vo.hong_sau_trai",
+     "add": [
+      "vo.chot_ben[8]",
+      "vo.chot_ben[9]",
+      "vo.chot_ben[10]",
+      "vo.chot_ben[11]"
+     ],
      "on": "khung.cot[2]",
      "from": "-x",
      "by": "screw"
+    },
+    {
+     "add": [
+      "vo.gioang_ben[8]",
+      "vo.gioang_ben[9]",
+      "vo.gioang_ben[10]",
+      "vo.gioang_ben[11]"
+     ],
+     "on": "vo.chot_ben[8]",
+     "from": "-x"
+    },
+    {
+     "add": [
+      "vo.chot_ben[12]",
+      "vo.chot_ben[13]",
+      "vo.chot_ben[14]",
+      "vo.chot_ben[15]"
+     ],
+     "on": "khung.cot[3]",
+     "from": "-x",
+     "by": "screw"
+    },
+    {
+     "add": [
+      "vo.gioang_ben[12]",
+      "vo.gioang_ben[13]",
+      "vo.gioang_ben[14]",
+      "vo.gioang_ben[15]"
+     ],
+     "on": "vo.chot_ben[12]",
+     "from": "-x"
+    },
+    {
+     "add": "vo.hong_sau_trai",
+     "on": "khung.cot[2]",
+     "from": "-x"
     }
    ]
   },
   {
    "title": "Lắp vỏ in",
-   "note": "Bốn loại chi tiết in PETG-CF, cạnh ngoài đã vát 45 độ. In úp mặt ngoài xuống bàn, không cần giá đỡ. Nắp nóc rộng 334 x 308 mm, gần kín bàn máy H2S, nên đừng thêm viền.\nVỏ chỉ để che: không nhấc, không kéo robot bằng vỏ.\nỐp mũi: lồng hốc vào đầu thanh dọc cho tì sát, bắt một vít M5x12 từ mặt trong vào đai ốc T đã luồn sẵn trong rãnh trong của thanh.\nNẹp góc trước: mặt trong có hai hốc ôm ke L và bốn hốc tròn cho đầu vít, ướm cho lọt hẳn rồi mới bắt. Mỗi bên ba vít M5x10 vào rãnh trước của cột, mặt ngoài nằm ngang mặt tấm hông, đầu trên trùm lên đầu nẹp nóc.\nVỏ sau: mỗi nửa bốn vít M5x10 vào hai thanh ngang, hai vít M3x10 vào đai ốc T M3 trong rãnh sau của cột, và một vít M3x8 vào ren đồng ở đuôi nẹp nóc. Muốn tới mạch từ phía sau thì tháo nửa bên đó.\nNắp nóc: bốn vít M3x8 vào ren đồng ở tai nẹp nóc. Góc khuyết ôm bảng nút, hở đều 0,3 mm, mặt trên hai chi tiết phải bằng nhau.\nSiết vừa tay để nhựa không nứt. Chạy thử tay càng thật chậm hết hành trình, xem có chạm ốp mũi không.",
+   "note": "Bốn loại chi tiết in PETG-CF, cạnh ngoài đã vát 45 độ. In úp mặt ngoài xuống bàn, không cần giá đỡ. Nắp nóc rộng 334 x 308 mm, gần kín bàn máy H2S, nên đừng thêm viền.\nVỏ chỉ để che: không nhấc, không kéo robot bằng vỏ.\nỐp mũi: lồng hốc vào đầu thanh dọc cho tì sát, bắt một vít M5x12 từ mặt trong vào đai ốc T đã luồn sẵn trong rãnh trong của thanh.\nNẹp góc trước: mặt trong có hai hốc ôm ke L và bốn hốc tròn cho đầu vít, ướm cho lọt hẳn rồi mới bắt. Mỗi bên ba vít M5x10 vào rãnh trước của cột, mặt ngoài nằm ngang mặt tấm hông, đầu trên trùm lên đầu nẹp nóc.\nVỏ sau cũng cài, không vặn vít: mỗi nửa sáu chốt. Bốn chốt vào rãnh sau của hai thanh ngang, cách giữa xe 24 và 123 mm; hai chốt vào rãnh sau của cột, cách chân cột 70 và 220 mm. Siết hờ, ấn vỏ vào cho chốt tự vào đúng chỗ, nhấc vỏ ra rồi siết hẳn và lồng gioăng. Lắp thì ấn từng chốt, tháo thì móc tay vào cửa sổ và kéo thẳng ra sau.\nNắp nóc: bốn vít M3x8 vào ren đồng ở tai nẹp nóc. Góc khuyết ôm bảng nút, hở đều 0,3 mm, mặt trên hai chi tiết phải bằng nhau.\nSiết vừa tay để nhựa không nứt. Chạy thử tay càng thật chậm hết hành trình, xem có chạm ốp mũi không.",
    "moves": [
     {
      "add": "vo.mui_phai",
@@ -3689,16 +3771,116 @@
      "by": "screw"
     },
     {
-     "add": "vo.vo_sau_phai",
+     "add": [
+      "vo.chot_sau[0]",
+      "vo.chot_sau[1]"
+     ],
+     "on": "khung.ngang[1]",
+     "from": "+y",
+     "by": "screw"
+    },
+    {
+     "add": [
+      "vo.gioang_sau[0]",
+      "vo.gioang_sau[1]"
+     ],
+     "on": "vo.chot_sau[0]",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "vo.chot_sau[2]",
+      "vo.chot_sau[3]"
+     ],
+     "on": "khung.ngang[3]",
+     "from": "+y",
+     "by": "screw"
+    },
+    {
+     "add": [
+      "vo.gioang_sau[2]",
+      "vo.gioang_sau[3]"
+     ],
+     "on": "vo.chot_sau[2]",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "vo.chot_sau[4]",
+      "vo.chot_sau[5]"
+     ],
      "on": "khung.cot[1]",
      "from": "+y",
      "by": "screw"
     },
     {
-     "add": "vo.vo_sau_trai",
+     "add": [
+      "vo.gioang_sau[4]",
+      "vo.gioang_sau[5]"
+     ],
+     "on": "vo.chot_sau[4]",
+     "from": "+y"
+    },
+    {
+     "add": "vo.vo_sau_phai",
+     "on": "khung.cot[1]",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "vo.chot_sau[6]",
+      "vo.chot_sau[7]"
+     ],
+     "on": "khung.ngang[1]",
+     "from": "+y",
+     "by": "screw"
+    },
+    {
+     "add": [
+      "vo.gioang_sau[6]",
+      "vo.gioang_sau[7]"
+     ],
+     "on": "vo.chot_sau[6]",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "vo.chot_sau[8]",
+      "vo.chot_sau[9]"
+     ],
+     "on": "khung.ngang[3]",
+     "from": "+y",
+     "by": "screw"
+    },
+    {
+     "add": [
+      "vo.gioang_sau[8]",
+      "vo.gioang_sau[9]"
+     ],
+     "on": "vo.chot_sau[8]",
+     "from": "+y"
+    },
+    {
+     "add": [
+      "vo.chot_sau[10]",
+      "vo.chot_sau[11]"
+     ],
      "on": "khung.cot[3]",
      "from": "+y",
      "by": "screw"
+    },
+    {
+     "add": [
+      "vo.gioang_sau[10]",
+      "vo.gioang_sau[11]"
+     ],
+     "on": "vo.chot_sau[10]",
+     "from": "+y"
+    },
+    {
+     "add": "vo.vo_sau_trai",
+     "on": "khung.cot[3]",
+     "from": "+y"
     },
     {
      "add": "vo.nap_noc",

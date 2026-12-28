@@ -1,0 +1,11 @@
+partdown 2
+part "Gioăng cao su chốt cài" {
+  material "Nitrile rubber" (density: 0.0013 g/mm3, modulus: 5 MPa, yield: 8 MPa)
+  color "#2f3236"
+  bought
+  designation "Gioăng O-ring P8, trong 7.8 mm, dây 1.9 mm, độ cứng 70A"
+  // Vẽ ở trạng thái đã bị tấm ép nhẹ. z = 0 là giữa dây gioăng
+  sketch v on xz { c = circle(d: 1.5, center: [4.9, 0]) }
+  than = revolve(v, axis: y)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

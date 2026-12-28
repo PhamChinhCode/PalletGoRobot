@@ -18,9 +18,6 @@ part "Nẹp nóc trái" {
   sketch tn on xy(7) { r = rect(18, 18, center: [-18, 15]) + rect(18, 18, center: [-18, 200]) }
   tai = extrude(tn, 11)
   lo_tai = hole(nua_tren.top, at: [[-19, 15], [-19, 200]], d: 4, depth: 7)
-  // Lỗ ép ren đồng M3 ở đuôi, giữ mép trên vỏ sau
-  sketch ld on xz(-266.5) { r = circle(d: 4, center: [-5, 4]) }
-  lo_duoi = cut(ld, depth: 7, both: true)
   // Vát 45 độ mép ngoài. Đầu trước để phẳng vì nẹp góc trước trùm lên
   sketch vn on xz { r = polygon([[10, 19], [14, 19], [14, 15]]) }
   vat_ngoai = cut(vn, depth: 700, both: true)

@@ -489,7 +489,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461403.3628125
+2461403.375462963
   9
 $TDUCREATE
  40
@@ -497,7 +497,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461403.3628125
+2461403.375462963
   9
 $TDUUPDATE
  40
@@ -549,7 +549,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-AA
+B8
   9
 $SURFTAB1
  70
@@ -929,11 +929,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{0EDA9853-769B-445B-AF91-ECE1672CA555}
+{B525AB83-97CD-4AAA-8402-CEB2099289C1}
   9
 $VERSIONGUID
   2
-{96AAFFAD-1200-441F-88B1-21A25653FB52}
+{732B2080-BA7F-4AF0-84D1-808E7444E229}
   9
 $EXTNAMES
 290
@@ -1323,9 +1323,9 @@ ISM
   0
 CLASS
   1
-ACDBPLACEHOLDER
+LAYOUT
   2
-AcDbPlaceHolder
+AcDbLayout
   3
 ObjectDBX Classes
  90
@@ -1339,9 +1339,9 @@ ObjectDBX Classes
   0
 CLASS
   1
-LAYOUT
+ACDBPLACEHOLDER
   2
-AcDbLayout
+AcDbPlaceHolder
   3
 ObjectDBX Classes
  90
@@ -1749,7 +1749,7 @@ ACAD
   0
 APPID
   5
-A7
+B5
 330
 3
 100
@@ -1763,7 +1763,7 @@ HATCHBACKGROUNDCOLOR
   0
 APPID
   5
-A8
+B6
 330
 3
 100
@@ -3691,6 +3691,46 @@ KHOAN_TAY
 100
 AcDbCircle
  10
+-111.0
+ 20
+150.0
+ 30
+0.0
+ 40
+1.7
+  0
+CIRCLE
+  5
+74
+330
+17
+100
+AcDbEntity
+  8
+KHOAN_TAY
+100
+AcDbCircle
+ 10
+-91.0
+ 20
+150.0
+ 30
+0.0
+ 40
+1.7
+  0
+CIRCLE
+  5
+75
+330
+17
+100
+AcDbEntity
+  8
+KHOAN_TAY
+100
+AcDbCircle
+ 10
 -129.0
  20
 178.0
@@ -3701,7 +3741,127 @@ AcDbCircle
   0
 CIRCLE
   5
-74
+76
+330
+17
+100
+AcDbEntity
+  8
+KHOAN_TAY
+100
+AcDbCircle
+ 10
+-111.0
+ 20
+170.0
+ 30
+0.0
+ 40
+1.7
+  0
+CIRCLE
+  5
+77
+330
+17
+100
+AcDbEntity
+  8
+KHOAN_TAY
+100
+AcDbCircle
+ 10
+-111.0
+ 20
+190.0
+ 30
+0.0
+ 40
+1.7
+  0
+CIRCLE
+  5
+78
+330
+17
+100
+AcDbEntity
+  8
+KHOAN_TAY
+100
+AcDbCircle
+ 10
+-91.0
+ 20
+170.0
+ 30
+0.0
+ 40
+1.7
+  0
+CIRCLE
+  5
+79
+330
+17
+100
+AcDbEntity
+  8
+KHOAN_TAY
+100
+AcDbCircle
+ 10
+-91.0
+ 20
+190.0
+ 30
+0.0
+ 40
+1.7
+  0
+CIRCLE
+  5
+7A
+330
+17
+100
+AcDbEntity
+  8
+KHOAN_TAY
+100
+AcDbCircle
+ 10
+-111.0
+ 20
+210.0
+ 30
+0.0
+ 40
+1.7
+  0
+CIRCLE
+  5
+7B
+330
+17
+100
+AcDbEntity
+  8
+KHOAN_TAY
+100
+AcDbCircle
+ 10
+-91.0
+ 20
+210.0
+ 30
+0.0
+ 40
+1.7
+  0
+CIRCLE
+  5
+7C
 330
 17
 100
@@ -3721,7 +3881,7 @@ AcDbCircle
   0
 CIRCLE
   5
-75
+7D
 330
 17
 100
@@ -3741,7 +3901,7 @@ AcDbCircle
   0
 CIRCLE
   5
-76
+7E
 330
 17
 100
@@ -3761,7 +3921,7 @@ AcDbCircle
   0
 CIRCLE
   5
-77
+7F
 330
 17
 100
@@ -3781,7 +3941,7 @@ AcDbCircle
   0
 CIRCLE
   5
-78
+80
 330
 17
 100
@@ -3801,7 +3961,7 @@ AcDbCircle
   0
 CIRCLE
   5
-79
+81
 330
 17
 100
@@ -3821,7 +3981,7 @@ AcDbCircle
   0
 CIRCLE
   5
-7A
+82
 330
 17
 100
@@ -3841,7 +4001,7 @@ AcDbCircle
   0
 CIRCLE
   5
-7B
+83
 330
 17
 100
@@ -3861,7 +4021,7 @@ AcDbCircle
   0
 CIRCLE
   5
-7C
+84
 330
 17
 100
@@ -3881,7 +4041,7 @@ AcDbCircle
   0
 CIRCLE
   5
-7D
+85
 330
 17
 100
@@ -3901,7 +4061,47 @@ AcDbCircle
   0
 CIRCLE
   5
-7E
+86
+330
+17
+100
+AcDbEntity
+  8
+KHOAN_TAY
+100
+AcDbCircle
+ 10
+-119.0
+ 20
+302.0
+ 30
+0.0
+ 40
+1.7
+  0
+CIRCLE
+  5
+87
+330
+17
+100
+AcDbEntity
+  8
+KHOAN_TAY
+100
+AcDbCircle
+ 10
+-99.0
+ 20
+302.0
+ 30
+0.0
+ 40
+1.7
+  0
+CIRCLE
+  5
+88
 330
 17
 100
@@ -3921,7 +4121,7 @@ AcDbCircle
   0
 CIRCLE
   5
-7F
+89
 330
 17
 100
@@ -3939,9 +4139,29 @@ AcDbCircle
  40
 1.7
   0
+CIRCLE
+  5
+8A
+330
+17
+100
+AcDbEntity
+  8
+KHOAN_TAY
+100
+AcDbCircle
+ 10
+40.0
+ 20
+214.5
+ 30
+0.0
+ 40
+1.7
+  0
 LINE
   5
-80
+8B
 330
 17
 100
@@ -3965,7 +4185,7 @@ AcDbLine
   0
 ARC
   5
-81
+8C
 330
 17
 100
@@ -3991,7 +4211,7 @@ AcDbArc
   0
 LINE
   5
-82
+8D
 330
 17
 100
@@ -4015,7 +4235,7 @@ AcDbLine
   0
 ARC
   5
-83
+8E
 330
 17
 100
@@ -4041,7 +4261,7 @@ AcDbArc
   0
 CIRCLE
   5
-84
+8F
 330
 17
 100
@@ -4061,7 +4281,27 @@ AcDbCircle
   0
 CIRCLE
   5
-85
+90
+330
+17
+100
+AcDbEntity
+  8
+KHOAN_TAY
+100
+AcDbCircle
+ 10
+70.0
+ 20
+214.5
+ 30
+0.0
+ 40
+1.7
+  0
+CIRCLE
+  5
+91
 330
 17
 100
@@ -4081,7 +4321,7 @@ AcDbCircle
   0
 CIRCLE
   5
-86
+92
 330
 17
 100
@@ -4101,7 +4341,7 @@ AcDbCircle
   0
 CIRCLE
   5
-87
+93
 330
 17
 100
@@ -4121,306 +4361,6 @@ AcDbCircle
   0
 LINE
   5
-88
-330
-17
-100
-AcDbEntity
-  8
-CAT
-100
-AcDbLine
- 10
-14.0
- 20
-290.0
- 30
-0.0
- 11
-14.0
- 21
-280.0
- 31
-0.0
-  0
-ARC
-  5
-89
-330
-17
-100
-AcDbEntity
-  8
-CAT
-100
-AcDbCircle
- 10
-16.0
- 20
-280.0
- 30
-0.0
- 40
-2.0
-100
-AcDbArc
- 50
-180.0
- 51
-0.0
-  0
-LINE
-  5
-8A
-330
-17
-100
-AcDbEntity
-  8
-CAT
-100
-AcDbLine
- 10
-18.0
- 20
-280.0
- 30
-0.0
- 11
-18.0
- 21
-290.0
- 31
-0.0
-  0
-ARC
-  5
-8B
-330
-17
-100
-AcDbEntity
-  8
-CAT
-100
-AcDbCircle
- 10
-16.0
- 20
-290.0
- 30
-0.0
- 40
-2.0
-100
-AcDbArc
- 50
-0.0
- 51
-180.0
-  0
-LINE
-  5
-8C
-330
-17
-100
-AcDbEntity
-  8
-CAT
-100
-AcDbLine
- 10
-37.0
- 20
-284.0
- 30
-0.0
- 11
-37.0
- 21
-244.0
- 31
-0.0
-  0
-ARC
-  5
-8D
-330
-17
-100
-AcDbEntity
-  8
-CAT
-100
-AcDbCircle
- 10
-40.0
- 20
-244.0
- 30
-0.0
- 40
-3.0
-100
-AcDbArc
- 50
-180.0
- 51
-0.0
-  0
-LINE
-  5
-8E
-330
-17
-100
-AcDbEntity
-  8
-CAT
-100
-AcDbLine
- 10
-43.0
- 20
-244.0
- 30
-0.0
- 11
-43.0
- 21
-284.0
- 31
-0.0
-  0
-ARC
-  5
-8F
-330
-17
-100
-AcDbEntity
-  8
-CAT
-100
-AcDbCircle
- 10
-40.0
- 20
-284.0
- 30
-0.0
- 40
-3.0
-100
-AcDbArc
- 50
-0.0
- 51
-180.0
-  0
-LINE
-  5
-90
-330
-17
-100
-AcDbEntity
-  8
-CAT
-100
-AcDbLine
- 10
-49.0
- 20
-284.0
- 30
-0.0
- 11
-49.0
- 21
-244.0
- 31
-0.0
-  0
-ARC
-  5
-91
-330
-17
-100
-AcDbEntity
-  8
-CAT
-100
-AcDbCircle
- 10
-52.0
- 20
-244.0
- 30
-0.0
- 40
-3.0
-100
-AcDbArc
- 50
-180.0
- 51
-0.0
-  0
-LINE
-  5
-92
-330
-17
-100
-AcDbEntity
-  8
-CAT
-100
-AcDbLine
- 10
-55.0
- 20
-244.0
- 30
-0.0
- 11
-55.0
- 21
-284.0
- 31
-0.0
-  0
-ARC
-  5
-93
-330
-17
-100
-AcDbEntity
-  8
-CAT
-100
-AcDbCircle
- 10
-52.0
- 20
-284.0
- 30
-0.0
- 40
-3.0
-100
-AcDbArc
- 50
-0.0
- 51
-180.0
-  0
-LINE
-  5
 94
 330
 17
@@ -4431,15 +4371,15 @@ CAT
 100
 AcDbLine
  10
-61.0
+14.0
  20
-284.0
+290.0
  30
 0.0
  11
-61.0
+14.0
  21
-244.0
+280.0
  31
 0.0
   0
@@ -4455,13 +4395,13 @@ CAT
 100
 AcDbCircle
  10
-64.0
+16.0
  20
-244.0
+280.0
  30
 0.0
  40
-3.0
+2.0
 100
 AcDbArc
  50
@@ -4481,6 +4421,306 @@ CAT
 100
 AcDbLine
  10
+18.0
+ 20
+280.0
+ 30
+0.0
+ 11
+18.0
+ 21
+290.0
+ 31
+0.0
+  0
+ARC
+  5
+97
+330
+17
+100
+AcDbEntity
+  8
+CAT
+100
+AcDbCircle
+ 10
+16.0
+ 20
+290.0
+ 30
+0.0
+ 40
+2.0
+100
+AcDbArc
+ 50
+0.0
+ 51
+180.0
+  0
+LINE
+  5
+98
+330
+17
+100
+AcDbEntity
+  8
+CAT
+100
+AcDbLine
+ 10
+37.0
+ 20
+284.0
+ 30
+0.0
+ 11
+37.0
+ 21
+244.0
+ 31
+0.0
+  0
+ARC
+  5
+99
+330
+17
+100
+AcDbEntity
+  8
+CAT
+100
+AcDbCircle
+ 10
+40.0
+ 20
+244.0
+ 30
+0.0
+ 40
+3.0
+100
+AcDbArc
+ 50
+180.0
+ 51
+0.0
+  0
+LINE
+  5
+9A
+330
+17
+100
+AcDbEntity
+  8
+CAT
+100
+AcDbLine
+ 10
+43.0
+ 20
+244.0
+ 30
+0.0
+ 11
+43.0
+ 21
+284.0
+ 31
+0.0
+  0
+ARC
+  5
+9B
+330
+17
+100
+AcDbEntity
+  8
+CAT
+100
+AcDbCircle
+ 10
+40.0
+ 20
+284.0
+ 30
+0.0
+ 40
+3.0
+100
+AcDbArc
+ 50
+0.0
+ 51
+180.0
+  0
+LINE
+  5
+9C
+330
+17
+100
+AcDbEntity
+  8
+CAT
+100
+AcDbLine
+ 10
+49.0
+ 20
+284.0
+ 30
+0.0
+ 11
+49.0
+ 21
+244.0
+ 31
+0.0
+  0
+ARC
+  5
+9D
+330
+17
+100
+AcDbEntity
+  8
+CAT
+100
+AcDbCircle
+ 10
+52.0
+ 20
+244.0
+ 30
+0.0
+ 40
+3.0
+100
+AcDbArc
+ 50
+180.0
+ 51
+0.0
+  0
+LINE
+  5
+9E
+330
+17
+100
+AcDbEntity
+  8
+CAT
+100
+AcDbLine
+ 10
+55.0
+ 20
+244.0
+ 30
+0.0
+ 11
+55.0
+ 21
+284.0
+ 31
+0.0
+  0
+ARC
+  5
+9F
+330
+17
+100
+AcDbEntity
+  8
+CAT
+100
+AcDbCircle
+ 10
+52.0
+ 20
+284.0
+ 30
+0.0
+ 40
+3.0
+100
+AcDbArc
+ 50
+0.0
+ 51
+180.0
+  0
+LINE
+  5
+A0
+330
+17
+100
+AcDbEntity
+  8
+CAT
+100
+AcDbLine
+ 10
+61.0
+ 20
+284.0
+ 30
+0.0
+ 11
+61.0
+ 21
+244.0
+ 31
+0.0
+  0
+ARC
+  5
+A1
+330
+17
+100
+AcDbEntity
+  8
+CAT
+100
+AcDbCircle
+ 10
+64.0
+ 20
+244.0
+ 30
+0.0
+ 40
+3.0
+100
+AcDbArc
+ 50
+180.0
+ 51
+0.0
+  0
+LINE
+  5
+A2
+330
+17
+100
+AcDbEntity
+  8
+CAT
+100
+AcDbLine
+ 10
 67.0
  20
 244.0
@@ -4495,7 +4735,7 @@ AcDbLine
   0
 ARC
   5
-97
+A3
 330
 17
 100
@@ -4521,7 +4761,7 @@ AcDbArc
   0
 CIRCLE
   5
-98
+A4
 330
 17
 100
@@ -4541,7 +4781,7 @@ AcDbCircle
   0
 LINE
   5
-99
+A5
 330
 17
 100
@@ -4565,7 +4805,7 @@ AcDbLine
   0
 ARC
   5
-9A
+A6
 330
 17
 100
@@ -4591,7 +4831,7 @@ AcDbArc
   0
 LINE
   5
-9B
+A7
 330
 17
 100
@@ -4615,7 +4855,7 @@ AcDbLine
   0
 ARC
   5
-9C
+A8
 330
 17
 100
@@ -4641,7 +4881,7 @@ AcDbArc
   0
 LINE
   5
-9D
+A9
 330
 17
 100
@@ -4665,7 +4905,7 @@ AcDbLine
   0
 ARC
   5
-9E
+AA
 330
 17
 100
@@ -4691,7 +4931,7 @@ AcDbArc
   0
 LINE
   5
-9F
+AB
 330
 17
 100
@@ -4715,7 +4955,7 @@ AcDbLine
   0
 ARC
   5
-A0
+AC
 330
 17
 100
@@ -4741,7 +4981,7 @@ AcDbArc
   0
 LINE
   5
-A1
+AD
 330
 17
 100
@@ -4765,7 +5005,7 @@ AcDbLine
   0
 ARC
   5
-A2
+AE
 330
 17
 100
@@ -4791,7 +5031,7 @@ AcDbArc
   0
 LINE
   5
-A3
+AF
 330
 17
 100
@@ -4815,7 +5055,7 @@ AcDbLine
   0
 ARC
   5
-A4
+B0
 330
 17
 100
@@ -4841,7 +5081,7 @@ AcDbArc
   0
 CIRCLE
   5
-A5
+B1
 330
 17
 100
@@ -4861,7 +5101,47 @@ AcDbCircle
   0
 CIRCLE
   5
-A6
+B2
+330
+17
+100
+AcDbEntity
+  8
+KHOAN_TAY
+100
+AcDbCircle
+ 10
+111.0
+ 20
+282.0
+ 30
+0.0
+ 40
+1.7
+  0
+CIRCLE
+  5
+B3
+330
+17
+100
+AcDbEntity
+  8
+KHOAN_TAY
+100
+AcDbCircle
+ 10
+111.0
+ 20
+302.0
+ 30
+0.0
+ 40
+1.7
+  0
+CIRCLE
+  5
+B4
 330
 17
 100
@@ -5869,7 +6149,7 @@ CREATED_BY_EZDXF
   3
 WRITTEN_BY_EZDXF
 350
-A9
+B7
   0
 DICTIONARYVAR
   5
@@ -5881,11 +6161,11 @@ DictionaryVariables
 280
 0
   1
-1.4.4 @ 2026-12-28T01:42:27.747461+00:00
+1.4.4 @ 2026-12-28T02:00:40.724287+00:00
   0
 DICTIONARYVAR
   5
-A9
+B7
 330
 2D
 100
@@ -5893,7 +6173,7 @@ DictionaryVariables
 280
 0
   1
-1.4.4 @ 2026-12-28T01:42:27.757478+00:00
+1.4.4 @ 2026-12-28T02:00:40.733479+00:00
   0
 ENDSEC
   0

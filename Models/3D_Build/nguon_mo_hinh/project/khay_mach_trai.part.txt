@@ -12,6 +12,8 @@ part "Khay mạch trái" {
   tam = extrude(v, 5)
   // Lỗ 3.4 bắt cột đệm đỡ mạch và đế cầu chì
   lo_mach = hole(tam.top, at: [[-70, 139], [-70, 217], [20, 139], [20, 217], [-80, 251], [-80, 303], [12, 251], [12, 303], [118, 214.5], [88, 214.5]], d: 3.4)
+  // Lỗ dự phòng 3.4 ở các khoảng chưa có mạch, cách nhau 20 mm, để bắt thêm mạch bằng cột đệm M3. Cặp cách 30 mm ở cao độ 214.5 vừa một đế cầu chì nữa
+  lo_du_phong = hole(tam.top, at: [[-91, 150], [-91, 170], [-91, 190], [-91, 210], [-111, 150], [-111, 170], [-111, 190], [-111, 210], [-99, 302], [-119, 302], [70, 214.5], [40, 214.5], [111, 282], [111, 302]], d: 3.4)
   // Lỗ thẳng cho vít M3 đầu tròn có long đen, bắt từ phía khoang vào ren đồng ở chân hai cánh. Mica không khoét côn vì dễ nứt
   lo_canh = hole(tam.top, at: [[129, 216], [129, 266], [129, 304], [-129, 142], [-129, 178], [-129, 220], [-129, 283], [-129, 304]], d: 3.4)
   // Bốn lỗ M4 bắt hộc pin

@@ -12,9 +12,10 @@ part "Gá thanh dò line hông" {
   sketch c on xy(15) { r = rect(144, 16, center: [0, 8], corner: 1) + rect(8.5, 30, center: [-67.75, 15], corner: 1) + rect(8.5, 30, center: [67.75, 15], corner: 1) }
   chan = extrude(c, 4)
   // Bốn chân đỡ sát lỗ mạch, chừa chỗ cho giắc và nút hiệu chỉnh
-  sketch d on xy(15) { r = repeat(circle(d: 7), at: [[-67, 5], [67, 5], [-67, 25], [67, 25]]) }
+  sketch d on xy(15) { r = repeat(circle(d: 8), at: [[-67, 5], [67, 5], [-67, 25], [67, 25]]) }
   tru = extrude(d, 4.4, down: true)
-  lo_mach = hole(chan.top, at: [[-67, 5], [67, 5], [-67, 25], [67, 25]], d: 3.4)
+  // Lỗ ép ren đồng M3 ở đầu bốn chân, vì phía trên không còn chỗ cho đai ốc
+  lo_mach = hole(tru.bottom, at: [[-67, -5], [67, -5], [-67, -25], [67, -25]], d: 4, depth: 7)
   // Khoét đầu vít để vẫn dùng M5x10
   lo_khung = hole(tam.front, at: [[-24, 75], [24, 75]], d: 5.4, counterbore_d: 11, counterbore_depth: 4)
   // Mặt đặt xuống bàn in

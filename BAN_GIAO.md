@@ -45,8 +45,8 @@
 - Tám góc khung (bốn ở mặt trước, bốn ở mặt sau, chỗ thanh ngang hai tầng gặp cột) có **ke L inox 2 mm** (`ke_l_goc_khung_2mm_SL8.dxf`), mỗi ke bốn vít M5x8 đầu nấm có long đen 10 x 1 mm. Mặt trước **không dùng vít đầu cao hơn**: đế trụ lướt qua cách đầu vít khoảng 1,5 mm khi tay thụt hết và xe chạy hết sang bên. Nẹp góc trước khoét hốc ôm ke, vít dưới dời lên cao 155 mm; vỏ sau dời bốn vít ngoài vào x = 123 mm, chân tì dưới lên cao 146 mm và bớt mỗi bên một khe gió.
 - Va chạm, dây điện và 30 phép thử độ bền đạt **trên máy tính**. Chưa có gì được lắp thật.
 - Bộ trục bánh thử: `Models/3D_Build/V0.1/bo_truc_banh_thu`, xem `HUONG_DAN.md`.
-- Bốn thanh dò line ở bốn cạnh gầm; hai thanh hông nằm giữa hai trục bánh. Mạch: `RobotControl/Hardware/LineSensor`, chưa thử mạch thật. Địa chỉ I2C: trước 0x10, sau 0x11, phải 0x12, trái 0x13.
-- Vỏ in PETG-CF, cạnh ngoài vát 45°: vỏ sau hai nửa, nắp nóc, hai nẹp góc trước, hai ốp mũi. Vỏ chỉ để che, không nhấc robot bằng vỏ; chưa thử độ bền riêng. **Ốp mũi in đặc để bù trọng lượng, đừng in rỗng**; thêm đồ nặng ở nóc hoặc đuôi xe thì phải tính lại độ lật.
+- Bốn thanh dò line ở bốn cạnh gầm; hai thanh hông nằm giữa hai trục bánh. Mạch bắt bằng vít M3x6 vào ren đồng ở chân gá, không dùng đai ốc. Mạch: `RobotControl/Hardware/LineSensor`, chưa thử mạch thật. Địa chỉ I2C: trước 0x10, sau 0x11, phải 0x12, trái 0x13.
+- Vỏ in PETG-CF, cạnh ngoài vát 45°: vỏ sau hai nửa, nắp nóc, hai nẹp góc trước, hai ốp mũi. Mỗi nửa vỏ sau bắt bốn vít M5x10 vào thanh ngang, hai vít M3x10 vào rãnh sau của cột và một vít M3x8 vào nẹp nóc; **bản vỏ sau in trước 28/12/2026 có lỗ chưa thủng qua chân đỡ**. Vỏ chỉ để che, không nhấc robot bằng vỏ; chưa thử độ bền riêng. **Ốp mũi in đặc để bù trọng lượng, đừng in rỗng**; thêm đồ nặng ở nóc hoặc đuôi xe thì phải tính lại độ lật.
 
 ## Giới hạn khi vận hành
 - Phanh khi lùi, đầy hàng, càng cao chỉ vừa đạt (bắt đầu lật ở 10,27–10,41 m/s² tùy độ cao trọng tâm hàng; mức cần đạt 9,75. Tính tay từ trọng tâm mô hình, thay cho các số ghi trước đây): hạ càng trước rồi mới lùi, giới hạn tốc độ lùi.

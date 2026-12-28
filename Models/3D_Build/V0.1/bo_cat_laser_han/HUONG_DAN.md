@@ -42,7 +42,7 @@ Hàn TIG, đính trước, hàn từng đoạn ngắn so le cho đỡ vênh. L�
 | Cữ trôi | 1 | 4 lá chữ C, chỉ hàn đính ở miệng | hai mặt cong |
 | Lá càng | 2 | thép dẹt 15 x 5 mua sẵn: đoạn 120 và 65,5 mm | xem `la_cang.step` |
 
-Moay ơ **không hàn**: xếp lá theo số trong tên file từ dưới lên: 1 lá trơn, lá vấu, lá lục giác, 1 lá trơn. Trên cùng là vòng kê in 3D (`vong_ke_moay_o`) với bốn ống đệm kim loại M4, ngoài 7 mm, dài 13 mm; ống không được cao hơn vòng.
+Moay ơ **không hàn**: xếp lá theo số trong tên file từ dưới lên: 1 lá trơn, lá vấu, lá lục giác, 1 lá trơn. Trên cùng là vòng kê in 3D (`vong_ke_moay_o`) với bốn ống đệm kim loại M4, ngoài 7 mm, dài 13 mm; ống không được cao hơn vòng. Mép khuyết của vòng quay ra trước để né đầu vít M5 dưới chân trụ.
 
 ## 4. In (`in_petg_cf`)
 

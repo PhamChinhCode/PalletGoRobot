@@ -12,6 +12,9 @@ part "Vòng kê moay ơ" {
   lo_ong = hole(than.top, at: [[15.000, 0.000], [7.500, 12.990], [-7.500, 12.990], [-15.000, 0.000]], d: 7.2)
   // Hốc trùm đầu vít M3 của ổ xoay, đầu vít rộng 5.5 cao 3
   hoc_dau_vit = hole(than.bottom, at: ring(center: [0, 0], d: 28, count: 6, start: 30 deg), d: 6, depth: 3.6)
+  // Khuyết mép trước chừa đầu vít M5 dưới chân trụ
+  sketch kv on than.top { c = circle(d: 11.5, center: [0, -26]) }
+  khuyet = cut(kv, depth: 4.5)
   // Mặt đặt xuống bàn in, hốc quay lên
   frame print_bed = place(than.top, at: [0, 0])
   frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])

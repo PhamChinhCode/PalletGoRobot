@@ -71,7 +71,17 @@
   {
    "name": "Vít M5x8 và M5x10 đầu nấm",
    "note": "M5x8 kèm long đen cho tấm gá bánh, pad góc sau và má hông đỡ tay; M5x10 cho tấm hông mica, gá in 3D, đế pad đầu má khoang ke chặn cuối làn và tấm đuôi tay",
-   "count": 166
+   "count": 164
+  },
+  {
+   "name": "Vít M5x10 đầu chìm",
+   "note": "Lỗ dưới của hai cánh khay trước, cạnh hộc pin",
+   "count": 2
+  },
+  {
+   "name": "Vít M3x6 đầu trụ",
+   "note": "Bắt bốn mạch dò line vào ren đồng ở chân gá",
+   "count": 16
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6, M5",
@@ -84,8 +94,8 @@
   },
   {
    "name": "Đai ốc chữ T thả rãnh 6, M3",
-   "note": "Cho ray MGN12",
-   "count": 50
+   "note": "Cho ray MGN12, bốn con cho vỏ sau vào cột",
+   "count": 54
   },
   {
    "name": "Bộ vít M3 dài 8, 10, 12 mm",
@@ -189,7 +199,7 @@
   },
   {
    "name": "Ốc cấy nhiệt M3 và M4 cho nhựa",
-   "note": "M3 khoảng 45 con, loại dài 4 mm; M4 khoảng 30 con",
+   "note": "M3 khoảng 61 con, loại dài 4 mm; M4 khoảng 30 con",
    "count": 1
   },
   {
@@ -1908,7 +1918,7 @@
   },
   {
    "title": "Gắn bốn thanh dò line",
-   "note": "Mỗi cạnh một thanh. Thanh trước bắt vào rãnh dưới của dầm ray trước. Thanh sau treo dưới thanh ngang sau của tầng một: hai vít siết từ dưới lên, lục giác luồn qua hai lỗ ở chân gá. Hai thanh hông bắt vào mặt ngoài hai thanh dọc đáy, chân gá gập vào dưới gầm.\nMỗi gá hai vít M5x10 và đai ốc T. Hai gá hông giống nhau, đầu vít chìm trong lỗ khoét.\nTâm hai thanh hông cách đầu trước thanh dọc 221,5 mm, đúng giữa hai trục bánh. Đo hai bên cho bằng nhau.\nMỗi mạch bốn vít M3x12 và đai ốc. Mắt dò quay xuống, nằm sát mép ngoài, cách sàn khoảng 6 mm; chỉnh khi robot đã đứng trên bánh.\nGiắc quay vào giữa xe, cắm dây trước khi siết gá. Riêng thanh trước, đầu chân nạp chỉ cách dầm nhôm khoảng 0,4 mm: dán băng cách điện lên mặt dưới dầm ở chỗ đó, kẻo chập 3,3 V vào khung.\nThanh sau xoay ngược thanh trước, thanh trái xoay ngược thanh phải, nên thứ tự mắt bị đảo: sửa trong phần mềm.",
+   "note": "Mỗi cạnh một thanh. Thanh trước bắt vào rãnh dưới của dầm ray trước. Thanh sau treo dưới thanh ngang sau của tầng một: hai vít siết từ dưới lên, lục giác luồn qua hai lỗ ở chân gá. Hai thanh hông bắt vào mặt ngoài hai thanh dọc đáy, chân gá gập vào dưới gầm.\nMỗi gá hai vít M5x10 và đai ốc T. Hai gá hông giống nhau, đầu vít chìm trong lỗ khoét.\nTâm hai thanh hông cách đầu trước thanh dọc 221,5 mm, đúng giữa hai trục bánh. Đo hai bên cho bằng nhau.\nÉp sẵn bốn ren đồng M3 vào đầu bốn chân của mỗi gá, rồi bắt mạch bằng bốn vít M3x6 từ dưới lên, không cần đai ốc. Mắt dò quay xuống, nằm sát mép ngoài, cách sàn khoảng 6 mm; chỉnh khi robot đã đứng trên bánh.\nGiắc quay vào giữa xe, cắm dây trước khi siết gá. Riêng thanh trước, đầu chân nạp chỉ cách dầm nhôm khoảng 0,4 mm: dán băng cách điện lên mặt dưới dầm ở chỗ đó, kẻo chập 3,3 V vào khung.\nThanh sau xoay ngược thanh trước, thanh trái xoay ngược thanh phải, nên thứ tự mắt bị đảo: sửa trong phần mềm.",
    "moves": [
     {
      "add": "gam.line[0]",
@@ -2058,7 +2068,7 @@
   },
   {
    "title": "Đặt trụ lên ổ xoay",
-   "note": "Bắt vấu công tắc gốc (in 3D) lên nhôm trái bằng một vít M3x8 đầu nấm và đai ốc T, gờ dưới lọt vào rãnh nhôm để vấu không xoay. Chưa siết chặt.\nLồng đai kín 260 mm quanh vành răng của puly trên tay. Puly này đứng yên, đai không kẹp vào đâu cả: chỉ ăn răng, nhờ vậy trụ quay được trọn vòng.\nÚp vòng kê in 3D lên lá inox trên cùng, sáu hốc trùm kín sáu đầu vít M3. Thả bốn ống đệm 13 mm vào bốn lỗ. Ống phải bằng mặt vòng hoặc thấp hơn tối đa 0,1 mm; ống cao hơn thì vòng không đỡ được trụ, giũa bớt ống.\nHạ tấm đế cùng trụ xuống vòng kê, cho puly động cơ lọt vào vòng đai, rồi siết bốn vít M4x20 đầu nấm từ trên, xuyên tấm đế và bốn ống xuống bốn đai ốc nằm trong hốc. Siết chéo, bôi keo khóa ren loại vừa.\nKéo động cơ quay ra ngoài khoảng 0,3 mm cho đai căng rồi siết bốn vít. Đai chùng sẽ nhảy răng và mất vị trí.\nQuay càng thẳng ra trước, trượt vấu dọc rãnh tới khi công tắc kêu tách rồi siết. Vít nằm sau mép tấm đế nên vặn được từ trên.\nThử xoay tay từ 0 tới 180 độ về cả hai phía: puly nhỏ và đai phải lướt trên nhôm tay, hở khoảng 1 mm, con lăn phải trèo qua vấu êm từ cả hai phía.",
+   "note": "Bắt vấu công tắc gốc (in 3D) lên nhôm trái bằng một vít M3x8 đầu nấm và đai ốc T, gờ dưới lọt vào rãnh nhôm để vấu không xoay. Chưa siết chặt.\nLồng đai kín 260 mm quanh vành răng của puly trên tay. Puly này đứng yên, đai không kẹp vào đâu cả: chỉ ăn răng, nhờ vậy trụ quay được trọn vòng.\nÚp vòng kê in 3D lên lá inox trên cùng, sáu hốc trùm kín sáu đầu vít M3, mép khuyết quay ra trước để né đầu vít M5 dưới chân trụ. Thả bốn ống đệm 13 mm vào bốn lỗ. Ống phải bằng mặt vòng hoặc thấp hơn tối đa 0,1 mm; ống cao hơn thì vòng không đỡ được trụ, giũa bớt ống.\nHạ tấm đế cùng trụ xuống vòng kê, cho puly động cơ lọt vào vòng đai, rồi siết bốn vít M4x20 đầu nấm từ trên, xuyên tấm đế và bốn ống xuống bốn đai ốc nằm trong hốc. Siết chéo, bôi keo khóa ren loại vừa.\nKéo động cơ quay ra ngoài khoảng 0,3 mm cho đai căng rồi siết bốn vít. Đai chùng sẽ nhảy răng và mất vị trí.\nQuay càng thẳng ra trước, trượt vấu dọc rãnh tới khi công tắc kêu tách rồi siết. Vít nằm sau mép tấm đế nên vặn được từ trên.\nThử xoay tay từ 0 tới 180 độ về cả hai phía: puly nhỏ và đai phải lướt trên nhôm tay, hở khoảng 1 mm, con lăn phải trèo qua vấu êm từ cả hai phía.",
    "moves": [
     {
      "add": "tay.vau_goc",
@@ -2336,7 +2346,7 @@
   },
   {
    "title": "Đưa hai khay mạch vào bên hông",
-   "note": "Đẩy khay từ ngoài vào giữa hai cột; động cơ băng tải hai tầng và giắc của nó lọt qua hai góc khoét phía đuôi.\nMỗi khay sáu vít M5x10 và đai ốc T vào rãnh cột. Khay không được chạm má khoang.\nLuồn dây động cơ, cảm biến dưới mép khay. Dây đi vào giữa xe thì luồn qua khe dưới má khoang: khe cao 17 mm tính từ mặt trên tay trượt, thông qua cả má giữa nên dây sang được khay bên kia. Buộc dây sát mép dưới má, đừng để dây võng xuống chạm tay. Chưa đậy tấm hông sau.",
+   "note": "Đẩy khay từ ngoài vào giữa hai cột; động cơ băng tải hai tầng và giắc của nó lọt qua hai góc khoét phía đuôi.\nMỗi khay sáu vít M5x10 và đai ốc T vào rãnh cột. Lỗ dưới của cánh trước dùng vít đầu chìm M5x10, vì hộc pin nằm sát cánh; năm lỗ còn lại dùng đầu nấm. Khay không được chạm má khoang.\nLuồn dây động cơ, cảm biến dưới mép khay. Dây đi vào giữa xe thì luồn qua khe dưới má khoang: khe cao 17 mm tính từ mặt trên tay trượt, thông qua cả má giữa nên dây sang được khay bên kia. Buộc dây sát mép dưới má, đừng để dây võng xuống chạm tay. Chưa đậy tấm hông sau.",
    "moves": [
     {
      "add": "hop_phai.de",
@@ -3652,7 +3662,7 @@
   },
   {
    "title": "Lắp vỏ in",
-   "note": "Bốn loại chi tiết in PETG-CF, cạnh ngoài đã vát 45 độ. In úp mặt ngoài xuống bàn, không cần giá đỡ. Nắp nóc rộng 334 x 308 mm, gần kín bàn máy H2S, nên đừng thêm viền.\nVỏ chỉ để che: không nhấc, không kéo robot bằng vỏ.\nỐp mũi: lồng hốc vào đầu thanh dọc cho tì sát, bắt một vít M5x12 từ mặt trong vào đai ốc T đã luồn sẵn trong rãnh trong của thanh.\nNẹp góc trước: mặt trong có hai hốc ôm ke L và bốn hốc tròn cho đầu vít, ướm cho lọt hẳn rồi mới bắt. Mỗi bên ba vít M5x10 vào rãnh trước của cột, mặt ngoài nằm ngang mặt tấm hông, đầu trên trùm lên đầu nẹp nóc.\nVỏ sau: mỗi nửa bốn vít M5x10 vào hai thanh ngang và một vít M3x8 vào ren đồng ở đuôi nẹp nóc. Muốn tới mạch từ phía sau thì tháo nửa bên đó.\nNắp nóc: bốn vít M3x8 vào ren đồng ở tai nẹp nóc. Góc khuyết ôm bảng nút, hở đều 0,3 mm, mặt trên hai chi tiết phải bằng nhau.\nSiết vừa tay để nhựa không nứt. Chạy thử tay càng thật chậm hết hành trình, xem có chạm ốp mũi không.",
+   "note": "Bốn loại chi tiết in PETG-CF, cạnh ngoài đã vát 45 độ. In úp mặt ngoài xuống bàn, không cần giá đỡ. Nắp nóc rộng 334 x 308 mm, gần kín bàn máy H2S, nên đừng thêm viền.\nVỏ chỉ để che: không nhấc, không kéo robot bằng vỏ.\nỐp mũi: lồng hốc vào đầu thanh dọc cho tì sát, bắt một vít M5x12 từ mặt trong vào đai ốc T đã luồn sẵn trong rãnh trong của thanh.\nNẹp góc trước: mặt trong có hai hốc ôm ke L và bốn hốc tròn cho đầu vít, ướm cho lọt hẳn rồi mới bắt. Mỗi bên ba vít M5x10 vào rãnh trước của cột, mặt ngoài nằm ngang mặt tấm hông, đầu trên trùm lên đầu nẹp nóc.\nVỏ sau: mỗi nửa bốn vít M5x10 vào hai thanh ngang, hai vít M3x10 vào đai ốc T M3 trong rãnh sau của cột, và một vít M3x8 vào ren đồng ở đuôi nẹp nóc. Muốn tới mạch từ phía sau thì tháo nửa bên đó.\nNắp nóc: bốn vít M3x8 vào ren đồng ở tai nẹp nóc. Góc khuyết ôm bảng nút, hở đều 0,3 mm, mặt trên hai chi tiết phải bằng nhau.\nSiết vừa tay để nhựa không nứt. Chạy thử tay càng thật chậm hết hành trình, xem có chạm ốp mũi không.",
    "moves": [
     {
      "add": "vo.mui_phai",
